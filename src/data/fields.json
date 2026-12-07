@@ -1,0 +1,1739 @@
+{
+  "source": {
+    "dataset": "2021 Population Census (Statistics and Boundaries of Small Tertiary Planning Unit Groups)",
+    "provider": "Census and Statistics Department, Hong Kong SAR",
+    "portal": "CSDI",
+    "layer": "STPUG_21C",
+    "fieldsUrl": "https://static.csdi.gov.hk/csdi-webpage/download/common/24396ce35340850b924cd2cf834bcea3b6cc4683e7efad8bb43566356c7b8aae"
+  },
+  "identifiers": [
+    {
+      "code": "stpug",
+      "label": "STPUG code"
+    },
+    {
+      "code": "stpug_eng",
+      "label": "STPUG name"
+    },
+    {
+      "code": "stpug_chi",
+      "label": "STPUG name (Chinese)"
+    }
+  ],
+  "fields": [
+    {
+      "code": "t_pop",
+      "group": "Total population",
+      "label": "Total population",
+      "kind": "derived"
+    },
+    {
+      "code": "pop_m",
+      "group": "Population by sex",
+      "label": "Male",
+      "kind": "count"
+    },
+    {
+      "code": "pop_f",
+      "group": "Population by sex",
+      "label": "Female",
+      "kind": "count"
+    },
+    {
+      "code": "sr",
+      "group": "Sex ratio (i.e. the number of males per 1 000 females in the respective age group)",
+      "label": "Sex ratio (i.e. the number of males per 1 000 females in the respective age group)",
+      "kind": "derived"
+    },
+    {
+      "code": "age_1",
+      "group": "Population by age group",
+      "label": "< 15",
+      "kind": "count"
+    },
+    {
+      "code": "age_2",
+      "group": "Population by age group",
+      "label": "15 - 24",
+      "kind": "count"
+    },
+    {
+      "code": "age_3",
+      "group": "Population by age group",
+      "label": "25 - 44",
+      "kind": "count"
+    },
+    {
+      "code": "age_4",
+      "group": "Population by age group",
+      "label": "45 - 64",
+      "kind": "count"
+    },
+    {
+      "code": "age_5",
+      "group": "Population by age group",
+      "label": "65+",
+      "kind": "count"
+    },
+    {
+      "code": "t_ma",
+      "group": "Median age by sex",
+      "label": "Both sexes",
+      "kind": "derived"
+    },
+    {
+      "code": "ma_m",
+      "group": "Median age by sex",
+      "label": "Male",
+      "kind": "derived"
+    },
+    {
+      "code": "ma_f",
+      "group": "Median age by sex",
+      "label": "Female",
+      "kind": "derived"
+    },
+    {
+      "code": "born_hk",
+      "group": "Population by place of birth",
+      "label": "Hong Kong",
+      "kind": "count"
+    },
+    {
+      "code": "born_chi",
+      "group": "Population by place of birth",
+      "label": "The mainland of China/ Macao/ Taiwan",
+      "kind": "count"
+    },
+    {
+      "code": "born_else",
+      "group": "Population by place of birth",
+      "label": "Elsewhere",
+      "kind": "count"
+    },
+    {
+      "code": "ethn_chi",
+      "group": "Population by ethnicity",
+      "label": "Chinese",
+      "kind": "count"
+    },
+    {
+      "code": "ethn_phi",
+      "group": "Population by ethnicity",
+      "label": "Filipino",
+      "kind": "count"
+    },
+    {
+      "code": "ethn_ind",
+      "group": "Population by ethnicity",
+      "label": "Indonesian",
+      "kind": "count"
+    },
+    {
+      "code": "ethn_wh",
+      "group": "Population by ethnicity",
+      "label": "White",
+      "kind": "count"
+    },
+    {
+      "code": "ethn_oth",
+      "group": "Population by ethnicity",
+      "label": "Others(1)",
+      "kind": "count"
+    },
+    {
+      "code": "ms_nm_m",
+      "group": "Males aged 15 and over by marital status",
+      "label": "Never married",
+      "kind": "count"
+    },
+    {
+      "code": "ms_ma_m",
+      "group": "Males aged 15 and over by marital status",
+      "label": "Married",
+      "kind": "count"
+    },
+    {
+      "code": "ms_win_m",
+      "group": "Males aged 15 and over by marital status",
+      "label": "Widowed",
+      "kind": "count"
+    },
+    {
+      "code": "ms_div_m",
+      "group": "Males aged 15 and over by marital status",
+      "label": "Divorced",
+      "kind": "count"
+    },
+    {
+      "code": "ms_sep_m",
+      "group": "Males aged 15 and over by marital status",
+      "label": "Separated",
+      "kind": "count"
+    },
+    {
+      "code": "ms_nm_f",
+      "group": "Females aged 15 and over by marital status",
+      "label": "Never married",
+      "kind": "count"
+    },
+    {
+      "code": "ms_m_f",
+      "group": "Females aged 15 and over by marital status",
+      "label": "Married",
+      "kind": "count"
+    },
+    {
+      "code": "ms_win_f",
+      "group": "Females aged 15 and over by marital status",
+      "label": "Widowed",
+      "kind": "count"
+    },
+    {
+      "code": "ms_div_f",
+      "group": "Females aged 15 and over by marital status",
+      "label": "Divorced",
+      "kind": "count"
+    },
+    {
+      "code": "ms_sep_f",
+      "group": "Females aged 15 and over by marital status",
+      "label": "Separated",
+      "kind": "count"
+    },
+    {
+      "code": "ul_can",
+      "group": "Population aged 5 and over by usual spoken language(2)",
+      "label": "Cantonese",
+      "kind": "count"
+    },
+    {
+      "code": "ul_put",
+      "group": "Population aged 5 and over by usual spoken language(2)",
+      "label": "Putonghua",
+      "kind": "count"
+    },
+    {
+      "code": "ul_othchi",
+      "group": "Population aged 5 and over by usual spoken language(2)",
+      "label": "Other Chinese dialects",
+      "kind": "count"
+    },
+    {
+      "code": "ul_eng",
+      "group": "Population aged 5 and over by usual spoken language(2)",
+      "label": "English",
+      "kind": "count"
+    },
+    {
+      "code": "ul_oth",
+      "group": "Population aged 5 and over by usual spoken language(2)",
+      "label": "Other languages",
+      "kind": "count"
+    },
+    {
+      "code": "readchi_ablepctn",
+      "group": "Proportion of population aged 5 and over able to read Chinese",
+      "label": "Proportion of population aged 5 and over able to read Chinese",
+      "kind": "derived"
+    },
+    {
+      "code": "readeng_ablepctn",
+      "group": "Proportion of population aged 5 and over able to read English",
+      "label": "Proportion of population aged 5 and over able to read English",
+      "kind": "derived"
+    },
+    {
+      "code": "writechi_ablepctn",
+      "group": "Proportion of population aged 5 and over able to write Chinese",
+      "label": "Proportion of population aged 5 and over able to write Chinese",
+      "kind": "derived"
+    },
+    {
+      "code": "writeeng_ablepctn",
+      "group": "Proportion of population aged 5 and over able to write English",
+      "label": "Proportion of population aged 5 and over able to write English",
+      "kind": "derived"
+    },
+    {
+      "code": "edu_prepri",
+      "group": "Population aged 15 and over by educational attainment (highest level attended)",
+      "label": "No schooling/ Pre-primary",
+      "kind": "count"
+    },
+    {
+      "code": "edu_pri",
+      "group": "Population aged 15 and over by educational attainment (highest level attended)",
+      "label": "Primary",
+      "kind": "count"
+    },
+    {
+      "code": "edu_lsed",
+      "group": "Population aged 15 and over by educational attainment (highest level attended)",
+      "label": "Lower secondary",
+      "kind": "count"
+    },
+    {
+      "code": "edu_usec",
+      "group": "Population aged 15 and over by educational attainment (highest level attended)",
+      "label": "Upper secondary",
+      "kind": "count"
+    },
+    {
+      "code": "edu_dip",
+      "group": "Population aged 15 and over by educational attainment (highest level attended)",
+      "label": "Post-secondary: Diploma/ Certificate",
+      "kind": "count"
+    },
+    {
+      "code": "edu_sub",
+      "group": "Population aged 15 and over by educational attainment (highest level attended)",
+      "label": "Post-secondary: Sub-degree course",
+      "kind": "count"
+    },
+    {
+      "code": "edu_deg",
+      "group": "Population aged 15 and over by educational attainment (highest level attended)",
+      "label": "Post-secondary: Degree course",
+      "kind": "count"
+    },
+    {
+      "code": "pls_same",
+      "group": "Persons studying full-time courses in educational institutions in Hong Kong by place of study",
+      "label": "Study in the same district(3)",
+      "kind": "count"
+    },
+    {
+      "code": "pls_diff_hk",
+      "group": "Persons studying full-time courses in educational institutions in Hong Kong by place of study",
+      "label": "Study in another district on Hong Kong Island",
+      "kind": "count"
+    },
+    {
+      "code": "pls_diff_kln",
+      "group": "Persons studying full-time courses in educational institutions in Hong Kong by place of study",
+      "label": "Study in another district in Kowloon",
+      "kind": "count"
+    },
+    {
+      "code": "pls_diff_nt",
+      "group": "Persons studying full-time courses in educational institutions in Hong Kong by place of study",
+      "label": "Study in another district in new towns",
+      "kind": "count"
+    },
+    {
+      "code": "s_diff_oth",
+      "group": "Persons studying full-time courses in educational institutions in Hong Kong by place of study",
+      "label": "Study in another district in other areas in the New Territories",
+      "kind": "count"
+    },
+    {
+      "code": "t_lf",
+      "group": "Labour force",
+      "label": "Labour force",
+      "kind": "derived"
+    },
+    {
+      "code": "lf_m",
+      "group": "Labour force by sex",
+      "label": "Male",
+      "kind": "count"
+    },
+    {
+      "code": "lf_f",
+      "group": "Labour force by sex",
+      "label": "Female",
+      "kind": "count"
+    },
+    {
+      "code": "lfpr_t",
+      "group": "Labour force participation rate(4) by sex",
+      "label": "Both sexes",
+      "kind": "derived"
+    },
+    {
+      "code": "lfpr_m",
+      "group": "Labour force participation rate(4) by sex",
+      "label": "Male",
+      "kind": "derived"
+    },
+    {
+      "code": "lfpr_f",
+      "group": "Labour force participation rate(4) by sex",
+      "label": "Female",
+      "kind": "derived"
+    },
+    {
+      "code": "t_wp",
+      "group": "Working population",
+      "label": "Working population",
+      "kind": "derived"
+    },
+    {
+      "code": "wp_ee",
+      "group": "Working population by employment status",
+      "label": "Employees (including outworkers)",
+      "kind": "count"
+    },
+    {
+      "code": "wp_er",
+      "group": "Working population by employment status",
+      "label": "Employers",
+      "kind": "count"
+    },
+    {
+      "code": "wp_se",
+      "group": "Working population by employment status",
+      "label": "Self-employed",
+      "kind": "count"
+    },
+    {
+      "code": "wp_fw",
+      "group": "Working population by employment status",
+      "label": "Unpaid family workers",
+      "kind": "count"
+    },
+    {
+      "code": "t_nwp",
+      "group": "Non-working population",
+      "label": "Non-working population",
+      "kind": "derived"
+    },
+    {
+      "code": "nwp_hm",
+      "group": "Non-working population by economic activity status(5)",
+      "label": "Home-makers",
+      "kind": "count"
+    },
+    {
+      "code": "nwp_st",
+      "group": "Non-working population by economic activity status(5)",
+      "label": "Students",
+      "kind": "count"
+    },
+    {
+      "code": "nwp_re",
+      "group": "Non-working population by economic activity status(5)",
+      "label": "Retired",
+      "kind": "count"
+    },
+    {
+      "code": "nwp_care",
+      "group": "Non-working population by economic activity status(5)",
+      "label": "Unpaid carers(6)",
+      "kind": "count"
+    },
+    {
+      "code": "nwp_oth",
+      "group": "Non-working population by economic activity status(5)",
+      "label": "Others",
+      "kind": "count"
+    },
+    {
+      "code": "plw_same",
+      "group": "Working population by place of work",
+      "label": "Work in the same district(7)",
+      "kind": "count"
+    },
+    {
+      "code": "plw_diff_hk",
+      "group": "Working population by place of work",
+      "label": "Work in another district on Hong Kong Island",
+      "kind": "count"
+    },
+    {
+      "code": "plw_diff_kln",
+      "group": "Working population by place of work",
+      "label": "Work in another district in Kowloon",
+      "kind": "count"
+    },
+    {
+      "code": "plw_diff_nt",
+      "group": "Working population by place of work",
+      "label": "Work in another district in new towns",
+      "kind": "count"
+    },
+    {
+      "code": "plw_diff_oth",
+      "group": "Working population by place of work",
+      "label": "Work in another district in other areas in the New Territories",
+      "kind": "count"
+    },
+    {
+      "code": "plw_nofix",
+      "group": "Working population by place of work",
+      "label": "No fixed place/ Marine",
+      "kind": "count"
+    },
+    {
+      "code": "plw_hm",
+      "group": "Working population by place of work",
+      "label": "Work at home",
+      "kind": "count"
+    },
+    {
+      "code": "plw_out",
+      "group": "Working population by place of work",
+      "label": "Places outside Hong Kong",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdh_1",
+      "group": "Working population (excluding unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "Less than 6,000",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdh_2",
+      "group": "Working population (excluding unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "6,000 - 9,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdh_3",
+      "group": "Working population (excluding unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "10,000 - 19,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdh_4",
+      "group": "Working population (excluding unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "20,000 - 29,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdh_5",
+      "group": "Working population (excluding unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "30,000 - 39,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdh_6",
+      "group": "Working population (excluding unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "40,000 - 59,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdh_7",
+      "group": "Working population (excluding unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "60,000 and over",
+      "kind": "count"
+    },
+    {
+      "code": "t_mmearn",
+      "group": "Median monthly income from main employment (HK$) (excluding unpaid family workers) by sex",
+      "label": "Both sexes",
+      "kind": "derived"
+    },
+    {
+      "code": "mmearn_m",
+      "group": "Median monthly income from main employment (HK$) (excluding unpaid family workers) by sex",
+      "label": "Male",
+      "kind": "derived"
+    },
+    {
+      "code": "mmearn_f",
+      "group": "Median monthly income from main employment (HK$) (excluding unpaid family workers) by sex",
+      "label": "Female",
+      "kind": "derived"
+    },
+    {
+      "code": "mearn_xfdhfw_1",
+      "group": "Working population (excluding foreign domestic helpers and unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "Less than 6,000",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdhfw_2",
+      "group": "Working population (excluding foreign domestic helpers and unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "6,000 - 9,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdhfw_3",
+      "group": "Working population (excluding foreign domestic helpers and unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "10,000 - 19,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdhfw_4",
+      "group": "Working population (excluding foreign domestic helpers and unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "20,000 - 29,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdhfw_5",
+      "group": "Working population (excluding foreign domestic helpers and unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "30,000 - 39,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdhfw_6",
+      "group": "Working population (excluding foreign domestic helpers and unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "40,000 - 59,999",
+      "kind": "count"
+    },
+    {
+      "code": "mearn_xfdhfw_7",
+      "group": "Working population (excluding foreign domestic helpers and unpaid family workers) by monthly income from main employment (HK$)",
+      "label": "60,000 and over",
+      "kind": "count"
+    },
+    {
+      "code": "t_mmearn_xfdh",
+      "group": "Median monthly income from main employment (HK$) (excluding foreign domestic helpers and unpaid family workers) by sex",
+      "label": "Both sexes",
+      "kind": "derived"
+    },
+    {
+      "code": "mmearn_xfdh_m",
+      "group": "Median monthly income from main employment (HK$) (excluding foreign domestic helpers and unpaid family workers) by sex",
+      "label": "Male",
+      "kind": "derived"
+    },
+    {
+      "code": "mmearn_xfdh_f",
+      "group": "Median monthly income from main employment (HK$) (excluding foreign domestic helpers and unpaid family workers) by sex",
+      "label": "Female",
+      "kind": "derived"
+    },
+    {
+      "code": "wp_a",
+      "group": "Working population by occupation(8)",
+      "label": "Managers",
+      "kind": "count"
+    },
+    {
+      "code": "wp_b",
+      "group": "Working population by occupation(8)",
+      "label": "Professionals",
+      "kind": "count"
+    },
+    {
+      "code": "wp_c",
+      "group": "Working population by occupation(8)",
+      "label": "Associate professionals",
+      "kind": "count"
+    },
+    {
+      "code": "wp_d",
+      "group": "Working population by occupation(8)",
+      "label": "Clerical support workers",
+      "kind": "count"
+    },
+    {
+      "code": "wp_e",
+      "group": "Working population by occupation(8)",
+      "label": "Service and sales workers",
+      "kind": "count"
+    },
+    {
+      "code": "wp_f",
+      "group": "Working population by occupation(8)",
+      "label": "Craft and related workers",
+      "kind": "count"
+    },
+    {
+      "code": "wp_g",
+      "group": "Working population by occupation(8)",
+      "label": "Plant and machine operators and assemblers",
+      "kind": "count"
+    },
+    {
+      "code": "wp_h",
+      "group": "Working population by occupation(8)",
+      "label": "Elementary occupations",
+      "kind": "count"
+    },
+    {
+      "code": "wp_i",
+      "group": "Working population by occupation(8)",
+      "label": "Skilled agricultural and fishery workers; and occupations not classifiable",
+      "kind": "count"
+    },
+    {
+      "code": "wp_j",
+      "group": "Working population by industry(9)",
+      "label": "Manufacturing",
+      "kind": "count"
+    },
+    {
+      "code": "wp_k",
+      "group": "Working population by industry(9)",
+      "label": "Construction",
+      "kind": "count"
+    },
+    {
+      "code": "wp_l",
+      "group": "Working population by industry(9)",
+      "label": "Import/export, wholesale and retail trades",
+      "kind": "count"
+    },
+    {
+      "code": "wp_m",
+      "group": "Working population by industry(9)",
+      "label": "Transportation, storage, postal and courier services",
+      "kind": "count"
+    },
+    {
+      "code": "wp_n",
+      "group": "Working population by industry(9)",
+      "label": "Accommodation and food services",
+      "kind": "count"
+    },
+    {
+      "code": "wp_o",
+      "group": "Working population by industry(9)",
+      "label": "Information and communications",
+      "kind": "count"
+    },
+    {
+      "code": "wp_p",
+      "group": "Working population by industry(9)",
+      "label": "Financing and insurance",
+      "kind": "count"
+    },
+    {
+      "code": "wp_q",
+      "group": "Working population by industry(9)",
+      "label": "Real estate, professional and business services",
+      "kind": "count"
+    },
+    {
+      "code": "wp_r",
+      "group": "Working population by industry(9)",
+      "label": "Public administration, education, human health and social work activities",
+      "kind": "count"
+    },
+    {
+      "code": "wp_s",
+      "group": "Working population by industry(9)",
+      "label": "Miscellaneous social and personal services",
+      "kind": "count"
+    },
+    {
+      "code": "wp_t",
+      "group": "Working population by industry(9)",
+      "label": "Others(10)",
+      "kind": "count"
+    },
+    {
+      "code": "whr_1",
+      "group": "Working population by weekly usual hours of work of all employment",
+      "label": "Less than 18",
+      "kind": "count"
+    },
+    {
+      "code": "whr_2",
+      "group": "Working population by weekly usual hours of work of all employment",
+      "label": "18-34",
+      "kind": "count"
+    },
+    {
+      "code": "whr_3",
+      "group": "Working population by weekly usual hours of work of all employment",
+      "label": "35-44",
+      "kind": "count"
+    },
+    {
+      "code": "whr_4",
+      "group": "Working population by weekly usual hours of work of all employment",
+      "label": "45-54",
+      "kind": "count"
+    },
+    {
+      "code": "whr_5",
+      "group": "Working population by weekly usual hours of work of all employment",
+      "label": "55-64",
+      "kind": "count"
+    },
+    {
+      "code": "whr_6",
+      "group": "Working population by weekly usual hours of work of all employment",
+      "label": "65 and over",
+      "kind": "count"
+    },
+    {
+      "code": "dh",
+      "group": "Domestic households",
+      "label": "Domestic households",
+      "kind": "derived"
+    },
+    {
+      "code": "dhz_1",
+      "group": "Domestic households by household size",
+      "label": "1",
+      "kind": "count"
+    },
+    {
+      "code": "dhz_2",
+      "group": "Domestic households by household size",
+      "label": "2",
+      "kind": "count"
+    },
+    {
+      "code": "dhz_3",
+      "group": "Domestic households by household size",
+      "label": "3",
+      "kind": "count"
+    },
+    {
+      "code": "dhz_4",
+      "group": "Domestic households by household size",
+      "label": "4",
+      "kind": "count"
+    },
+    {
+      "code": "dhz_5",
+      "group": "Domestic households by household size",
+      "label": "5",
+      "kind": "count"
+    },
+    {
+      "code": "dhz_6",
+      "group": "Domestic households by household size",
+      "label": "6 and over",
+      "kind": "count"
+    },
+    {
+      "code": "adhz",
+      "group": "Average domestic household size",
+      "label": "Average domestic household size",
+      "kind": "derived"
+    },
+    {
+      "code": "dhc_1",
+      "group": "Domestic households by household composition",
+      "label": "Composed of couple(11)",
+      "kind": "count"
+    },
+    {
+      "code": "dhc_2",
+      "group": "Domestic households by household composition",
+      "label": "Composed of couple and unmarried children(12)",
+      "kind": "count"
+    },
+    {
+      "code": "dhc_3",
+      "group": "Domestic households by household composition",
+      "label": "Composed of lone parent and unmarried children(13)",
+      "kind": "count"
+    },
+    {
+      "code": "dhc_4",
+      "group": "Domestic households by household composition",
+      "label": "Composed of couple and at least one of their parents(14)",
+      "kind": "count"
+    },
+    {
+      "code": "dhc_5",
+      "group": "Domestic households by household composition",
+      "label": "Composed of couple, at least one of their parents and their unmarried children(15)",
+      "kind": "count"
+    },
+    {
+      "code": "dhc_6",
+      "group": "Domestic households by household composition",
+      "label": "Composed of other relationship combinations(16)",
+      "kind": "count"
+    },
+    {
+      "code": "dhc_7",
+      "group": "Domestic households by household composition",
+      "label": "One-person households(17)",
+      "kind": "count"
+    },
+    {
+      "code": "dhc_8",
+      "group": "Domestic households by household composition",
+      "label": "Non-relative households(18)",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_1",
+      "group": "Domestic households by monthly domestic household income (HK$)",
+      "label": "Less than 6,000",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_2",
+      "group": "Domestic households by monthly domestic household income (HK$)",
+      "label": "6,000 - 9,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_3",
+      "group": "Domestic households by monthly domestic household income (HK$)",
+      "label": "10,000 - 19,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_4",
+      "group": "Domestic households by monthly domestic household income (HK$)",
+      "label": "20,000 - 29,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_5",
+      "group": "Domestic households by monthly domestic household income (HK$)",
+      "label": "30,000 - 39,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_6",
+      "group": "Domestic households by monthly domestic household income (HK$)",
+      "label": "40,000 - 59,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_7",
+      "group": "Domestic households by monthly domestic household income (HK$)",
+      "label": "60,000 and over",
+      "kind": "count"
+    },
+    {
+      "code": "ma_hh",
+      "group": "Median monthly domestic household income (HK$)",
+      "label": "Median monthly domestic household income (HK$)",
+      "kind": "derived"
+    },
+    {
+      "code": "dhi_e1",
+      "group": "Economically active domestic households by monthly domestic household income (HK$)(19)",
+      "label": "Less than 6,000",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_e2",
+      "group": "Economically active domestic households by monthly domestic household income (HK$)(19)",
+      "label": "6,000 - 9,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_e3",
+      "group": "Economically active domestic households by monthly domestic household income (HK$)(19)",
+      "label": "10,000 - 19,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_e4",
+      "group": "Economically active domestic households by monthly domestic household income (HK$)(19)",
+      "label": "20,000 - 29,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_e5",
+      "group": "Economically active domestic households by monthly domestic household income (HK$)(19)",
+      "label": "30,000 - 39,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_e6",
+      "group": "Economically active domestic households by monthly domestic household income (HK$)(19)",
+      "label": "40,000 - 59,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhi_e7",
+      "group": "Economically active domestic households by monthly domestic household income (HK$)(19)",
+      "label": "60,000 and over",
+      "kind": "count"
+    },
+    {
+      "code": "ma_econhh",
+      "group": "Median monthly household income (HK$) of economically active domestic households(19)",
+      "label": "Median monthly household income (HK$) of economically active domestic households(19)",
+      "kind": "derived"
+    },
+    {
+      "code": "oq_pub",
+      "group": "Occupied quarters by type of housing",
+      "label": "Public rental housing",
+      "kind": "count"
+    },
+    {
+      "code": "oq_s",
+      "group": "Occupied quarters by type of housing",
+      "label": "Subsidised home ownership housing",
+      "kind": "count"
+    },
+    {
+      "code": "oq_pri",
+      "group": "Occupied quarters by type of housing",
+      "label": "Private permanent housing",
+      "kind": "count"
+    },
+    {
+      "code": "oq_non",
+      "group": "Occupied quarters by type of housing",
+      "label": "Non-domestic housing",
+      "kind": "count"
+    },
+    {
+      "code": "oq_tem",
+      "group": "Occupied quarters by type of housing",
+      "label": "Temporary housing",
+      "kind": "count"
+    },
+    {
+      "code": "dh_pub",
+      "group": "Domestic households by type of housing",
+      "label": "Public rental housing",
+      "kind": "count"
+    },
+    {
+      "code": "dh_s",
+      "group": "Domestic households by type of housing",
+      "label": "Subsidised home ownership housing",
+      "kind": "count"
+    },
+    {
+      "code": "dh_pri",
+      "group": "Domestic households by type of housing",
+      "label": "Private permanent housing",
+      "kind": "count"
+    },
+    {
+      "code": "dh_non",
+      "group": "Domestic households by type of housing",
+      "label": "Non-domestic housing",
+      "kind": "count"
+    },
+    {
+      "code": "dh_tem",
+      "group": "Domestic households by type of housing",
+      "label": "Temporary housing",
+      "kind": "count"
+    },
+    {
+      "code": "pop_pub",
+      "group": "Population by type of housing",
+      "label": "Public rental housing",
+      "kind": "count"
+    },
+    {
+      "code": "pop_s",
+      "group": "Population by type of housing",
+      "label": "Subsidised home ownership housing",
+      "kind": "count"
+    },
+    {
+      "code": "pop_pri",
+      "group": "Population by type of housing",
+      "label": "Private permanent housing",
+      "kind": "count"
+    },
+    {
+      "code": "pop_non",
+      "group": "Population by type of housing",
+      "label": "Non-domestic housing",
+      "kind": "count"
+    },
+    {
+      "code": "pop_tem",
+      "group": "Population by type of housing",
+      "label": "Temporary housing",
+      "kind": "count"
+    },
+    {
+      "code": "dh_r1",
+      "group": "Domestic households by number of rooms (excluding kitchens and toilets/ bathrooms)",
+      "label": "1",
+      "kind": "count"
+    },
+    {
+      "code": "dh_r2",
+      "group": "Domestic households by number of rooms (excluding kitchens and toilets/ bathrooms)",
+      "label": "2",
+      "kind": "count"
+    },
+    {
+      "code": "dh_r3",
+      "group": "Domestic households by number of rooms (excluding kitchens and toilets/ bathrooms)",
+      "label": "3",
+      "kind": "count"
+    },
+    {
+      "code": "dh_r4",
+      "group": "Domestic households by number of rooms (excluding kitchens and toilets/ bathrooms)",
+      "label": "4",
+      "kind": "count"
+    },
+    {
+      "code": "dh_r5",
+      "group": "Domestic households by number of rooms (excluding kitchens and toilets/ bathrooms)",
+      "label": "5",
+      "kind": "count"
+    },
+    {
+      "code": "dh_r6",
+      "group": "Domestic households by number of rooms (excluding kitchens and toilets/ bathrooms)",
+      "label": "6 and over",
+      "kind": "count"
+    },
+    {
+      "code": "dh_r0",
+      "group": "Domestic households by number of rooms (excluding kitchens and toilets/ bathrooms)",
+      "label": "Without exclusively used rooms",
+      "kind": "count"
+    },
+    {
+      "code": "dh_ocm",
+      "group": "Domestic households by tenure of accommodation",
+      "label": "Owner-occupier - With mortgage or loan",
+      "kind": "count"
+    },
+    {
+      "code": "dh_ocwm",
+      "group": "Domestic households by tenure of accommodation",
+      "label": "Owner-occupier - Without mortgage and loan",
+      "kind": "count"
+    },
+    {
+      "code": "dh_st",
+      "group": "Domestic households by tenure of accommodation",
+      "label": "Sole tenant",
+      "kind": "count"
+    },
+    {
+      "code": "dh_co",
+      "group": "Domestic households by tenure of accommodation",
+      "label": "Co-tenant/ Main tenant/ Sub-tenant",
+      "kind": "count"
+    },
+    {
+      "code": "dh_rf",
+      "group": "Domestic households by tenure of accommodation",
+      "label": "Rent free",
+      "kind": "count"
+    },
+    {
+      "code": "dh_emp",
+      "group": "Domestic households by tenure of accommodation",
+      "label": "Provided by employer",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_1",
+      "group": "Domestic households with mortgage payment or loan repayment by monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "By non-household members only",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_2",
+      "group": "Domestic households with mortgage payment or loan repayment by monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "1 - 3,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_3",
+      "group": "Domestic households with mortgage payment or loan repayment by monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "4,000 - 5,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_4",
+      "group": "Domestic households with mortgage payment or loan repayment by monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "6,000 - 7,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_5",
+      "group": "Domestic households with mortgage payment or loan repayment by monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "8,000 - 9,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_6",
+      "group": "Domestic households with mortgage payment or loan repayment by monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "10,000 - 19,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_7",
+      "group": "Domestic households with mortgage payment or loan repayment by monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "20,000 and over",
+      "kind": "count"
+    },
+    {
+      "code": "dhm_loan",
+      "group": "Median monthly domestic household mortgage payment and loan repayment (HK$)",
+      "label": "Median monthly domestic household mortgage payment and loan repayment (HK$)",
+      "kind": "derived"
+    },
+    {
+      "code": "dhm_lr",
+      "group": "Median monthly domestic household mortgage payment and loan repayment to income ratio",
+      "label": "Median monthly domestic household mortgage payment and loan repayment to income ratio",
+      "kind": "derived"
+    },
+    {
+      "code": "dhr_1",
+      "group": "Domestic households renting the accommodation they occupy by monthly domestic household rent (HK$)",
+      "label": "Less than 2,000(20)",
+      "kind": "count"
+    },
+    {
+      "code": "dhr_2",
+      "group": "Domestic households renting the accommodation they occupy by monthly domestic household rent (HK$)",
+      "label": "2,000 - 5,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhr_3",
+      "group": "Domestic households renting the accommodation they occupy by monthly domestic household rent (HK$)",
+      "label": "6,000 - 9,999",
+      "kind": "count"
+    },
+    {
+      "code": "dhr_4",
+      "group": "Domestic households renting the accommodation they occupy by monthly domestic household rent (HK$)",
+      "label": "10,000 and over",
+      "kind": "count"
+    },
+    {
+      "code": "dm_r",
+      "group": "Median monthly domestic household rent (HK$)",
+      "label": "Median monthly domestic household rent (HK$)",
+      "kind": "derived"
+    },
+    {
+      "code": "dmr_ir",
+      "group": "Median monthly domestic household rent to income ratio",
+      "label": "Median monthly domestic household rent to income ratio",
+      "kind": "derived"
+    },
+    {
+      "code": "fa_m",
+      "group": "Median floor area of accommodation of domestic households (square metres)(21)",
+      "label": "Median floor area of accommodation of domestic households (square metres)(21)",
+      "kind": "derived"
+    },
+    {
+      "code": "pm_hk",
+      "group": "Population aged 5 and over having internally migrated(22) by area of residence 5 years ago",
+      "label": "Hong Kong Island",
+      "kind": "count"
+    },
+    {
+      "code": "pm_kln",
+      "group": "Population aged 5 and over having internally migrated(22) by area of residence 5 years ago",
+      "label": "Kowloon",
+      "kind": "count"
+    },
+    {
+      "code": "pm_nt",
+      "group": "Population aged 5 and over having internally migrated(22) by area of residence 5 years ago",
+      "label": "New towns",
+      "kind": "count"
+    },
+    {
+      "code": "pm_oth",
+      "group": "Population aged 5 and over having internally migrated(22) by area of residence 5 years ago",
+      "label": "Other areas in the New Territories/ Marine",
+      "kind": "count"
+    },
+    {
+      "code": "pm_samearea",
+      "group": "Population aged 5 and over not having internally migrated(22) by area of residence 5 years ago",
+      "label": "Moved home within same area of residence",
+      "kind": "count"
+    },
+    {
+      "code": "pm_same",
+      "group": "Population aged 5 and over not having internally migrated(22) by area of residence 5 years ago",
+      "label": "Remained in same address(23)",
+      "kind": "count"
+    },
+    {
+      "code": "pm_out",
+      "group": "Population aged 5 and over not having internally migrated(22) by area of residence 5 years ago",
+      "label": "Place of residence outside Hong Kong",
+      "kind": "count"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "age",
+      "label": "Age",
+      "note": "Population by age group",
+      "fields": [
+        "age_1",
+        "age_2",
+        "age_3",
+        "age_4",
+        "age_5"
+      ],
+      "categories": [
+        "< 15",
+        "15 - 24",
+        "25 - 44",
+        "45 - 64",
+        "65+"
+      ]
+    },
+    {
+      "id": "sex",
+      "label": "Sex",
+      "note": "Population by sex",
+      "fields": [
+        "pop_m",
+        "pop_f"
+      ],
+      "categories": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "id": "birthplace",
+      "label": "Birthplace",
+      "note": "Population by place of birth",
+      "fields": [
+        "born_hk",
+        "born_chi",
+        "born_else"
+      ],
+      "categories": [
+        "Hong Kong",
+        "The mainland of China/ Macao/ Taiwan",
+        "Elsewhere"
+      ]
+    },
+    {
+      "id": "ethnicity",
+      "label": "Ethnicity",
+      "note": "Population by ethnicity",
+      "fields": [
+        "ethn_chi",
+        "ethn_phi",
+        "ethn_ind",
+        "ethn_wh",
+        "ethn_oth"
+      ],
+      "categories": [
+        "Chinese",
+        "Filipino",
+        "Indonesian",
+        "White",
+        "Others(1)"
+      ]
+    },
+    {
+      "id": "marital",
+      "label": "Marital status",
+      "note": "Population aged 15+ by sex and marital status",
+      "fields": [
+        "ms_nm_m",
+        "ms_ma_m",
+        "ms_win_m",
+        "ms_div_m",
+        "ms_sep_m",
+        "ms_nm_f",
+        "ms_m_f",
+        "ms_win_f",
+        "ms_div_f",
+        "ms_sep_f"
+      ],
+      "categories": [
+        "Never married",
+        "Married",
+        "Widowed",
+        "Divorced",
+        "Separated",
+        "Never married",
+        "Married",
+        "Widowed",
+        "Divorced",
+        "Separated"
+      ]
+    },
+    {
+      "id": "language",
+      "label": "Usual language",
+      "note": "Population aged 5+ by usual spoken language",
+      "fields": [
+        "ul_can",
+        "ul_put",
+        "ul_othchi",
+        "ul_eng",
+        "ul_oth"
+      ],
+      "categories": [
+        "Cantonese",
+        "Putonghua",
+        "Other Chinese dialects",
+        "English",
+        "Other languages"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "note": "Population aged 15+ by highest level attended",
+      "fields": [
+        "edu_prepri",
+        "edu_pri",
+        "edu_lsed",
+        "edu_usec",
+        "edu_dip",
+        "edu_sub",
+        "edu_deg"
+      ],
+      "categories": [
+        "No schooling/ Pre-primary",
+        "Primary",
+        "Lower secondary",
+        "Upper secondary",
+        "Post-secondary: Diploma/ Certificate",
+        "Post-secondary: Sub-degree course",
+        "Post-secondary: Degree course"
+      ]
+    },
+    {
+      "id": "employment",
+      "label": "Employment status",
+      "note": "Working population by employment status",
+      "fields": [
+        "wp_ee",
+        "wp_er",
+        "wp_se",
+        "wp_fw"
+      ],
+      "categories": [
+        "Employees (including outworkers)",
+        "Employers",
+        "Self-employed",
+        "Unpaid family workers"
+      ]
+    },
+    {
+      "id": "nonworking",
+      "label": "Non-working status",
+      "note": "Non-working population by economic activity status",
+      "fields": [
+        "nwp_hm",
+        "nwp_st",
+        "nwp_re",
+        "nwp_care",
+        "nwp_oth"
+      ],
+      "categories": [
+        "Home-makers",
+        "Students",
+        "Retired",
+        "Unpaid carers(6)",
+        "Others"
+      ]
+    },
+    {
+      "id": "occupation",
+      "label": "Occupation",
+      "note": "Working population by occupation",
+      "fields": [
+        "wp_a",
+        "wp_b",
+        "wp_c",
+        "wp_d",
+        "wp_e",
+        "wp_f",
+        "wp_g",
+        "wp_h",
+        "wp_i"
+      ],
+      "categories": [
+        "Managers",
+        "Professionals",
+        "Associate professionals",
+        "Clerical support workers",
+        "Service and sales workers",
+        "Craft and related workers",
+        "Plant and machine operators and assemblers",
+        "Elementary occupations",
+        "Skilled agricultural and fishery workers; and occupations not classifiable"
+      ]
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "note": "Working population by industry",
+      "fields": [
+        "wp_j",
+        "wp_k",
+        "wp_l",
+        "wp_m",
+        "wp_n",
+        "wp_o",
+        "wp_p",
+        "wp_q",
+        "wp_r",
+        "wp_s",
+        "wp_t"
+      ],
+      "categories": [
+        "Manufacturing",
+        "Construction",
+        "Import/export, wholesale and retail trades",
+        "Transportation, storage, postal and courier services",
+        "Accommodation and food services",
+        "Information and communications",
+        "Financing and insurance",
+        "Real estate, professional and business services",
+        "Public administration, education, human health and social work activities",
+        "Miscellaneous social and personal services",
+        "Others(10)"
+      ]
+    },
+    {
+      "id": "workplace",
+      "label": "Place of work",
+      "note": "Working population by place of work",
+      "fields": [
+        "plw_same",
+        "plw_diff_hk",
+        "plw_diff_kln",
+        "plw_diff_nt",
+        "plw_diff_oth",
+        "plw_nofix",
+        "plw_hm",
+        "plw_out"
+      ],
+      "categories": [
+        "Work in the same district(7)",
+        "Work in another district on Hong Kong Island",
+        "Work in another district in Kowloon",
+        "Work in another district in new towns",
+        "Work in another district in other areas in the New Territories",
+        "No fixed place/ Marine",
+        "Work at home",
+        "Places outside Hong Kong"
+      ]
+    },
+    {
+      "id": "hours",
+      "label": "Weekly hours",
+      "note": "Working population by weekly usual hours of work",
+      "fields": [
+        "whr_1",
+        "whr_2",
+        "whr_3",
+        "whr_4",
+        "whr_5",
+        "whr_6"
+      ],
+      "categories": [
+        "Less than 18",
+        "18-34",
+        "35-44",
+        "45-54",
+        "55-64",
+        "65 and over"
+      ]
+    },
+    {
+      "id": "personal_income",
+      "label": "Personal income",
+      "note": "Working population excluding foreign domestic helpers and unpaid family workers, by monthly income",
+      "fields": [
+        "mearn_xfdhfw_1",
+        "mearn_xfdhfw_2",
+        "mearn_xfdhfw_3",
+        "mearn_xfdhfw_4",
+        "mearn_xfdhfw_5",
+        "mearn_xfdhfw_6",
+        "mearn_xfdhfw_7"
+      ],
+      "categories": [
+        "Less than 6,000",
+        "6,000 - 9,999",
+        "10,000 - 19,999",
+        "20,000 - 29,999",
+        "30,000 - 39,999",
+        "40,000 - 59,999",
+        "60,000 and over"
+      ]
+    },
+    {
+      "id": "household_size",
+      "label": "Household size",
+      "note": "Domestic households by household size",
+      "fields": [
+        "dhz_1",
+        "dhz_2",
+        "dhz_3",
+        "dhz_4",
+        "dhz_5",
+        "dhz_6"
+      ],
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6 and over"
+      ]
+    },
+    {
+      "id": "household_composition",
+      "label": "Household composition",
+      "note": "Domestic households by household composition",
+      "fields": [
+        "dhc_1",
+        "dhc_2",
+        "dhc_3",
+        "dhc_4",
+        "dhc_5",
+        "dhc_6",
+        "dhc_7",
+        "dhc_8"
+      ],
+      "categories": [
+        "Composed of couple(11)",
+        "Composed of couple and unmarried children(12)",
+        "Composed of lone parent and unmarried children(13)",
+        "Composed of couple and at least one of their parents(14)",
+        "Composed of couple, at least one of their parents and their unmarried children(15)",
+        "Composed of other relationship combinations(16)",
+        "One-person households(17)",
+        "Non-relative households(18)"
+      ]
+    },
+    {
+      "id": "housing_type",
+      "label": "Housing type",
+      "note": "Domestic households by type of housing",
+      "fields": [
+        "dh_pub",
+        "dh_s",
+        "dh_pri",
+        "dh_non",
+        "dh_tem"
+      ],
+      "categories": [
+        "Public rental housing",
+        "Subsidised home ownership housing",
+        "Private permanent housing",
+        "Non-domestic housing",
+        "Temporary housing"
+      ]
+    },
+    {
+      "id": "tenure",
+      "label": "Tenure",
+      "note": "Domestic households by tenure of accommodation",
+      "fields": [
+        "dh_ocm",
+        "dh_ocwm",
+        "dh_st",
+        "dh_co",
+        "dh_rf",
+        "dh_emp"
+      ],
+      "categories": [
+        "Owner-occupier - With mortgage or loan",
+        "Owner-occupier - Without mortgage and loan",
+        "Sole tenant",
+        "Co-tenant/ Main tenant/ Sub-tenant",
+        "Rent free",
+        "Provided by employer"
+      ]
+    },
+    {
+      "id": "household_income",
+      "label": "Household income",
+      "note": "Domestic households by monthly household income",
+      "fields": [
+        "dhi_1",
+        "dhi_2",
+        "dhi_3",
+        "dhi_4",
+        "dhi_5",
+        "dhi_6",
+        "dhi_7"
+      ],
+      "categories": [
+        "Less than 6,000",
+        "6,000 - 9,999",
+        "10,000 - 19,999",
+        "20,000 - 29,999",
+        "30,000 - 39,999",
+        "40,000 - 59,999",
+        "60,000 and over"
+      ]
+    },
+    {
+      "id": "rooms",
+      "label": "Rooms",
+      "note": "Domestic households by number of rooms, excluding kitchens and toilets",
+      "fields": [
+        "dh_r1",
+        "dh_r2",
+        "dh_r3",
+        "dh_r4",
+        "dh_r5",
+        "dh_r6",
+        "dh_r0"
+      ],
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6 and over",
+        "Without exclusively used rooms"
+      ]
+    },
+    {
+      "id": "migration",
+      "label": "Internal migration",
+      "note": "Population aged 5+ by area of residence 5 years ago",
+      "fields": [
+        "pm_hk",
+        "pm_kln",
+        "pm_nt",
+        "pm_oth",
+        "pm_samearea",
+        "pm_same",
+        "pm_out"
+      ],
+      "categories": [
+        "Hong Kong Island",
+        "Kowloon",
+        "New towns",
+        "Other areas in the New Territories/ Marine",
+        "Moved home within same area of residence",
+        "Remained in same address(23)",
+        "Place of residence outside Hong Kong"
+      ]
+    }
+  ],
+  "display": [
+    {
+      "code": "t_pop",
+      "label": "Total population",
+      "format": "integer"
+    },
+    {
+      "code": "dh",
+      "label": "Domestic households",
+      "format": "integer"
+    },
+    {
+      "code": "t_ma",
+      "label": "Median age",
+      "format": "decimal"
+    },
+    {
+      "code": "adhz",
+      "label": "Average household size",
+      "format": "decimal"
+    },
+    {
+      "code": "ma_hh",
+      "label": "Median monthly household income",
+      "format": "currency"
+    }
+  ]
+}

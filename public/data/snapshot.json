@@ -1,0 +1,14 @@
+{
+  "retrievedAt": "2026-12-07T08:39:55.854Z",
+  "sourceUrl": "https://portal.csdi.gov.hk/server/services/common/censtatd_rcd_1635933193720_58660/MapServer/WFSServer?service=wfs&request=GetFeature&typenames=STPUG_21C&outputFormat=geojson&srsName=EPSG%3A4326&filter=%3CFilter%3E%3CIntersects%3E%3CPropertyName%3ESHAPE%3C%2FPropertyName%3E%3Cgml%3AEnvelope+srsName%3D%27EPSG%3A4326%27%3E%3Cgml%3AlowerCorner%3E22.133+113.816%3C%2Fgml%3AlowerCorner%3E%3Cgml%3AupperCorner%3E22.583+114.516%3C%2Fgml%3AupperCorner%3E%3C%2Fgml%3AEnvelope%3E%3C%2FIntersects%3E%3C%2FFilter%3E",
+  "layer": "STPUG_21C",
+  "featureCount": 211,
+  "attributeCount": 205,
+  "blockCount": 21,
+  "variableCount": 133,
+  "sourceVertices": 796873,
+  "outputVertices": 772664,
+  "outputBytes": 18242376,
+  "totalPopulation": 7411945,
+  "attribution": "Data: 2021 Population Census (Statistics and Boundaries of Small Tertiary Planning Unit Groups), Census and Statistics Department, Hong Kong SAR, via CSDI."
+}

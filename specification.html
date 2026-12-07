@@ -1,0 +1,1814 @@
+<html>
+    <head>
+        <style>
+            div.sdsLayout {
+                font-family: "Arial";
+                color: #000;
+                padding: 10px;
+            }
+
+            div.docHeader {
+                text-align: right;
+                color: #2581bf;
+            }
+
+            div.datasetName {
+                font-weight: 900;
+                font-size: 2em;
+            }
+
+            h1, h2 {
+                color: #2581bf;
+            }
+
+            table {
+                width: 100%;
+                border: 1px solid #f2f2f2;
+                border-spacing: 1;
+            }
+
+            thead {
+                background-color: #6495ed;
+                color: #fff;
+                font-weight: bold;
+            }
+
+            thead > td {
+                padding: 10px;
+            }
+
+            tr > td {
+                padding: 5px;
+            }
+
+            tr:nth-child(even) {
+                background-color: #f2f2f2;
+            }
+
+            table.domain thead > tr > td:first-child {
+            }
+
+            table.domain thead > tr > td:last-child {
+            }
+
+            img {
+                max-width: 100%;
+            }
+
+            @media print {
+                body {
+                    -webkit-print-color-adjust: exact !important;
+                    /*Chrome, Safari */
+                    color-adjust: exact !important;
+                    /*Firefox*/
+                }
+
+                div.er {
+                    page-break-after: auto;
+                    page-break-before: auto;
+                    page-break-inside: avoid;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class='sdsLayout'>
+            <div class='docHeader'>
+                <div>
+                    Simplified Data Specification for Framework Spatial Data Theme<br>框架空間數據主題集的簡易數據規格<br>框架空间数据主题集的简易数据规格
+                </div>
+                <div class='datasetName'>
+                    2021 Population Census (Statistics and Boundaries of Small Tertiary Planning Unit Groups)<br>2021 年人口普查（小規劃統計區－小合併組統計數字及分界）<br>2021 年人口普查（小规划统计区－小合并组统计数字及分界）
+                </div>
+            </div>
+            <hr>
+            <h1>1 Summary / 摘要 / 摘要</h1>
+            <p>
+                The following section lists all the data types in 2021 Population Census (Statistics and Boundaries of Small Tertiary Planning Unit Groups) Dataset.<br>以下章節列出 2021 年人口普查（小規劃統計區－小合併組統計數字及分界） 內的所有數據類型<br>以下章节列出 2021 年人口普查（小规划统计区－小合并组统计数字及分界） 内的所有数据类型
+            </p>
+            <h2>1.1 Data Layers / 數據圖層 / 数据图层</h2>
+            <table>
+                <thead>
+                    <td>Name / 名稱 / 名称</td>
+                    <td>Type / 種類 / 种类</td>
+                    <td>Description</td>
+                    <td>描述(繁體中文)</td>
+                    <td>描述(简体中文)</td>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>STPUG_21C</td>
+                        <td>Spatial Layer / 空間圖層 / 空间图层</td>
+                        <td>2021 Population Census Statistics (By Small Tertiary Planning Unit Group)</td>
+                        <td>2021年人口普查（小規劃統計區－小合併組統計數字）</td>
+                        <td>2021年人口普查（小规划统计区－小合併组统计数字）</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>1.2 Domain Tables / 定義域表 / 定义域表</h2>
+            <table class="domain">
+                <thead>
+                    <td>Name / 名稱 / 名称</td>
+                    <td>Description</td>
+                    <td>描述(繁體中文)</td>
+                    <td>描述(简体中文)</td>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <h1>2 Entity Descriptions / 實體描述 / 实体描述</h1>
+            <p>
+                The following section lists the attribute description for each data layers.<br>以下章節列出每個數據圖層的屬性描述。<br>以下章节列出每个数据图层的属性描述。
+            </p>
+            <div>
+                <h2>2.1 STPUG_21C</h2>
+                <table>
+                    <thead>
+                        <td>Field Name / 資料欄名稱 / 资料栏名称</td>
+                        <td>Data Type / 數據類型 / 数据类型</td>
+                        <td>Null Option / 空值選項 / 空值选项</td>
+                        <td>Description</td>
+                        <td>描述(繁體中文)</td>
+                        <td>描述(简体中文)</td>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>stpug</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Small Tertiary Planning Unit Group</td>
+                            <td>小規劃統計區－小合併組</td>
+                            <td>小规划统计区-小合并组</td>
+                        </tr>
+                        <tr>
+                            <td>stpug_eng</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Name of Small Tertiary Planning Unit Group (English)</td>
+                            <td>小規劃統計區－小合併組（英文名稱）</td>
+                            <td>小规划统计区-小合并组（ 英文名称）</td>
+                        </tr>
+                        <tr>
+                            <td>stpug_chi</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Name of Small Tertiary Planning Unit Group (Traditional Chinese)</td>
+                            <td>小規劃統計區－小合併組（中文名稱）</td>
+                            <td>小规划统计区-小合并组（中文名称）</td>
+                        </tr>
+                        <tr>
+                            <td>t_pop</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Total population</td>
+                            <td>總人口</td>
+                            <td>总人口</td>
+                        </tr>
+                        <tr>
+                            <td>pop_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Total population - Male</td>
+                            <td>總人口 - 男</td>
+                            <td>总人口 - 男</td>
+                        </tr>
+                        <tr>
+                            <td>pop_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Total population - Female</td>
+                            <td>總人口 - 女</td>
+                            <td>总人口 - 女</td>
+                        </tr>
+                        <tr>
+                            <td>sr</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Sex ratio (i.e. number of males per 1 000 females)</td>
+                            <td>性別比率（男性數目與每千名女性相對的比率）</td>
+                            <td>性别比率（男性数目与每千名女性相对的比率）</td>
+                        </tr>
+                        <tr>
+                            <td>age_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged under 15</td>
+                            <td>15歲以下人口</td>
+                            <td>15岁以下人口</td>
+                        </tr>
+                        <tr>
+                            <td>age_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15-24</td>
+                            <td>15至24歲人口</td>
+                            <td>15至24岁人口</td>
+                        </tr>
+                        <tr>
+                            <td>age_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 25-44</td>
+                            <td>25至44歲人口</td>
+                            <td>25至44岁人口</td>
+                        </tr>
+                        <tr>
+                            <td>age_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 45-64</td>
+                            <td>45至64歲人口</td>
+                            <td>45至64岁人口</td>
+                        </tr>
+                        <tr>
+                            <td>age_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 65 and over</td>
+                            <td>65歲及以上人口</td>
+                            <td>65岁及以上人口</td>
+                        </tr>
+                        <tr>
+                            <td>t_ma</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median age</td>
+                            <td>年齡中位數</td>
+                            <td>年龄中位数</td>
+                        </tr>
+                        <tr>
+                            <td>ma_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median age - Male</td>
+                            <td>年齡中位數 - 男</td>
+                            <td>年龄中位数 - 男</td>
+                        </tr>
+                        <tr>
+                            <td>ma_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median age - Female</td>
+                            <td>年齡中位數 - 女</td>
+                            <td>年龄中位数 - 女</td>
+                        </tr>
+                        <tr>
+                            <td>born_hk</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population born in Hong Kong</td>
+                            <td>在香港出生的人口</td>
+                            <td>在香港出生的人口</td>
+                        </tr>
+                        <tr>
+                            <td>born_chi</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population born in the mainland of China / Macao / Taiwan</td>
+                            <td>在中國內地／澳門／台灣出生的人口</td>
+                            <td>在中国内地／澳门／台湾出生的人口</td>
+                        </tr>
+                        <tr>
+                            <td>born_else</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population born elsewhere</td>
+                            <td>在其他地方出生的人口</td>
+                            <td>在其他地方出生的人口</td>
+                        </tr>
+                        <tr>
+                            <td>ethn_chi</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population of Chinese ethnicity</td>
+                            <td>種族為華人的人口</td>
+                            <td>种族为华人的人口</td>
+                        </tr>
+                        <tr>
+                            <td>ethn_phi</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population of Filipino ethnicity</td>
+                            <td>種族為菲律賓人的人口</td>
+                            <td>种族为菲律宾人的人口</td>
+                        </tr>
+                        <tr>
+                            <td>ethn_ind</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population of Indonesian ethnicity</td>
+                            <td>種族為印尼人的人口</td>
+                            <td>种族为印尼人的人口</td>
+                        </tr>
+                        <tr>
+                            <td>ethn_wh</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population of White ethnicity</td>
+                            <td>種族為白人的人口</td>
+                            <td>种族为白人的人口</td>
+                        </tr>
+                        <tr>
+                            <td>ethn_oth</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population of other ethnicities (including persons who reported more than one ethnicity)</td>
+                            <td>其他種族的人口（包括報稱有多過一個種族的人士）</td>
+                            <td>其他种族的人口（包括报称有多过一个种族的人士）</td>
+                        </tr>
+                        <tr>
+                            <td>ms_nm_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of males aged 15 and over - Never married</td>
+                            <td>15歲及以上男性人口 - 從未結婚</td>
+                            <td>15岁及以上男性人口 - 从未结婚</td>
+                        </tr>
+                        <tr>
+                            <td>ms_ma_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of males aged 15 and over - Married</td>
+                            <td>15歲及以上男性人口 - 已婚</td>
+                            <td>15岁及以上男性人口 - 已婚</td>
+                        </tr>
+                        <tr>
+                            <td>ms_win_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of males aged 15 and over - Widowed</td>
+                            <td>15歲及以上男性人口 - 喪偶</td>
+                            <td>15岁及以上男性人口 - 丧偶</td>
+                        </tr>
+                        <tr>
+                            <td>ms_div_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of males aged 15 and over - Divorced</td>
+                            <td>15歲及以上男性人口 - 離婚</td>
+                            <td>15岁及以上男性人口 - 离婚</td>
+                        </tr>
+                        <tr>
+                            <td>ms_sep_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of males aged 15 and over - Separated</td>
+                            <td>15歲及以上男性人口 - 分居</td>
+                            <td>15岁及以上男性人口 - 分居</td>
+                        </tr>
+                        <tr>
+                            <td>ms_nm_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of females aged 15 and over - Never married</td>
+                            <td>15歲及以上女性人口 - 從未結婚</td>
+                            <td>15岁及以上女性人口 - 从未结婚</td>
+                        </tr>
+                        <tr>
+                            <td>ms_m_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of females aged 15 and over - Married</td>
+                            <td>15歲及以上女性人口 - 已婚</td>
+                            <td>15岁及以上女性人口 - 已婚</td>
+                        </tr>
+                        <tr>
+                            <td>ms_win_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of females aged 15 and over - Widowed</td>
+                            <td>15歲及以上女性人口 - 喪偶</td>
+                            <td>15岁及以上女性人口 - 丧偶</td>
+                        </tr>
+                        <tr>
+                            <td>ms_div_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of females aged 15 and over - Divorced</td>
+                            <td>15歲及以上女性人口 - 離婚</td>
+                            <td>15岁及以上女性人口 - 离婚</td>
+                        </tr>
+                        <tr>
+                            <td>ms_sep_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of females aged 15 and over - Separated</td>
+                            <td>15歲及以上女性人口 - 分居</td>
+                            <td>15岁及以上女性人口 - 分居</td>
+                        </tr>
+                        <tr>
+                            <td>ul_can</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over (excluding mute persons) - Usual spoken language: Cantonese</td>
+                            <td>5歲及以上人口（不包括失去語言能力的人士） - 慣用交談語言：廣州話</td>
+                            <td>5岁及以上人口（不包括失去语言能力的人士） - 惯用交谈语言：广州话</td>
+                        </tr>
+                        <tr>
+                            <td>ul_put</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over (excluding mute persons) - Usual spoken language: Putonghua</td>
+                            <td>5歲及以上人口（不包括失去語言能力的人士） - 慣用交談語言：普通話</td>
+                            <td>5岁及以上人口（不包括失去语言能力的人士） - 惯用交谈语言：普通话</td>
+                        </tr>
+                        <tr>
+                            <td>ul_othchi</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over (excluding mute persons) - Usual spoken language: Other Chinese dialects</td>
+                            <td>5歲及以上人口（不包括失去語言能力的人士） - 慣用交談語言：其他中國方言</td>
+                            <td>5岁及以上人口（不包括失去语言能力的人士） - 惯用交谈语言：其他中国方言</td>
+                        </tr>
+                        <tr>
+                            <td>ul_eng</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over (excluding mute persons) - Usual spoken language: English</td>
+                            <td>5歲及以上人口（不包括失去語言能力的人士） - 慣用交談語言：英語</td>
+                            <td>5岁及以上人口（不包括失去语言能力的人士） - 惯用交谈语言：英语</td>
+                        </tr>
+                        <tr>
+                            <td>ul_oth</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over (excluding mute persons) - Usual spoken language: Other languages</td>
+                            <td>5歲及以上人口（不包括失去語言能力的人士） - 慣用交談語言：其他語言</td>
+                            <td>5岁及以上人口（不包括失去语言能力的人士） - 惯用交谈语言：其他语言</td>
+                        </tr>
+                        <tr>
+                            <td>readchi_ablepctn</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Proportion of population aged 5 and over able to read Chinese</td>
+                            <td>能閱讀中文的5歲及以上人口比例</td>
+                            <td>能阅读中文的5岁及以上人口比例</td>
+                        </tr>
+                        <tr>
+                            <td>readeng_ablepctn</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Proportion of population aged 5 and over able to read English</td>
+                            <td>能閱讀英文的5歲及以上人口比例</td>
+                            <td>能阅读英文的5岁及以上人口比例</td>
+                        </tr>
+                        <tr>
+                            <td>writechi_ablepctn</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Proportion of population aged 5 and over able to write Chinese</td>
+                            <td>能書寫中文的5歲及以上人口比例</td>
+                            <td>能书写中文的5岁及以上人口比例</td>
+                        </tr>
+                        <tr>
+                            <td>writeeng_ablepctn</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Proportion of population aged 5 and over able to write English</td>
+                            <td>能書寫英文的5歲及以上人口比例</td>
+                            <td>能书写英文的5岁及以上人口比例</td>
+                        </tr>
+                        <tr>
+                            <td>edu_prepri</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15 and over - Educational attainment (highest level attended): No schooling / Pre-primary</td>
+                            <td>15歲及以上人口 - 教育程度（最高就讀程度）：未受教育／學前教育</td>
+                            <td>15岁及以上人口 - 教育程度（最高就读程度）：未受教育／学前教育</td>
+                        </tr>
+                        <tr>
+                            <td>edu_pri</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15 and over - Educational attainment (highest level attended): Primary</td>
+                            <td>15歲及以上人口 - 教育程度（最高就讀程度）：小學</td>
+                            <td>15岁及以上人口 - 教育程度（最高就读程度）：小学</td>
+                        </tr>
+                        <tr>
+                            <td>edu_lsed</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15 and over - Educational attainment (highest level attended): Lower secondary</td>
+                            <td>15歲及以上人口 - 教育程度（最高就讀程度）：初中</td>
+                            <td>15岁及以上人口 - 教育程度（最高就读程度）：初中</td>
+                        </tr>
+                        <tr>
+                            <td>edu_usec</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15 and over - Educational attainment (highest level attended): Upper secondary</td>
+                            <td>15歲及以上人口 - 教育程度（最高就讀程度）：高中</td>
+                            <td>15岁及以上人口 - 教育程度（最高就读程度）：高中</td>
+                        </tr>
+                        <tr>
+                            <td>edu_dip</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15 and over - Educational attainment (highest level attended): Post-secondary (Diploma/Certificate)</td>
+                            <td>15歲及以上人口 - 教育程度（最高就讀程度）：專上教育（文憑／證書）</td>
+                            <td>15岁及以上人口 - 教育程度（最高就读程度）：专上教育（文凭／证书）</td>
+                        </tr>
+                        <tr>
+                            <td>edu_sub</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15 and over - Educational attainment (highest level attended): Post-secondary (Sub-degree course)</td>
+                            <td>15歲及以上人口 - 教育程度（最高就讀程度）：專上教育（副學位課程）</td>
+                            <td>15岁及以上人口 - 教育程度（最高就读程度）：专上教育（副学位课程）</td>
+                        </tr>
+                        <tr>
+                            <td>edu_deg</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 15 and over - Educational attainment (highest level attended): Post-secondary (Degree course)</td>
+                            <td>15歲及以上人口 - 教育程度（最高就讀程度）：專上教育（學位課程）</td>
+                            <td>15岁及以上人口 - 教育程度（最高就读程度）：专上教育（学位课程）</td>
+                        </tr>
+                        <tr>
+                            <td>pls_same</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of persons studying full-time courses in educational institutions in Hong Kong - Study in the same district (including (a) &#160;those who live on Hong Kong Island or in Kowloon and study in the same District Council district; (b) those who live in a new town and study in the same new town; and (c) those who live in other areas in the New Territories and study in areas other than new town areas of the same District Council district)</td>
+                            <td>於香港院校就讀全日制課程的人口 - 同區就讀（包括（a）在香港島或九龍居住並在同一區議會分區內上課的人士，（b）在新市鎮居住並在同一新市鎮上課的人士，及（c）在新界其他地方居住並在同一區議會分區非新市鎮地區內上課的人士）</td>
+                            <td>于香港院校就读全日制课程的人口 - 同区就读（包括（a）在香港岛或九龙居住并在同一区议会分区内上课的人士，（b）在新市镇居住并在同一新市镇上课的人士，及（c）在新界其他地方居住并在同一区议会分区非新市镇地区内上课的人士）</td>
+                        </tr>
+                        <tr>
+                            <td>pls_diff_hk</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of persons studying full-time courses in educational institutions in Hong Kong - Study in the another district on Hong Kong Island</td>
+                            <td>於香港院校就讀全日制課程的人口 - 跨區就讀（上課地點為香港島）</td>
+                            <td>于香港院校就读全日制课程的人口 - 跨区就读（上课地点为香港岛）</td>
+                        </tr>
+                        <tr>
+                            <td>pls_diff_kln</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of persons studying full-time courses in educational institutions in Hong Kong - Study in the another district in Kowloon</td>
+                            <td>於香港院校就讀全日制課程的人口 - 跨區就讀（上課地點為九龍）</td>
+                            <td>于香港院校就读全日制课程的人口 - 跨区就读（上课地点为九龙）</td>
+                        </tr>
+                        <tr>
+                            <td>pls_diff_nt</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of persons studying full-time courses in educational institutions in Hong Kong - Study in the another district in new towns</td>
+                            <td>於香港院校就讀全日制課程的人口 - 跨區就讀（上課地點為新市鎮）</td>
+                            <td>于香港院校就读全日制课程的人口 - 跨区就读（上课地点为新市镇）</td>
+                        </tr>
+                        <tr>
+                            <td>s_diff_oth</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of persons studying full-time courses in educational institutions in Hong Kong - Study in the another district in other areas in the New Territories</td>
+                            <td>於香港院校就讀全日制課程的人口 - 跨區就讀（上課地點為新界其他地區）</td>
+                            <td>于香港院校就读全日制课程的人口 - 跨区就读（上课地点为新界其他地区）</td>
+                        </tr>
+                        <tr>
+                            <td>t_lf</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Labour force</td>
+                            <td>勞動人口</td>
+                            <td>劳动人口</td>
+                        </tr>
+                        <tr>
+                            <td>lf_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Labour force - Male</td>
+                            <td>勞動人口 - 男</td>
+                            <td>劳动人口 - 男</td>
+                        </tr>
+                        <tr>
+                            <td>lf_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Labour force - Female</td>
+                            <td>勞動人口 - 女</td>
+                            <td>劳动人口 - 女</td>
+                        </tr>
+                        <tr>
+                            <td>lfpr_t</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Labour force participation rate (i.e. the proportion of labour force in the total population aged 15 and over)</td>
+                            <td>勞動人口參與率（勞動人口佔所有 15 歲及以上人口的百分比）</td>
+                            <td>劳动人口参与率（劳动人口占所有 15 岁及以上人口的百分比）</td>
+                        </tr>
+                        <tr>
+                            <td>lfpr_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Labour force participation rate (i.e. the proportion of labour force in the total population aged 15 and over) - Male</td>
+                            <td>勞動人口參與率（勞動人口佔所有 15 歲及以上人口的百分比） - 男</td>
+                            <td>劳动人口参与率（劳动人口占所有 15 岁及以上人口的百分比） - 男</td>
+                        </tr>
+                        <tr>
+                            <td>lfpr_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Labour force participation rate (i.e. the proportion of labour force in the total population aged 15 and over) - Female</td>
+                            <td>勞動人口參與率（勞動人口佔所有 15 歲及以上人口的百分比） - 女</td>
+                            <td>劳动人口参与率（劳动人口占所有 15 岁及以上人口的百分比） - 女</td>
+                        </tr>
+                        <tr>
+                            <td>t_wp</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population</td>
+                            <td>工作人口</td>
+                            <td>工作人口</td>
+                        </tr>
+                        <tr>
+                            <td>wp_ee</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Employees (including outworkers)</td>
+                            <td>工作人口 - 僱員（包括外發工）</td>
+                            <td>工作人口 - 雇员（包括外发工）</td>
+                        </tr>
+                        <tr>
+                            <td>wp_er</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Employers</td>
+                            <td>工作人口 - 僱主</td>
+                            <td>工作人口 - 雇主</td>
+                        </tr>
+                        <tr>
+                            <td>wp_se</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Self-employed</td>
+                            <td>工作人口 - 自營作業者</td>
+                            <td>工作人口 - 自营作业者</td>
+                        </tr>
+                        <tr>
+                            <td>wp_fw</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Unpaid family workers</td>
+                            <td>工作人口 - 無酬家庭從業員</td>
+                            <td>工作人口 - 无酬家庭从业员</td>
+                        </tr>
+                        <tr>
+                            <td>t_nwp</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Non-working population</td>
+                            <td>非工作人口</td>
+                            <td>非工作人口</td>
+                        </tr>
+                        <tr>
+                            <td>nwp_hm</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Non-working population (The classification of economic activity status for economically inactive population adopted in the 2021 Population Census (i.e. “Home-makers”, “Students”, “Retired persons”, “Unpaid carers” and “Others”) slightly differs from that adopted in the 2011 Population Census and 2016 Population By-census (i.e. “Home-makers”, “Students”, “Retired persons” and “Others”). Therefore, caution should be taken when comparing figures for 2021 with those for 2011 and/or 2016) - Home-makers</td>
+                            <td>非工作人口（2021年人口普查所採用非從事經濟活動人口的經濟活動身分分類（即「料理家務者」、「學生」、「退休人士」、「無酬照顧者」及「其他」），跟2011年人口普查及2016年中期人口統計所採用的分類（即「料理家務者」、「學生」、「退休人士」及「其他」）稍有分別，因此2021年統計數字與2011年及／或2016年統計數字作比較時須加以留意）- 料理家務者</td>
+                            <td>非工作人口（2021年人口普查所采用非从事经济活动人口的经济活动身分分类（即「料理家务者」、「学生」、「退休人士」、「无酬照顾者」及「其他」），跟2011年人口普查及2016年中期人口统计所采用的分类（即「料理家务者」、「学生」、「退休人士」及「其他」 ）稍有分别，因此2021年统计数字与2011年及／或2016年统计数字作比较时须加以留意）- 料理家务者</td>
+                        </tr>
+                        <tr>
+                            <td>nwp_st</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Non-working population (The classification of economic activity status for economically inactive population adopted in the 2021 Population Census (i.e. “Home-makers”, “Students”, “Retired persons”, “Unpaid carers” and “Others”) slightly differs from that adopted in the 2011 Population Census and 2016 Population By-census (i.e. “Home-makers”, “Students”, “Retired persons” and “Others”). Therefore, caution should be taken when comparing figures for 2021 with those for 2011 and/or 2016) - Students</td>
+                            <td>非工作人口（2021年人口普查所採用非從事經濟活動人口的經濟活動身分分類（即「料理家務者」、「學生」、「退休人士」、「無酬照顧者」及「其他」），跟2011年人口普查及2016年中期人口統計所採用的分類（即「料理家務者」、「學生」、「退休人士」及「其他」）稍有分別，因此2021年統計數字與2011年及／或2016年統計數字作比較時須加以留意）- 學生</td>
+                            <td>非工作人口（2021年人口普查所采用非从事经济活动人口的经济活动身分分类（即「料理家务者」、「学生」、「退休人士」、「无酬照顾者」及「其他」），跟2011年人口普查及2016年中期人口统计所采用的分类（即「料理家务者」、「学生」、「退休人士」及「其他」 ）稍有分别，因此2021年统计数字与2011年及／或2016年统计数字作比较时须加以留意）- 学生</td>
+                        </tr>
+                        <tr>
+                            <td>nwp_re</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Non-working population (The classification of economic activity status for economically inactive population adopted in the 2021 Population Census (i.e. “Home-makers”, “Students”, “Retired persons”, “Unpaid carers” and “Others”) slightly differs from that adopted in the 2011 Population Census and 2016 Population By-census (i.e. “Home-makers”, “Students”, “Retired persons” and “Others”). Therefore, caution should be taken when comparing figures for 2021 with those for 2011 and/or 2016) - Retired</td>
+                            <td>非工作人口（2021年人口普查所採用非從事經濟活動人口的經濟活動身分分類（即「料理家務者」、「學生」、「退休人士」、「無酬照顧者」及「其他」），跟2011年人口普查及2016年中期人口統計所採用的分類（即「料理家務者」、「學生」、「退休人士」及「其他」）稍有分別，因此2021年統計數字與2011年及／或2016年統計數字作比較時須加以留意） - 退休人士</td>
+                            <td>非工作人口（2021年人口普查所采用非从事经济活动人口的经济活动身分分类（即「料理家务者」、「学生」、「退休人士」、「无酬照顾者」及「其他」），跟2011年人口普查及2016年中期人口统计所采用的分类（即「料理家务者」、「学生」、「退休人士」及「其他」 ）稍有分别，因此2021年统计数字与2011年及／或2016年统计数字作比较时须加以留意） - 退休人士</td>
+                        </tr>
+                        <tr>
+                            <td>nwp_care</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Non-working population (The classification of economic activity status for economically inactive population adopted in the 2021 Population Census (i.e. “Home-makers”, “Students”, “Retired persons”, “Unpaid carers” and “Others”) slightly differs from that adopted in the 2011 Population Census and 2016 Population By-census (i.e. “Home-makers”, “Students”, “Retired persons” and “Others”). Therefore, caution should be taken when comparing figures for 2021 with those for 2011 and/or 2016) - Unpaid carers (persons who are engaged in unpaid care to family members or other persons (including persons with chronic diseases / disability and old/young persons))</td>
+                            <td>非工作人口（2021年人口普查所採用非從事經濟活動人口的經濟活動身分分類（即「料理家務者」、「學生」、「退休人士」、「無酬照顧者」及「其他」），跟2011年人口普查及2016年中期人口統計所採用的分類（即「料理家務者」、「學生」、「退休人士」及「其他」）稍有分別，因此2021年統計數字與2011年及／或2016年統計數字作比較時須加以留意） - 無酬照顧者（須無酬照顧親人或其他人士（包括長期病患、殘疾或年長／年幼的人士）的人）</td>
+                            <td>非工作人口（2021年人口普查所采用非从事经济活动人口的经济活动身分分类（即「料理家务者」、「学生」、「退休人士」、「无酬照顾者」及「其他」），跟2011年人口普查及2016年中期人口统计所采用的分类（即「料理家务者」、「学生」、「退休人士」及「其他」 ）稍有分别，因此2021年统计数字与2011年及／或2016年统计数字作比较时须加以留意） - 无酬照顾者（须无酬照顾亲人或其他人士（包括长期病患、残疾或年长／年幼的人士）的人）</td>
+                        </tr>
+                        <tr>
+                            <td>nwp_oth</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Non-working population (The classification of economic activity status for economically inactive population adopted in the 2021 Population Census (i.e. “Home-makers”, “Students”, “Retired persons”, “Unpaid carers” and “Others”) slightly differs from that adopted in the 2011 Population Census and 2016 Population By-census (i.e. “Home-makers”, “Students”, “Retired persons” and “Others”). Therefore, caution should be taken when comparing figures for 2021 with those for 2011 and/or 2016) - Others</td>
+                            <td>非工作人口（2021年人口普查所採用非從事經濟活動人口的經濟活動身分分類（即「料理家務者」、「學生」、「退休人士」、「無酬照顧者」及「其他」），跟2011年人口普查及2016年中期人口統計所採用的分類（即「料理家務者」、「學生」、「退休人士」及「其他」）稍有分別，因此2021年統計數字與2011年及／或2016年統計數字作比較時須加以留意） - 其他</td>
+                            <td>非工作人口（2021年人口普查所采用非从事经济活动人口的经济活动身分分类（即「料理家务者」、「学生」、「退休人士」、「无酬照顾者」及「其他」），跟2011年人口普查及2016年中期人口统计所采用的分类（即「料理家务者」、「学生」、「退休人士」及「其他」 ）稍有分别，因此2021年统计数字与2011年及／或2016年统计数字作比较时须加以留意） - 其他</td>
+                        </tr>
+                        <tr>
+                            <td>plw_same</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Work in the same district (including (a) those who live on Hong Kong Island or in Kowloon and work in the same District Council district; (b) those who live in a new town and work in the same new town; and (c) those who live in other areas in the New Territories and work in areas other than new town areas of the same District Council district, but excluding persons who work at home)</td>
+                            <td>工作人口 - 同區工作（包括（a）在香港島或九龍居住並在同一區議會分區內工作的人士，（b）在新市鎮居住並在同一新市鎮工作的人士，及（c）在新界其他地方居住並在同一區議會分區非新市鎮地區內工作的人士，但不包括於家中工作的人士）</td>
+                            <td>工作人口 - 同区工作（包括（a）在香港岛或九龙居住并在同一区议会分区内工作的人士，（b）在新市镇居住并在同一新市镇工作的人士，及（c）在新界其他地方居住并在同一区议会分区非新市镇地区内工作的人士，但不包括于家中工作的人士）</td>
+                        </tr>
+                        <tr>
+                            <td>plw_diff_hk</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Work in the another district on Hong Kong Island</td>
+                            <td>工作人口 - 跨區工作（工作地點為香港島）</td>
+                            <td>工作人口 - 跨区工作（工作地点为香港岛）</td>
+                        </tr>
+                        <tr>
+                            <td>plw_diff_kln</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Work in the another district in Kowloon</td>
+                            <td>工作人口 - 跨區工作（工作地點為九龍）</td>
+                            <td>工作人口 - 跨区工作（工作地点为九龙）</td>
+                        </tr>
+                        <tr>
+                            <td>plw_diff_nt</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Work in the another district in new towns</td>
+                            <td>工作人口 - 跨區工作（工作地點為新市鎮）</td>
+                            <td>工作人口 - 跨区工作（工作地点为新市镇）</td>
+                        </tr>
+                        <tr>
+                            <td>plw_diff_oth</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Work in the another district in other areas in the New Territories</td>
+                            <td>工作人口 - 跨區工作（工作地點為新界其他地區）</td>
+                            <td>工作人口 - 跨区工作（工作地点为新界其他地区）</td>
+                        </tr>
+                        <tr>
+                            <td>plw_nofix</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - No fixed place of work / Marine</td>
+                            <td>工作人口 - 無固定地點／水上</td>
+                            <td>工作人口 - 无固定地点／水上</td>
+                        </tr>
+                        <tr>
+                            <td>plw_hm</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Work at home</td>
+                            <td>工作人口 - 於家中工作</td>
+                            <td>工作人口 - 于家中工作</td>
+                        </tr>
+                        <tr>
+                            <td>plw_out</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Work in places outside Hong Kong</td>
+                            <td>工作人口 - 香港以外地方工作</td>
+                            <td>工作人口 - 香港以外地方工作</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdh_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers) - Monthly income from main employment: Less than HK$6,000</td>
+                            <td>工作人口（不包括無酬家庭從業員） - 每月主要職業收入：少於港元6,000</td>
+                            <td>工作人口（不包括无酬家庭从业员） - 每月主要职业收入：少于港元6,000</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdh_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers) - Monthly income from main employment: HK$6,000-9,999</td>
+                            <td>工作人口（不包括無酬家庭從業員） - 每月主要職業收入：港元6,000 - 9,999</td>
+                            <td>工作人口（不包括无酬家庭从业员） - 每月主要职业收入：港元6,000 - 9,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdh_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers) - Monthly income from main employment: HK$10,000-19,999</td>
+                            <td>工作人口（不包括無酬家庭從業員） - 每月主要職業收入：港元10,000 - 19,999</td>
+                            <td>工作人口（不包括无酬家庭从业员） - 每月主要职业收入：港元10,000 - 19,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdh_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers) - Monthly income from main employment: HK$20,000-29,999</td>
+                            <td>工作人口（不包括無酬家庭從業員） - 每月主要職業收入：港元20,000 - 29,999</td>
+                            <td>工作人口（不包括无酬家庭从业员） - 每月主要职业收入：港元20,000 - 29,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdh_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers) - Monthly income from main employment: HK$30,000-39,999</td>
+                            <td>工作人口（不包括無酬家庭從業員） - 每月主要職業收入：港元30,000 - 39,999</td>
+                            <td>工作人口（不包括无酬家庭从业员） - 每月主要职业收入：港元30,000 - 39,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdh_6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers) - Monthly income from main employment: HK$40,000-59,999</td>
+                            <td>工作人口（不包括無酬家庭從業員） - 每月主要職業收入：港元40,000 - 59,999</td>
+                            <td>工作人口（不包括无酬家庭从业员） - 每月主要职业收入：港元40,000 - 59,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdh_7</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers) - Monthly income from main employment: HK$60,000 and over</td>
+                            <td>工作人口（不包括無酬家庭從業員） - 每月主要職業收入：港元60,000 及以上</td>
+                            <td>工作人口（不包括无酬家庭从业员） - 每月主要职业收入：港元60,000 及以上</td>
+                        </tr>
+                        <tr>
+                            <td>t_mmearn</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly income from main employment of working population (excluding unpaid family workers) (HK$)</td>
+                            <td>工作人口（不包括無酬家庭從業員）的每月主要職業收入中位數（港元）</td>
+                            <td>工作人口（不包括无酬家庭从业员）的每月主要职业收入中位数（港元）</td>
+                        </tr>
+                        <tr>
+                            <td>mmearn_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly income from main employment of working population (excluding unpaid family workers) (HK$) - Male</td>
+                            <td>工作人口（不包括無酬家庭從業員）的每月主要職業收入中位數（港元）- 男</td>
+                            <td>工作人口（不包括无酬家庭从业员）的每月主要职业收入中位数（港元）- 男</td>
+                        </tr>
+                        <tr>
+                            <td>mmearn_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly income from main employment of working population (excluding unpaid family workers) (HK$) - Female</td>
+                            <td>工作人口（不包括無酬家庭從業員）的每月主要職業收入中位數（港元）- 女</td>
+                            <td>工作人口（不包括无酬家庭从业员）的每月主要职业收入中位数（港元）- 女</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdhfw_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers and foreign domestic helpers) - Monthly income from main employment: Less than HK$6,000</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工） - 每月主要職業收入：少於港元6,000</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工） - 每月主要职业收入：少于港元6,000</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdhfw_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers and foreign domestic helpers) - Monthly income from main employment: HK$6,000-9,999</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工） - 每月主要職業收入：港元6,000 - 9,999</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工） - 每月主要职业收入：港元6,000 - 9,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdhfw_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers and foreign domestic helpers) - Monthly income from main employment: HK$10,000-19,999</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工） - 每月主要職業收入：港元10,000 - 19,999</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工） - 每月主要职业收入：港元10,000 - 19,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdhfw_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers and foreign domestic helpers) - Monthly income from main employment: HK$20,000-29,999</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工） - 每月主要職業收入：港元20,000 - 29,999</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工） - 每月主要职业收入：港元20,000 - 29,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdhfw_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers and foreign domestic helpers) - Monthly income from main employment: HK$30,000-39,999</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工） - 每月主要職業收入：港元30,000 - 39,999</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工） - 每月主要职业收入：港元30,000 - 39,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdhfw_6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers and foreign domestic helpers) - Monthly income from main employment: HK$40,000-59,999</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工） - 每月主要職業收入：港元40,000 - 59,999</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工） - 每月主要职业收入：港元40,000 - 59,999</td>
+                        </tr>
+                        <tr>
+                            <td>mearn_xfdhfw_7</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population (excluding unpaid family workers and foreign domestic helpers) - Monthly income from main employment: HK$60,000 and over</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工） - 每月主要職業收入：港元60,000 及以上</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工） - 每月主要职业收入：港元60,000 及以上</td>
+                        </tr>
+                        <tr>
+                            <td>t_mmearn_xfdh</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly income from main employment of working population (excluding unpaid family workers and foreign domestic helpers) (HK$)</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工）的每月主要職業收入中位數（港元）</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工）的每月主要职业收入中位数（港元）</td>
+                        </tr>
+                        <tr>
+                            <td>mmearn_xfdh_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly income from main employment of working population (excluding unpaid family workers and foreign domestic helpers) (HK$) - Male</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工）的每月主要職業收入中位數（港元）- 男</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工）的每月主要职业收入中位数（港元）- 男</td>
+                        </tr>
+                        <tr>
+                            <td>mmearn_xfdh_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly income from main employment of working population (excluding unpaid family workers and foreign domestic helpers) (HK$) - Female</td>
+                            <td>工作人口（不包括無酬家庭從業員及外籍家庭傭工）的每月主要職業收入中位數（港元）- 女</td>
+                            <td>工作人口（不包括无酬家庭从业员及外籍家庭佣工）的每月主要职业收入中位数（港元）- 女</td>
+                        </tr>
+                        <tr>
+                            <td>wp_a</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Managers</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：經理</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：经理</td>
+                        </tr>
+                        <tr>
+                            <td>wp_b</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Professionals</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：專業人員</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：专业人员</td>
+                        </tr>
+                        <tr>
+                            <td>wp_c</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Associate professionals</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：輔助專業人員</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：辅助专业人员</td>
+                        </tr>
+                        <tr>
+                            <td>wp_d</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Clerical support workers</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：文書支援人員</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：文书支持人员</td>
+                        </tr>
+                        <tr>
+                            <td>wp_e</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Service and sales workers</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：服務工作及銷售人員</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：服务工作及销售人员</td>
+                        </tr>
+                        <tr>
+                            <td>wp_f</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Craft and related workers</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：工藝及有關人員</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：工艺及有关人员</td>
+                        </tr>
+                        <tr>
+                            <td>wp_g</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Plant and machine operators and assemblers</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：機台及機器操作員及裝配員</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：机台及机器操作员及装配员</td>
+                        </tr>
+                        <tr>
+                            <td>wp_h</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Elementary occupations</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：非技術工人</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：非技术工人</td>
+                        </tr>
+                        <tr>
+                            <td>wp_i</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Occupation ( A new occupation classification scheme which follows “International Standard Classification Occupations 2008 (ISCO-08)” more closely was adopted in the 2021 Population Census): Skilled agricultural and fishery workers; and occupations not classifiable</td>
+                            <td>工作人口 - 職業（2021 年人口普查採用了新的職業分類方法，此職業分類方法更為貼近「國際標準職業分類法2008 年版」）：漁農業熟練工人及不能分類的職業</td>
+                            <td>工作人口 - 职业（2021 年人口普查采用了新的职业分类方法，此职业分类方法更为贴近「国际标准职业分类法2008 年版」）：渔农业熟练工人及不能分类的职业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_j</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Manufacturing</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：製造業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：制造业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_k</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Construction</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：建造業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：建造业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_l</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Import/export, wholesale and retail trades</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：進出口、批發及零售業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：进出口、批发及零售业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Transportation, storage, postal and courier services</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：運輸、倉庫、郵政及速遞服務業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：运输、仓库、邮政及速递服务业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_n</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Accommodation and food services</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：住宿及膳食服務業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：住宿及膳食服务业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_o</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Information and communications</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：資訊及通訊業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：信息及通讯业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_p</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Financing and insurance</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：金融及保險業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：金融及保险业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_q</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Real estate, professional and business services</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：地產、專業及商用服務業</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：地产、专业及商用服务业</td>
+                        </tr>
+                        <tr>
+                            <td>wp_r</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Public administration, education, human health and social work activities</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：公共行政、教育、人類醫療保健及社工活動</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：公共行政、教育、人类医疗保健及社工活动</td>
+                        </tr>
+                        <tr>
+                            <td>wp_s</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Miscellaneous social and personal services</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：雜項社會及個人服務</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：杂项社会及个人服务</td>
+                        </tr>
+                        <tr>
+                            <td>wp_t</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Industry (based on the industry classification modelled on the Hong Kong Standard Industrial Classification Version 2.0): Other industries (including &quot;Agriculture; forestry and fishing &quot;; &quot;Mining and quarrying &quot;; &quot;Electricity and gas supply &quot;; &quot;Water supply; sewerage, waste management and remediation activities &quot; and industrial activities unidentifiable or inadequately described)</td>
+                            <td>工作人口 - 行業（「香港標準行業分類2.0 版」為藍本的行業分類）：其他行業（包括「農業、林業及漁業」、「採礦及採石業」、「電力及燃氣供應」、「自來水供應；污水處理、廢棄物管理及污染防治服務業」等行業，及報稱的行業不能辨別或描述不足）</td>
+                            <td>工作人口 - 行业（「香港标准行业分类2.0 版」为蓝本的行业分类）：其他行业（包括「农业、林业及渔业」、「采矿及采石业」、「电力及燃气供应」、「自来水供应;污水处理、废弃物管理及污染防治服务业」等行业，及报称的行业不能辨别或描述不足）</td>
+                        </tr>
+                        <tr>
+                            <td>whr_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Weekly usual hours of work of all employment: Less than 18 hours</td>
+                            <td>工作人口 - 所有工作的每周通常工作時數：少於 18小時</td>
+                            <td>工作人口 - 所有工作的每周通常工作时数：少于 18小时</td>
+                        </tr>
+                        <tr>
+                            <td>whr_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Weekly usual hours of work of all employment: 18-34 hours</td>
+                            <td>工作人口 - 所有工作的每周通常工作時數：18-34小時</td>
+                            <td>工作人口 - 所有工作的每周通常工作时数：18-34小时</td>
+                        </tr>
+                        <tr>
+                            <td>whr_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Weekly usual hours of work of all employment: 35-44 hours</td>
+                            <td>工作人口 - 所有工作的每周通常工作時數：35-44小時</td>
+                            <td>工作人口 - 所有工作的每周通常工作时数：35-44小时</td>
+                        </tr>
+                        <tr>
+                            <td>whr_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Weekly usual hours of work of all employment: 45-54 hours</td>
+                            <td>工作人口 - 所有工作的每周通常工作時數：45-54小時</td>
+                            <td>工作人口 - 所有工作的每周通常工作时数：45-54小时</td>
+                        </tr>
+                        <tr>
+                            <td>whr_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Weekly usual hours of work of all employment: 55-64 hours</td>
+                            <td>工作人口 - 所有工作的每周通常工作時數：55-64小時</td>
+                            <td>工作人口 - 所有工作的每周通常工作时数：55-64小时</td>
+                        </tr>
+                        <tr>
+                            <td>whr_6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Working population - Weekly usual hours of work of all employment: 65 hours and over</td>
+                            <td>工作人口 - 所有工作的每周通常工作時數：65 小時及以上</td>
+                            <td>工作人口 - 所有工作的每周通常工作时数：65 小时及以上</td>
+                        </tr>
+                        <tr>
+                            <td>dh</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households</td>
+                            <td>家庭住戶數目</td>
+                            <td>家庭住户数目</td>
+                        </tr>
+                        <tr>
+                            <td>dhz_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household size: 1 person</td>
+                            <td>家庭住戶數目 - 住戶人數：1人</td>
+                            <td>家庭住户数目 - 住户人数：1人</td>
+                        </tr>
+                        <tr>
+                            <td>dhz_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household size: 2 persons</td>
+                            <td>家庭住戶數目 - 住戶人數：2人</td>
+                            <td>家庭住户数目 - 住户人数：2人</td>
+                        </tr>
+                        <tr>
+                            <td>dhz_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household size: 3 persons</td>
+                            <td>家庭住戶數目 - 住戶人數：3人</td>
+                            <td>家庭住户数目 - 住户人数：3人</td>
+                        </tr>
+                        <tr>
+                            <td>dhz_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household size: 4 persons</td>
+                            <td>家庭住戶數目 - 住戶人數：4人</td>
+                            <td>家庭住户数目 - 住户人数：4人</td>
+                        </tr>
+                        <tr>
+                            <td>dhz_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household size: 5 persons</td>
+                            <td>家庭住戶數目 - 住戶人數：5人</td>
+                            <td>家庭住户数目 - 住户人数：5人</td>
+                        </tr>
+                        <tr>
+                            <td>dhz_6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household size: 6 persons and over</td>
+                            <td>家庭住戶數目 - 住戶人數：6 人及以上</td>
+                            <td>家庭住户数目 - 住户人数：6 人及以上</td>
+                        </tr>
+                        <tr>
+                            <td>adhz</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Average domestic household size</td>
+                            <td>家庭住戶平均人數</td>
+                            <td>家庭住户平均人数</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: Composed of couple (i.e. comprising a married couple without any other related persons but may or may not include other unrelated persons (e.g. domestic helpers))</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：由夫婦所組成（由一對已婚夫婦而並無其他親屬所組成，可包括或不包括其他無親屬關係的同住人士，例如家庭傭工）</td>
+                            <td>家庭住户数目 - 家庭住户结构：由夫妇所组成（由一对已婚夫妇而并无其他亲属所组成，可包括或不包括其他无亲属关系的同住人士，例如家庭佣工）</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: Composed of couple and unmarried children (i.e. comprising a couple and their unmarried child(ren) without any other related persons but may or may not include other unrelated persons (e.g. domestic helpers))</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：由夫婦及未婚子女所組成（由一對夫婦及其未婚子女而並無其他親屬所組成，可包括或不包括其他無親屬關係的同住人士，例如家庭傭工）</td>
+                            <td>家庭住户数目 - 家庭住户结构：由夫妇及未婚子女所组成（由一对夫妇及其未婚子女而并无其他亲属所组成，可包括或不包括其他无亲属关系的同住人士，例如家庭佣工）</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: Composed of lone parents and their unmarried children (i.e. comprising a father or mother and his/her unmarried child(ren) without any other related persons but may or may not include other unrelated persons (e.g. domestic helpers))</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：由父或母親及未婚子女所組成（由父／母一方及其未婚子女而並無其他親屬所組成，可包括或不包括其他無親屬關係的同住人士，例如家庭傭工）</td>
+                            <td>家庭住户数目 - 家庭住户结构：由父或母亲及未婚子女所组成（由父／母一方及其未婚子女而并无其他亲属所组成，可包括或不包括其他无亲属关系的同住人士，例如家庭佣工）</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: Composed of couple and at least one of their parents (i.e. comprising a couple and at least one of their parents (including the parent(s) of the wife and/or husband) without any other related persons but may or may not include other unrelated persons (e.g. domestic helpers))</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：由夫婦及其中至少一個父或母親所組成（由一對夫婦及其至少一個父或母親（包括夫婦雙方的父母親）而並無其他親屬所組成，可包括或不包括其他無親屬關係的同住人士，例如家庭傭工）</td>
+                            <td>家庭住户数目 - 家庭住户结构：由夫妇及其中至少一个父或母亲所组成（由一对夫妇及其至少一个父或母亲（包括夫妇双方的父母亲）而并无其他亲属所组成，可包括或不包括其他无亲属关系的同住人士，例如家庭佣工）</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: Composed of couple, at least one of their parents and their unmarried children (i.e. comprising a couple, at least one of their parents (including the parent(s) of the wife and/or husband) and their unmarried children without any other related persons but may or may not include other unrelated persons (e.g. domestic helpers))</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：由夫婦、其中至少一個父或母親及其未婚子女所組成（由一對夫婦、至少一個父或母親（包括夫婦雙方的父母親）及其未婚子女而並無其他親屬所組成，可包括或不包括其他無親屬關係的同住人士，例如家庭傭工）</td>
+                            <td>家庭住户数目 - 家庭住户结构：由夫妇、其中至少一个父或母亲及其未婚子女所组成（由一对夫妇、至少一个父或母亲（包括夫妇双方的父母亲）及其未婚子女而并无其他亲属所组成，可包括或不包括其他无亲属关系的同住人士，例如家庭佣工）</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: Composed of other relationship combinations (i.e. comprising a group of related persons but not being classified in the other categories and may or may not include other unrelated persons (e.g. domestic helpers))</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：由其他親屬關係組合所組成（由一羣有親屬關係人士所組成但未能歸入其他類別，可包括或不包括其他無親屬關係的同住人士，例如家庭傭工）</td>
+                            <td>家庭住户数目 - 家庭住户结构：由其他亲属关系组合所组成（由一羣有亲属关系人士所组成但未能归入其他类别，可包括或不包括其他无亲属关系的同住人士，例如家庭佣工）</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_7</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: One-person households (i.e. households with only one person)</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：單人住戶（只有一個人的住戶）</td>
+                            <td>家庭住户数目 - 家庭住户结构：单人住户（只有一个人的住户）</td>
+                        </tr>
+                        <tr>
+                            <td>dhc_8</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Household composition: Non-relative households (i.e. households comprising unrelated person(s) only)</td>
+                            <td>家庭住戶數目 - 家庭住戶結構：非親屬關係住戶（只由一羣無親屬關係人士所組成的住戶）</td>
+                            <td>家庭住户数目 - 家庭住户结构：非亲属关系住户（只由一羣无亲属关系人士所组成的住户）</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Monthly domestic household income: Less than HK$6,000</td>
+                            <td>家庭住戶數目 - 家庭住戶每月收入：少於港元6,000</td>
+                            <td>家庭住户数目 - 家庭住户每月收入：少于港元6,000</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Monthly domestic household income: HK$6,000-9,999</td>
+                            <td>家庭住戶數目 - 家庭住戶每月收入：港元6,000 - 9,999</td>
+                            <td>家庭住户数目 - 家庭住户每月收入：港元6,000 - 9,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Monthly domestic household income: HK$10,000-19,999</td>
+                            <td>家庭住戶數目 - 家庭住戶每月收入：港元10,000 - 19,999</td>
+                            <td>家庭住户数目 - 家庭住户每月收入：港元10,000 - 19,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Monthly domestic household income: HK$20,000-29,999</td>
+                            <td>家庭住戶數目 - 家庭住戶每月收入：港元20,000 - 29,999</td>
+                            <td>家庭住户数目 - 家庭住户每月收入：港元20,000 - 29,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Monthly domestic household income: HK$30,000-39,999</td>
+                            <td>家庭住戶數目 - 家庭住戶每月收入：港元30,000 - 39,999</td>
+                            <td>家庭住户数目 - 家庭住户每月收入：港元30,000 - 39,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Monthly domestic household income: HK$40,000-59,999</td>
+                            <td>家庭住戶數目 - 家庭住戶每月收入：港元40,000 - 59,999</td>
+                            <td>家庭住户数目 - 家庭住户每月收入：港元40,000 - 59,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_7</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Monthly domestic household income: HK$60,000 and over</td>
+                            <td>家庭住戶數目 - 家庭住戶每月收入：港元60,000 及以上</td>
+                            <td>家庭住户数目 - 家庭住户每月收入：港元60,000 及以上</td>
+                        </tr>
+                        <tr>
+                            <td>ma_hh</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly domestic household income (HK$)</td>
+                            <td>家庭住戶每月收入中位數（港元）</td>
+                            <td>家庭住户每月收入中位数（港元）</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_e1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active) - Monthly domestic household income: Less than HK$6,000</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）數目 - 家庭住戶每月收入：少於港元6,000</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）数目 - 家庭住户每月收入：少于港元6,000</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_e2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active) - Monthly domestic household income: HK$6,000-9,999</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）數目 - 家庭住戶每月收入：港元6,000 - 9,999</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）数目 - 家庭住户每月收入：港元6,000 - 9,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_e3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active) - Monthly domestic household income: HK$10,000-19,999</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）數目 - 家庭住戶每月收入：港元10,000 - 19,999</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）数目 - 家庭住户每月收入：港元10,000 - 19,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_e4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active) - Monthly domestic household income: HK$20,000-29,999</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）數目 - 家庭住戶每月收入：港元20,000 - 29,999</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）数目 - 家庭住户每月收入：港元20,000 - 29,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_e5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active) - Monthly domestic household income: HK$30,000-39,999</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）數目 - 家庭住戶每月收入：港元30,000 - 39,999</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）数目 - 家庭住户每月收入：港元30,000 - 39,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_e6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active) - Monthly domestic household income: HK$40,000-59,999</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）數目 - 家庭住戶每月收入：港元40,000 - 59,999</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）数目 - 家庭住户每月收入：港元40,000 - 59,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhi_e7</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active) - Monthly domestic household income: HK$60,000 and over</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）數目 - 家庭住戶每月收入：港元60,000 及以上</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）数目 - 家庭住户每月收入：港元60,000 及以上</td>
+                        </tr>
+                        <tr>
+                            <td>ma_econhh</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly domestic household income (HK$) of economically-active households (i.e. a domestic household with at least one member (excluding foreign domestic helpers) being economically active)</td>
+                            <td>從事經濟活動的家庭住戶（指家庭住戶內除外籍家庭傭工外至少有一名其他成員從事經濟活動）的家庭住戶每月收入中位數（港元）</td>
+                            <td>从事经济活动的家庭住户（指家庭住户内除外籍家庭佣工外至少有一名其他成员从事经济活动）的家庭住户每月收入中位数（港元）</td>
+                        </tr>
+                        <tr>
+                            <td>oq_pub</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of occupied quarters - Public rental housing</td>
+                            <td>有人居住的屋宇單位數目 - 公營租住房屋</td>
+                            <td>有人居住的屋宇单位数目 - 公营租住房屋</td>
+                        </tr>
+                        <tr>
+                            <td>oq_s</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of occupied quarters - Subsidised home ownership housing</td>
+                            <td>有人居住的屋宇單位數目 - 資助自置居所房屋</td>
+                            <td>有人居住的屋宇单位数目 - 资助自置居所房屋</td>
+                        </tr>
+                        <tr>
+                            <td>oq_pri</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of occupied quarters - Private permanent housing</td>
+                            <td>有人居住的屋宇單位數目 - 私人永久性房屋</td>
+                            <td>有人居住的屋宇单位数目 - 私人永久性房屋</td>
+                        </tr>
+                        <tr>
+                            <td>oq_non</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of occupied quarters - Non-domestic housing</td>
+                            <td>有人居住的屋宇單位數目 - 非住宅用房屋</td>
+                            <td>有人居住的屋宇单位数目 - 非住宅用房屋</td>
+                        </tr>
+                        <tr>
+                            <td>oq_tem</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of occupied quarters - Temporary housing</td>
+                            <td>有人居住的屋宇單位數目 - 臨時房屋</td>
+                            <td>有人居住的屋宇单位数目 - 临时房屋</td>
+                        </tr>
+                        <tr>
+                            <td>dh_pub</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Public rental housing</td>
+                            <td>家庭住戶數目 - 公營租住房屋</td>
+                            <td>家庭住户数目 - 公营租住房屋</td>
+                        </tr>
+                        <tr>
+                            <td>dh_s</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Subsidised home ownership housing</td>
+                            <td>家庭住戶數目 - 資助自置居所房屋</td>
+                            <td>家庭住户数目 - 资助自置居所房屋</td>
+                        </tr>
+                        <tr>
+                            <td>dh_pri</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Private permanent housing</td>
+                            <td>家庭住戶數目 - 私人永久性房屋</td>
+                            <td>家庭住户数目 - 私人永久性房屋</td>
+                        </tr>
+                        <tr>
+                            <td>dh_non</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Non-domestic housing</td>
+                            <td>家庭住戶數目 - 非住宅用房屋</td>
+                            <td>家庭住户数目 - 非住宅用房屋</td>
+                        </tr>
+                        <tr>
+                            <td>dh_tem</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Temporary housing</td>
+                            <td>家庭住戶數目 - 臨時房屋</td>
+                            <td>家庭住户数目 - 临时房屋</td>
+                        </tr>
+                        <tr>
+                            <td>pop_pub</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population - Public rental housing</td>
+                            <td>人口 - 公營租住房屋</td>
+                            <td>人口 - 公营租住房屋</td>
+                        </tr>
+                        <tr>
+                            <td>pop_s</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population - Subsidised home ownership housing</td>
+                            <td>人口 - 資助自置居所房屋</td>
+                            <td>人口 - 资助自置居所房屋</td>
+                        </tr>
+                        <tr>
+                            <td>pop_pri</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population - Private permanent housing</td>
+                            <td>人口 - 私人永久性房屋</td>
+                            <td>人口 - 私人永久性房屋</td>
+                        </tr>
+                        <tr>
+                            <td>pop_non</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population - Non-domestic housing</td>
+                            <td>人口 - 非住宅用房屋</td>
+                            <td>人口 - 非住宅用房屋</td>
+                        </tr>
+                        <tr>
+                            <td>pop_tem</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population - Temporary housing</td>
+                            <td>人口 - 臨時房屋</td>
+                            <td>人口 - 临时房屋</td>
+                        </tr>
+                        <tr>
+                            <td>dh_r1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Number of exclusively used rooms (excluding kitchens and toilets/bathrooms): 1 room</td>
+                            <td>家庭住戶數目 - 自用廳房數目（不包括廚房及廁所）：1 個</td>
+                            <td>家庭住户数目 - 自用厅房数目（不包括厨房及厕所）：1 个</td>
+                        </tr>
+                        <tr>
+                            <td>dh_r2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Number of exclusively used rooms (excluding kitchens and toilets/bathrooms): 2 rooms</td>
+                            <td>家庭住戶數目 - 自用廳房數目（不包括廚房及廁所）：2 個</td>
+                            <td>家庭住户数目 - 自用厅房数目（不包括厨房及厕所）：2 个</td>
+                        </tr>
+                        <tr>
+                            <td>dh_r3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Number of exclusively used rooms (excluding kitchens and toilets/bathrooms): 3 rooms</td>
+                            <td>家庭住戶數目 - 自用廳房數目（不包括廚房及廁所）：3 個</td>
+                            <td>家庭住户数目 - 自用厅房数目（不包括厨房及厕所）：3 个</td>
+                        </tr>
+                        <tr>
+                            <td>dh_r4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Number of exclusively used rooms (excluding kitchens and toilets/bathrooms): 4 rooms</td>
+                            <td>家庭住戶數目 - 自用廳房數目（不包括廚房及廁所）：4 個</td>
+                            <td>家庭住户数目 - 自用厅房数目（不包括厨房及厕所）：4 个</td>
+                        </tr>
+                        <tr>
+                            <td>dh_r5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Number of exclusively used rooms (excluding kitchens and toilets/bathrooms): 5 rooms</td>
+                            <td>家庭住戶數目 - 自用廳房數目（不包括廚房及廁所）：5 個</td>
+                            <td>家庭住户数目 - 自用厅房数目（不包括厨房及厕所）：5 个</td>
+                        </tr>
+                        <tr>
+                            <td>dh_r6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Number of exclusively used rooms (excluding kitchens and toilets/bathrooms): 6 rooms and over</td>
+                            <td>家庭住戶數目 - 自用廳房數目（不包括廚房及廁所）：6 個及以上</td>
+                            <td>家庭住户数目 - 自用厅房数目（不包括厨房及厕所）：6 个及以上</td>
+                        </tr>
+                        <tr>
+                            <td>dh_r0</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households without exclusively used rooms</td>
+                            <td>沒有自用廳房的家庭住戶數目</td>
+                            <td>没有自用厅房的家庭住户数目</td>
+                        </tr>
+                        <tr>
+                            <td>dh_ocm</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Tenure of accommodation: Owner-occupier, with mortgage or loan</td>
+                            <td>家庭住戶數目 - 居所租住權：自置，有按揭供款或借貸還款</td>
+                            <td>家庭住户数目 - 居所租住权：自置，有按揭供款或借贷还款</td>
+                        </tr>
+                        <tr>
+                            <td>dh_ocwm</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Tenure of accommodation: Owner-occupier, without mortgage and loan</td>
+                            <td>家庭住戶數目 - 居所租住權：自置，沒有按揭供款及借貸還款</td>
+                            <td>家庭住户数目 - 居所租住权：自置，没有按揭供款及借贷还款</td>
+                        </tr>
+                        <tr>
+                            <td>dh_st</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Tenure of accommodation: Sole tenant</td>
+                            <td>家庭住戶數目 - 居所租住權：全租</td>
+                            <td>家庭住户数目 - 居所租住权：全租</td>
+                        </tr>
+                        <tr>
+                            <td>dh_co</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Tenure of accommodation: Co-tenant / Main tenant / Sub-tenant</td>
+                            <td>家庭住戶數目 - 居所租住權：合租／二房東／三房客</td>
+                            <td>家庭住户数目 - 居所租住权：合租／二房东／三房客</td>
+                        </tr>
+                        <tr>
+                            <td>dh_rf</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Tenure of accommodation: Rent free</td>
+                            <td>家庭住戶數目 - 居所租住權：免交租金</td>
+                            <td>家庭住户数目 - 居所租住权：免交租金</td>
+                        </tr>
+                        <tr>
+                            <td>dh_emp</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households - Tenure of accommodation: Provided by employer</td>
+                            <td>家庭住戶數目 - 居所租住權：由僱主提供</td>
+                            <td>家庭住户数目 - 居所租住权：由雇主提供</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households with mortgage or loan - Monthly mortgage payment and loan repayment: By non-household members only</td>
+                            <td>有按揭供款或借貸還款的家庭住戶數目 - 每月按揭供款及借貸還款：由非住戶成員支付</td>
+                            <td>有按揭供款或借贷还款的家庭住户数目 - 每月按揭供款及借贷还款：由非住户成员支付</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households with mortgage or loan - Monthly mortgage payment and loan repayment: HK$1-3,999</td>
+                            <td>有按揭供款或借貸還款的家庭住戶數目 - 每月按揭供款及借貸還款：港元1 - 3,999</td>
+                            <td>有按揭供款或借贷还款的家庭住户数目 - 每月按揭供款及借贷还款：港元1 - 3,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households with mortgage or loan - Monthly mortgage payment and loan repayment: HK$4,000-5,999</td>
+                            <td>有按揭供款或借貸還款的家庭住戶數目 - 每月按揭供款及借貸還款：港元4,000 - 5,999</td>
+                            <td>有按揭供款或借贷还款的家庭住户数目 - 每月按揭供款及借贷还款：港元4,000 - 5,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households with mortgage or loan - Monthly mortgage payment and loan repayment: HK$6,000-7,999</td>
+                            <td>有按揭供款或借貸還款的家庭住戶數目 - 每月按揭供款及借貸還款：港元6,000 - 7,999</td>
+                            <td>有按揭供款或借贷还款的家庭住户数目 - 每月按揭供款及借贷还款：港元6,000 - 7,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_5</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households with mortgage or loan - Monthly mortgage payment and loan repayment: HK$8,000-9,999</td>
+                            <td>有按揭供款或借貸還款的家庭住戶數目 - 每月按揭供款及借貸還款：港元8,000 - 9,999</td>
+                            <td>有按揭供款或借贷还款的家庭住户数目 - 每月按揭供款及借贷还款：港元8,000 - 9,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_6</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households with mortgage or loan - Monthly mortgage payment and loan repayment: HK$10,000-19,999</td>
+                            <td>有按揭供款或借貸還款的家庭住戶數目 - 每月按揭供款及借貸還款：港元10,000 - 19,999</td>
+                            <td>有按揭供款或借贷还款的家庭住户数目 - 每月按揭供款及借贷还款：港元10,000 - 19,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_7</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households with mortgage or loan - Monthly mortgage payment and loan repayment: HK$20,000 and over</td>
+                            <td>有按揭供款或借貸還款的家庭住戶數目 - 每月按揭供款及借貸還款：港元20,000 及以上</td>
+                            <td>有按揭供款或借贷还款的家庭住户数目 - 每月按揭供款及借贷还款：港元20,000 及以上</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_loan</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly domestic household mortgage payment and loan repayment (HK$)</td>
+                            <td>家庭住戶每月按掲供款及借貸還款（港元）中位數</td>
+                            <td>家庭住户每月按掲供款及借贷还款（港元）中位数</td>
+                        </tr>
+                        <tr>
+                            <td>dhm_lr</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly domestic household mortgage payment and loan repayment to income ratio</td>
+                            <td>家庭住戶每月按掲供款及借貸還款與收入比率中位數</td>
+                            <td>家庭住户每月按掲供款及借贷还款与收入比率中位数</td>
+                        </tr>
+                        <tr>
+                            <td>dhr_1</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households renting the accommodation they occupy - Monthly rent: Less than HK$2,000 (including zero rent households, which include households living in accommodation of friends or relatives without paying any rent with or without permission, main tenant households with total rental receipts from sub-tenant(s) greater than or equal to rent paid, and those households whose quarters were provided free by employers)</td>
+                            <td>居於租住居所的家庭住戶數目 - 每月租金：少於港元 2,000（包括租金金額是零的住戶，這類住戶包括居住在親友家中無論是否得到許可而沒有繳付租金的住戶、向三房客收取的租金總值超過或相等於大租的二房東住戶及由僱主免費提供住所的住戶）</td>
+                            <td>居于租住居所的家庭住户数目 - 每月租金：少于港元 2,000（包括租金金额是零的住户，这类住户包括居住在亲友家中无论是否得到许可而没有缴付租金的住户、向三房客收取的租金总值超过或相等于大租的二房东住户及由雇主免费提供住所的住户）</td>
+                        </tr>
+                        <tr>
+                            <td>dhr_2</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households renting the accommodation they occupy - Monthly rent: HK$2,000-5,999</td>
+                            <td>居於租住居所的家庭住戶數目 - 每月租金：港元2,000 - 5,999</td>
+                            <td>居于租住居所的家庭住户数目 - 每月租金：港元2,000 - 5,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhr_3</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households renting the accommodation they occupy - Monthly rent: HK$6,000-9,999</td>
+                            <td>居於租住居所的家庭住戶數目 - 每月租金：港元6,000 - 9,999</td>
+                            <td>居于租住居所的家庭住户数目 - 每月租金：港元6,000 - 9,999</td>
+                        </tr>
+                        <tr>
+                            <td>dhr_4</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Number of domestic households renting the accommodation they occupy - Monthly rent: HK$10,000 and over</td>
+                            <td>居於租住居所的家庭住戶數目 - 每月租金：港元10,000 及以上</td>
+                            <td>居于租住居所的家庭住户数目 - 每月租金：港元10,000 及以上</td>
+                        </tr>
+                        <tr>
+                            <td>dm_r</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly domestic household rent (HK$)</td>
+                            <td>家庭住戶每月租金（港元）中位數</td>
+                            <td>家庭住户每月租金（港元）中位数</td>
+                        </tr>
+                        <tr>
+                            <td>dmr_ir</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median monthly domestic household rent to income ratio</td>
+                            <td>家庭住戶每月租金與收入比率中位數</td>
+                            <td>家庭住户每月租金与收入比率中位数</td>
+                        </tr>
+                        <tr>
+                            <td>fa_m</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Median floor area of accommodation of domestic households (square metres) (excluding domestic households living in unsheltered accommodation or on board vessels and excluding floor area of common area shared among households)</td>
+                            <td>家庭住戶的居所樓面面積中位數（平方米）（不包括居於非屋宇單位或船艇的家庭住戶，亦不包括與其他住戶共同佔用的樓面面積）</td>
+                            <td>家庭住户的居所楼面面积中位数（平方米）（不包括居于非屋宇单位或船艇的家庭住户，亦不包括与其他住户共同占用的楼面面积）</td>
+                        </tr>
+                        <tr>
+                            <td>pm_hk</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over having internally migrated (i.e. having migrated within the past 5 years (a) from a District Council district to another District Council district; or (b) within a District Council district in the New Territories, from a new town to another new town, or from a new town to other areas in the district or vice versa) - Area of residence 5 years ago: Hong Kong Island</td>
+                            <td>曾作內部遷移（指於過去5年間（a）由一區議會分區遷移至另一區議會分區，或（b）在新界同一區議會分區內，由一新市鎮遷移至另一新市鎮，或由一新市鎮遷移至該區其他地方） 的5歲及以上人口 - 5年前居住地區：香港島</td>
+                            <td>曾作内部迁移（指于过去5年间（a）由一区议会分区迁移至另一区议会分区，或（b）在新界同一区议会分区内，由一新市镇迁移至另一新市镇，或由一新市镇迁移至该区其他地方） 的5岁及以上人口 - 5年前居住地区：香港岛</td>
+                        </tr>
+                        <tr>
+                            <td>pm_kln</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over having internally migrated (i.e. having migrated within the past 5 years (a) from a District Council district to another District Council district; or (b) within a District Council district in the New Territories, from a new town to another new town, or from a new town to other areas in the district or vice versa) - Area of residence 5 years ago: Kowloon</td>
+                            <td>曾作內部遷移（指於過去5年間（a）由一區議會分區遷移至另一區議會分區，或（b）在新界同一區議會分區內，由一新市鎮遷移至另一新市鎮，或由一新市鎮遷移至該區其他地方） 的5歲及以上人口 - 5年前居住地區：九龍</td>
+                            <td>曾作内部迁移（指于过去5年间（a）由一区议会分区迁移至另一区议会分区，或（b）在新界同一区议会分区内，由一新市镇迁移至另一新市镇，或由一新市镇迁移至该区其他地方） 的5岁及以上人口 - 5年前居住地区：九龙</td>
+                        </tr>
+                        <tr>
+                            <td>pm_nt</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over having internally migrated (i.e. having migrated within the past 5 years (a) from a District Council district to another District Council district; or (b) within a District Council district in the New Territories, from a new town to another new town, or from a new town to other areas in the district or vice versa) - Area of residence 5 years ago: New towns</td>
+                            <td>曾作內部遷移（指於過去5年間（a）由一區議會分區遷移至另一區議會分區，或（b）在新界同一區議會分區內，由一新市鎮遷移至另一新市鎮，或由一新市鎮遷移至該區其他地方） 的5歲及以上人口 - 5年前居住地區：新市鎮</td>
+                            <td>曾作内部迁移（指于过去5年间（a）由一区议会分区迁移至另一区议会分区，或（b）在新界同一区议会分区内，由一新市镇迁移至另一新市镇，或由一新市镇迁移至该区其他地方） 的5岁及以上人口 - 5年前居住地区：新市镇</td>
+                        </tr>
+                        <tr>
+                            <td>pm_oth</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over having internally migrated (i.e. having migrated within the past 5 years (a) from a District Council district to another District Council district; or (b) within a District Council district in the New Territories, from a new town to another new town, or from a new town to other areas in the district or vice versa) - Area of residence 5 years ago: Other areas in the New Territories / Marine</td>
+                            <td>曾作內部遷移（指於過去5年間（a）由一區議會分區遷移至另一區議會分區，或（b）在新界同一區議會分區內，由一新市鎮遷移至另一新市鎮，或由一新市鎮遷移至該區其他地方） 的5歲及以上人口 - 5年前居住地區：新界其他地區／水上</td>
+                            <td>曾作内部迁移（指于过去5年间（a）由一区议会分区迁移至另一区议会分区，或（b）在新界同一区议会分区内，由一新市镇迁移至另一新市镇，或由一新市镇迁移至该区其他地方） 的5岁及以上人口 - 5年前居住地区：新界其他地区／水上</td>
+                        </tr>
+                        <tr>
+                            <td>pm_samearea</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over not having internally migrated - Area of residence 5 years ago: Moved home within same area of residence</td>
+                            <td>並無作內部遷移的5歲及以上人口 - 5年前居住地區：曾在同區遷居</td>
+                            <td>并无作内部迁移的5岁及以上人口 - 5年前居住地区：曾在同区迁居</td>
+                        </tr>
+                        <tr>
+                            <td>pm_same</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over not having internally migrated - Area of residence 5 years ago: Remained in same address (including persons who currently live in the same address as 5 years ago but had moved elsewhere during the 5 years and then moved back)</td>
+                            <td>並無作內部遷移的5歲及以上人口 - 5年前居住地區：仍居舊址（包括現住於 5 年前住址，但在 5 年期間曾遷往其他地方，並稍後遷回的人士）</td>
+                            <td>并无作内部迁移的5岁及以上人口 - 5年前居住地区：仍居旧址（包括现住于5 年前住址，但在 5 年期间曾迁往其他地方，并稍后迁回的人士）</td>
+                        </tr>
+                        <tr>
+                            <td>pm_out</td>
+                            <td>String / 字串 / 字串</td>
+                            <td>Not Null</td>
+                            <td>Population aged 5 and over not having internally migrated - Area of residence 5 years ago: Place of residence outside Hong Kong</td>
+                            <td>並無作內部遷移的5歲及以上人口 - 5年前居住地區：居於香港以外地方</td>
+                            <td>并无作内部迁移的5岁及以上人口 - 5年前居住地区：居于香港以外地方</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h1>3 Domains / 定義域 / 定义域</h1>
+            <p>
+                The following section lists the description of domain coded value (if any).<br>以下章節列出定義域編碼值的描述（如有）。<br>以下章节列出定义域编码值的描述（如有）。
+            </p>
+            <div class='er'>
+                <h1>4 Physical Data Model / 實體數據模型 / 实体数据模型</h1>
+                <p>
+                    The following section shows a physical data model diagram depicting the relationship between data layers.<br>以下章節以實體數據模型圖描述數據圖層之間的關係。<br>以下章节以实体数据模型图描述数据图层之间的关系。
+                </p>
+                <img src='data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+DQo8IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iDQogImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+DQo8IS0tIEdlbmVyYXRlZCBieSBncmFwaHZpeiB2ZXJzaW9uIDIuNDguMCAoMjAyMTA3MTcuMTU1NikNCiAtLT4NCjwhLS0gUGFnZXM6IDEgLS0+DQo8c3ZnIHdpZHRoPSIxNTBwdCIgaGVpZ2h0PSI1MjQ0cHQiDQogdmlld0JveD0iMC4wMCAwLjAwIDE1MC4wMCA1MjQ0LjAwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIj4NCjxnIGlkPSJncmFwaDAiIGNsYXNzPSJncmFwaCIgdHJhbnNmb3JtPSJzY2FsZSgxIDEpIHJvdGF0ZSgwKSB0cmFuc2xhdGUoNCA1MjQwKSI+DQo8cG9seWdvbiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSJ0cmFuc3BhcmVudCIgcG9pbnRzPSItNCw0IC00LC01MjQwIDE0NiwtNTI0MCAxNDYsNCAtNCw0Ii8+DQo8IS0tIFNUUFVHXzIxQyAtLT4NCjxnIGlkPSJub2RlMSIgY2xhc3M9Im5vZGUiPg0KPHRpdGxlPlNUUFVHXzIxQzwvdGl0bGU+DQo8cG9seWdvbiBmaWxsPSIjZDRlMWY0IiBzdHJva2U9InRyYW5zcGFyZW50IiBwb2ludHM9IjgsLTQgOCwtNTIzMiAxMzQsLTUyMzIgMTM0LC00IDgsLTQiLz4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNTIwNCA4LC01MjMyIDEzNCwtNTIzMiAxMzQsLTUyMDQgOCwtNTIwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIyNSIgeT0iLTUyMTUuMiIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNi4wMCIgZmlsbD0iIzQyNWI3NyI+U1RQVUdfMjFDPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC01MTc5IDgsLTUyMDQgMTM0LC01MjA0IDEzNCwtNTE3OSA4LC01MTc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNTE4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnN0cHVnPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC01MTU0IDgsLTUxNzkgMTM0LC01MTc5IDEzNCwtNTE1NCA4LC01MTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNTE2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnN0cHVnX2VuZzwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNTEyOSA4LC01MTU0IDEzNCwtNTE1NCAxMzQsLTUxMjkgOCwtNTEyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTUxMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5zdHB1Z19jaGk8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTUxMDQgOCwtNTEyOSAxMzQsLTUxMjkgMTM0LC01MTA0IDgsLTUxMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii01MTEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+dF9wb3A8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTUwNzkgOCwtNTEwNCAxMzQsLTUxMDQgMTM0LC01MDc5IDgsLTUwNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii01MDg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+cG9wX208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTUwNTQgOCwtNTA3OSAxMzQsLTUwNzkgMTM0LC01MDU0IDgsLTUwNTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii01MDYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+cG9wX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTUwMjkgOCwtNTA1NCAxMzQsLTUwNTQgMTM0LC01MDI5IDgsLTUwMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii01MDM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+c3I8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTUwMDQgOCwtNTAyOSAxMzQsLTUwMjkgMTM0LC01MDA0IDgsLTUwMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii01MDEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+YWdlXzE8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ5NzkgOCwtNTAwNCAxMzQsLTUwMDQgMTM0LC00OTc5IDgsLTQ5NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00OTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+YWdlXzI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ5NTQgOCwtNDk3OSAxMzQsLTQ5NzkgMTM0LC00OTU0IDgsLTQ5NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00OTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+YWdlXzM8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ5MjkgOCwtNDk1NCAxMzQsLTQ5NTQgMTM0LC00OTI5IDgsLTQ5MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00OTM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+YWdlXzQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ5MDQgOCwtNDkyOSAxMzQsLTQ5MjkgMTM0LC00OTA0IDgsLTQ5MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00OTEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+YWdlXzU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ4NzkgOCwtNDkwNCAxMzQsLTQ5MDQgMTM0LC00ODc5IDgsLTQ4NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00ODg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+dF9tYTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDg1NCA4LC00ODc5IDEzNCwtNDg3OSAxMzQsLTQ4NTQgOCwtNDg1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ4NjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5tYV9tPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00ODI5IDgsLTQ4NTQgMTM0LC00ODU0IDEzNCwtNDgyOSA4LC00ODI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDgzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm1hX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ4MDQgOCwtNDgyOSAxMzQsLTQ4MjkgMTM0LC00ODA0IDgsLTQ4MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00ODEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+Ym9ybl9oazwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDc3OSA4LC00ODA0IDEzNCwtNDgwNCAxMzQsLTQ3NzkgOCwtNDc3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ3ODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5ib3JuX2NoaTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDc1NCA4LC00Nzc5IDEzNCwtNDc3OSAxMzQsLTQ3NTQgOCwtNDc1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ3NjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5ib3JuX2Vsc2U8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ3MjkgOCwtNDc1NCAxMzQsLTQ3NTQgMTM0LC00NzI5IDgsLTQ3MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NzM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZXRobl9jaGk8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ3MDQgOCwtNDcyOSAxMzQsLTQ3MjkgMTM0LC00NzA0IDgsLTQ3MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NzEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZXRobl9waGk8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ2NzkgOCwtNDcwNCAxMzQsLTQ3MDQgMTM0LC00Njc5IDgsLTQ2NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00Njg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZXRobl9pbmQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ2NTQgOCwtNDY3OSAxMzQsLTQ2NzkgMTM0LC00NjU0IDgsLTQ2NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NjYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZXRobl93aDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDYyOSA4LC00NjU0IDEzNCwtNDY1NCAxMzQsLTQ2MjkgOCwtNDYyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ2MzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5ldGhuX290aDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDYwNCA4LC00NjI5IDEzNCwtNDYyOSAxMzQsLTQ2MDQgOCwtNDYwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ2MTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5tc19ubV9tPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00NTc5IDgsLTQ2MDQgMTM0LC00NjA0IDEzNCwtNDU3OSA4LC00NTc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDU4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm1zX21hX208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ1NTQgOCwtNDU3OSAxMzQsLTQ1NzkgMTM0LC00NTU0IDgsLTQ1NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bXNfd2luX208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ1MjkgOCwtNDU1NCAxMzQsLTQ1NTQgMTM0LC00NTI5IDgsLTQ1MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NTM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bXNfZGl2X208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ1MDQgOCwtNDUyOSAxMzQsLTQ1MjkgMTM0LC00NTA0IDgsLTQ1MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NTEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bXNfc2VwX208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ0NzkgOCwtNDUwNCAxMzQsLTQ1MDQgMTM0LC00NDc5IDgsLTQ0NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NDg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bXNfbm1fZjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDQ1NCA4LC00NDc5IDEzNCwtNDQ3OSAxMzQsLTQ0NTQgOCwtNDQ1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ0NjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5tc19tX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ0MjkgOCwtNDQ1NCAxMzQsLTQ0NTQgMTM0LC00NDI5IDgsLTQ0MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NDM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bXNfd2luX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQ0MDQgOCwtNDQyOSAxMzQsLTQ0MjkgMTM0LC00NDA0IDgsLTQ0MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00NDEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bXNfZGl2X2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQzNzkgOCwtNDQwNCAxMzQsLTQ0MDQgMTM0LC00Mzc5IDgsLTQzNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00Mzg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bXNfc2VwX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQzNTQgOCwtNDM3OSAxMzQsLTQzNzkgMTM0LC00MzU0IDgsLTQzNTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00MzYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+dWxfY2FuPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MzI5IDgsLTQzNTQgMTM0LC00MzU0IDEzNCwtNDMyOSA4LC00MzI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDMzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnVsX3B1dDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDMwNCA4LC00MzI5IDEzNCwtNDMyOSAxMzQsLTQzMDQgOCwtNDMwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQzMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij51bF9vdGhjaGk8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQyNzkgOCwtNDMwNCAxMzQsLTQzMDQgMTM0LC00Mjc5IDgsLTQyNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00Mjg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+dWxfZW5nPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MjU0IDgsLTQyNzkgMTM0LC00Mjc5IDEzNCwtNDI1NCA4LC00MjU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDI2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnVsX290aDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDIyOSA4LC00MjU0IDEzNCwtNDI1NCAxMzQsLTQyMjkgOCwtNDIyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQyMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5yZWFkY2hpX2FibGVwY3RuPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MjA0IDgsLTQyMjkgMTM0LC00MjI5IDEzNCwtNDIwNCA4LC00MjA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDIxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnJlYWRlbmdfYWJsZXBjdG48L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQxNzkgOCwtNDIwNCAxMzQsLTQyMDQgMTM0LC00MTc5IDgsLTQxNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00MTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3JpdGVjaGlfYWJsZXBjdG48L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQxNTQgOCwtNDE3OSAxMzQsLTQxNzkgMTM0LC00MTU0IDgsLTQxNTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00MTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3JpdGVlbmdfYWJsZXBjdG48L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQxMjkgOCwtNDE1NCAxMzQsLTQxNTQgMTM0LC00MTI5IDgsLTQxMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00MTM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZWR1X3ByZXByaTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNDEwNCA4LC00MTI5IDEzNCwtNDEyOSAxMzQsLTQxMDQgOCwtNDEwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQxMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5lZHVfcHJpPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MDc5IDgsLTQxMDQgMTM0LC00MTA0IDEzNCwtNDA3OSA4LC00MDc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDA4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmVkdV9sc2VkPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MDU0IDgsLTQwNzkgMTM0LC00MDc5IDEzNCwtNDA1NCA4LC00MDU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDA2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmVkdV91c2VjPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MDI5IDgsLTQwNTQgMTM0LC00MDU0IDEzNCwtNDAyOSA4LC00MDI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNDAzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmVkdV9kaXA8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTQwMDQgOCwtNDAyOSAxMzQsLTQwMjkgMTM0LC00MDA0IDgsLTQwMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii00MDEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZWR1X3N1YjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzk3OSA4LC00MDA0IDEzNCwtNDAwNCAxMzQsLTM5NzkgOCwtMzk3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM5ODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5lZHVfZGVnPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zOTU0IDgsLTM5NzkgMTM0LC0zOTc5IDEzNCwtMzk1NCA4LC0zOTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzk2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBsc19zYW1lPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zOTI5IDgsLTM5NTQgMTM0LC0zOTU0IDEzNCwtMzkyOSA4LC0zOTI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzkzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBsc19kaWZmX2hrPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zOTA0IDgsLTM5MjkgMTM0LC0zOTI5IDEzNCwtMzkwNCA4LC0zOTA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzkxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBsc19kaWZmX2tsbjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzg3OSA4LC0zOTA0IDEzNCwtMzkwNCAxMzQsLTM4NzkgOCwtMzg3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM4ODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbHNfZGlmZl9udDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzg1NCA4LC0zODc5IDEzNCwtMzg3OSAxMzQsLTM4NTQgOCwtMzg1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM4NjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5zX2RpZmZfb3RoPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zODI5IDgsLTM4NTQgMTM0LC0zODU0IDEzNCwtMzgyOSA4LC0zODI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzgzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnRfbGY8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM4MDQgOCwtMzgyOSAxMzQsLTM4MjkgMTM0LC0zODA0IDgsLTM4MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zODEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bGZfbTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzc3OSA4LC0zODA0IDEzNCwtMzgwNCAxMzQsLTM3NzkgOCwtMzc3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM3ODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5sZl9mPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zNzU0IDgsLTM3NzkgMTM0LC0zNzc5IDEzNCwtMzc1NCA4LC0zNzU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzc2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmxmcHJfdDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzcyOSA4LC0zNzU0IDEzNCwtMzc1NCAxMzQsLTM3MjkgOCwtMzcyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM3MzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5sZnByX208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM3MDQgOCwtMzcyOSAxMzQsLTM3MjkgMTM0LC0zNzA0IDgsLTM3MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNzEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bGZwcl9mPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zNjc5IDgsLTM3MDQgMTM0LC0zNzA0IDEzNCwtMzY3OSA4LC0zNjc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzY4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnRfd3A8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM2NTQgOCwtMzY3OSAxMzQsLTM2NzkgMTM0LC0zNjU0IDgsLTM2NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNjYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfZWU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM2MjkgOCwtMzY1NCAxMzQsLTM2NTQgMTM0LC0zNjI5IDgsLTM2MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNjM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfZXI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM2MDQgOCwtMzYyOSAxMzQsLTM2MjkgMTM0LC0zNjA0IDgsLTM2MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNjEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3Bfc2U8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM1NzkgOCwtMzYwNCAxMzQsLTM2MDQgMTM0LC0zNTc5IDgsLTM1NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfZnc8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM1NTQgOCwtMzU3OSAxMzQsLTM1NzkgMTM0LC0zNTU0IDgsLTM1NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+dF9ud3A8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM1MjkgOCwtMzU1NCAxMzQsLTM1NTQgMTM0LC0zNTI5IDgsLTM1MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNTM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bndwX2htPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zNTA0IDgsLTM1MjkgMTM0LC0zNTI5IDEzNCwtMzUwNCA4LC0zNTA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzUxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm53cF9zdDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzQ3OSA4LC0zNTA0IDEzNCwtMzUwNCAxMzQsLTM0NzkgOCwtMzQ3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM0ODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5ud3BfcmU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM0NTQgOCwtMzQ3OSAxMzQsLTM0NzkgMTM0LC0zNDU0IDgsLTM0NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNDYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bndwX2NhcmU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTM0MjkgOCwtMzQ1NCAxMzQsLTM0NTQgMTM0LC0zNDI5IDgsLTM0MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zNDM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bndwX290aDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzQwNCA4LC0zNDI5IDEzNCwtMzQyOSAxMzQsLTM0MDQgOCwtMzQwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM0MTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbHdfc2FtZTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzM3OSA4LC0zNDA0IDEzNCwtMzQwNCAxMzQsLTMzNzkgOCwtMzM3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTMzODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbHdfZGlmZl9oazwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzM1NCA4LC0zMzc5IDEzNCwtMzM3OSAxMzQsLTMzNTQgOCwtMzM1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTMzNjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbHdfZGlmZl9rbG48L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTMzMjkgOCwtMzM1NCAxMzQsLTMzNTQgMTM0LC0zMzI5IDgsLTMzMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMzM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+cGx3X2RpZmZfbnQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTMzMDQgOCwtMzMyOSAxMzQsLTMzMjkgMTM0LC0zMzA0IDgsLTMzMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMzEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+cGx3X2RpZmZfb3RoPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zMjc5IDgsLTMzMDQgMTM0LC0zMzA0IDEzNCwtMzI3OSA4LC0zMjc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzI4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBsd19ub2ZpeDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzI1NCA4LC0zMjc5IDEzNCwtMzI3OSAxMzQsLTMyNTQgOCwtMzI1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTMyNjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbHdfaG08L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTMyMjkgOCwtMzI1NCAxMzQsLTMyNTQgMTM0LC0zMjI5IDgsLTMyMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMjM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+cGx3X291dDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzIwNCA4LC0zMjI5IDEzNCwtMzIyOSAxMzQsLTMyMDQgOCwtMzIwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTMyMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5tZWFybl94ZmRoXzE8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTMxNzkgOCwtMzIwNCAxMzQsLTMyMDQgMTM0LC0zMTc5IDgsLTMxNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaF8yPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zMTU0IDgsLTMxNzkgMTM0LC0zMTc5IDEzNCwtMzE1NCA4LC0zMTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzE2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm1lYXJuX3hmZGhfMzwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzEyOSA4LC0zMTU0IDEzNCwtMzE1NCAxMzQsLTMxMjkgOCwtMzEyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTMxMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5tZWFybl94ZmRoXzQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTMxMDQgOCwtMzEyOSAxMzQsLTMxMjkgMTM0LC0zMTA0IDgsLTMxMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMTEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaF81PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zMDc5IDgsLTMxMDQgMTM0LC0zMTA0IDEzNCwtMzA3OSA4LC0zMDc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzA4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm1lYXJuX3hmZGhfNjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzA1NCA4LC0zMDc5IDEzNCwtMzA3OSAxMzQsLTMwNTQgOCwtMzA1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTMwNjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5tZWFybl94ZmRoXzc8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTMwMjkgOCwtMzA1NCAxMzQsLTMwNTQgMTM0LC0zMDI5IDgsLTMwMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMDM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+dF9tbWVhcm48L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTMwMDQgOCwtMzAyOSAxMzQsLTMwMjkgMTM0LC0zMDA0IDgsLTMwMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMDEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bW1lYXJuX208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI5NzkgOCwtMzAwNCAxMzQsLTMwMDQgMTM0LC0yOTc5IDgsLTI5NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yOTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bW1lYXJuX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI5NTQgOCwtMjk3OSAxMzQsLTI5NzkgMTM0LC0yOTU0IDgsLTI5NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yOTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaGZ3XzE8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI5MjkgOCwtMjk1NCAxMzQsLTI5NTQgMTM0LC0yOTI5IDgsLTI5MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yOTM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaGZ3XzI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI5MDQgOCwtMjkyOSAxMzQsLTI5MjkgMTM0LC0yOTA0IDgsLTI5MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yOTEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaGZ3XzM8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI4NzkgOCwtMjkwNCAxMzQsLTI5MDQgMTM0LC0yODc5IDgsLTI4NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yODg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaGZ3XzQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI4NTQgOCwtMjg3OSAxMzQsLTI4NzkgMTM0LC0yODU0IDgsLTI4NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yODYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaGZ3XzU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI4MjkgOCwtMjg1NCAxMzQsLTI4NTQgMTM0LC0yODI5IDgsLTI4MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yODM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaGZ3XzY8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI4MDQgOCwtMjgyOSAxMzQsLTI4MjkgMTM0LC0yODA0IDgsLTI4MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yODEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWVhcm5feGZkaGZ3Xzc8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI3NzkgOCwtMjgwNCAxMzQsLTI4MDQgMTM0LC0yNzc5IDgsLTI3NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yNzg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+dF9tbWVhcm5feGZkaDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjc1NCA4LC0yNzc5IDEzNCwtMjc3OSAxMzQsLTI3NTQgOCwtMjc1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTI3NjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5tbWVhcm5feGZkaF9tPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yNzI5IDgsLTI3NTQgMTM0LC0yNzU0IDEzNCwtMjcyOSA4LC0yNzI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjczNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm1tZWFybl94ZmRoX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI3MDQgOCwtMjcyOSAxMzQsLTI3MjkgMTM0LC0yNzA0IDgsLTI3MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yNzEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfYTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjY3OSA4LC0yNzA0IDEzNCwtMjcwNCAxMzQsLTI2NzkgOCwtMjY3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTI2ODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij53cF9iPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yNjU0IDgsLTI2NzkgMTM0LC0yNjc5IDEzNCwtMjY1NCA4LC0yNjU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjY2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndwX2M8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI2MjkgOCwtMjY1NCAxMzQsLTI2NTQgMTM0LC0yNjI5IDgsLTI2MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yNjM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfZDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjYwNCA4LC0yNjI5IDEzNCwtMjYyOSAxMzQsLTI2MDQgOCwtMjYwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTI2MTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij53cF9lPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yNTc5IDgsLTI2MDQgMTM0LC0yNjA0IDEzNCwtMjU3OSA4LC0yNTc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjU4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndwX2Y8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI1NTQgOCwtMjU3OSAxMzQsLTI1NzkgMTM0LC0yNTU0IDgsLTI1NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yNTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfZzwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjUyOSA4LC0yNTU0IDEzNCwtMjU1NCAxMzQsLTI1MjkgOCwtMjUyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTI1MzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij53cF9oPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yNTA0IDgsLTI1MjkgMTM0LC0yNTI5IDEzNCwtMjUwNCA4LC0yNTA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjUxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndwX2k8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI0NzkgOCwtMjUwNCAxMzQsLTI1MDQgMTM0LC0yNDc5IDgsLTI0NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yNDg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfajwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjQ1NCA4LC0yNDc5IDEzNCwtMjQ3OSAxMzQsLTI0NTQgOCwtMjQ1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTI0NjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij53cF9rPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yNDI5IDgsLTI0NTQgMTM0LC0yNDU0IDEzNCwtMjQyOSA4LC0yNDI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjQzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndwX2w8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTI0MDQgOCwtMjQyOSAxMzQsLTI0MjkgMTM0LC0yNDA0IDgsLTI0MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yNDEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfbTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjM3OSA4LC0yNDA0IDEzNCwtMjQwNCAxMzQsLTIzNzkgOCwtMjM3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTIzODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij53cF9uPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMzU0IDgsLTIzNzkgMTM0LC0yMzc5IDEzNCwtMjM1NCA4LC0yMzU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjM2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndwX288L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTIzMjkgOCwtMjM1NCAxMzQsLTIzNTQgMTM0LC0yMzI5IDgsLTIzMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yMzM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfcDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjMwNCA4LC0yMzI5IDEzNCwtMjMyOSAxMzQsLTIzMDQgOCwtMjMwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTIzMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij53cF9xPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMjc5IDgsLTIzMDQgMTM0LC0yMzA0IDEzNCwtMjI3OSA4LC0yMjc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjI4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndwX3I8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTIyNTQgOCwtMjI3OSAxMzQsLTIyNzkgMTM0LC0yMjU0IDgsLTIyNTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yMjYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+d3BfczwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjIyOSA4LC0yMjU0IDEzNCwtMjI1NCAxMzQsLTIyMjkgOCwtMjIyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTIyMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij53cF90PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMjA0IDgsLTIyMjkgMTM0LC0yMjI5IDEzNCwtMjIwNCA4LC0yMjA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjIxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndocl8xPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMTc5IDgsLTIyMDQgMTM0LC0yMjA0IDEzNCwtMjE3OSA4LC0yMTc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjE4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndocl8yPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMTU0IDgsLTIxNzkgMTM0LC0yMTc5IDEzNCwtMjE1NCA4LC0yMTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjE2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndocl8zPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMTI5IDgsLTIxNTQgMTM0LC0yMTU0IDEzNCwtMjEyOSA4LC0yMTI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjEzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndocl80PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMTA0IDgsLTIxMjkgMTM0LC0yMTI5IDEzNCwtMjEwNCA4LC0yMTA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjExMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndocl81PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMDc5IDgsLTIxMDQgMTM0LC0yMTA0IDEzNCwtMjA3OSA4LC0yMDc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjA4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPndocl82PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMDU0IDgsLTIwNzkgMTM0LC0yMDc5IDEzNCwtMjA1NCA4LC0yMDU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjA2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMDI5IDgsLTIwNTQgMTM0LC0yMDU0IDEzNCwtMjAyOSA4LC0yMDI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjAzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoel8xPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMDA0IDgsLTIwMjkgMTM0LC0yMDI5IDEzNCwtMjAwNCA4LC0yMDA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMjAxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoel8yPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xOTc5IDgsLTIwMDQgMTM0LC0yMDA0IDEzNCwtMTk3OSA4LC0xOTc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTk4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoel8zPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xOTU0IDgsLTE5NzkgMTM0LC0xOTc5IDEzNCwtMTk1NCA4LC0xOTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTk2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoel80PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xOTI5IDgsLTE5NTQgMTM0LC0xOTU0IDEzNCwtMTkyOSA4LC0xOTI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTkzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoel81PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xOTA0IDgsLTE5MjkgMTM0LC0xOTI5IDEzNCwtMTkwNCA4LC0xOTA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTkxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoel82PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xODc5IDgsLTE5MDQgMTM0LC0xOTA0IDEzNCwtMTg3OSA4LC0xODc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTg4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmFkaHo8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE4NTQgOCwtMTg3OSAxMzQsLTE4NzkgMTM0LC0xODU0IDgsLTE4NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xODYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzE8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE4MjkgOCwtMTg1NCAxMzQsLTE4NTQgMTM0LC0xODI5IDgsLTE4MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xODM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE4MDQgOCwtMTgyOSAxMzQsLTE4MjkgMTM0LC0xODA0IDgsLTE4MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xODEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzM8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE3NzkgOCwtMTgwNCAxMzQsLTE4MDQgMTM0LC0xNzc5IDgsLTE3NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNzg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE3NTQgOCwtMTc3OSAxMzQsLTE3NzkgMTM0LC0xNzU0IDgsLTE3NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNzYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE3MjkgOCwtMTc1NCAxMzQsLTE3NTQgMTM0LC0xNzI5IDgsLTE3MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNzM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzY8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE3MDQgOCwtMTcyOSAxMzQsLTE3MjkgMTM0LC0xNzA0IDgsLTE3MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNzEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzc8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE2NzkgOCwtMTcwNCAxMzQsLTE3MDQgMTM0LC0xNjc5IDgsLTE2NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNjg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhjXzg8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE2NTQgOCwtMTY3OSAxMzQsLTE2NzkgMTM0LC0xNjU0IDgsLTE2NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNjYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpXzE8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE2MjkgOCwtMTY1NCAxMzQsLTE2NTQgMTM0LC0xNjI5IDgsLTE2MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNjM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpXzI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE2MDQgOCwtMTYyOSAxMzQsLTE2MjkgMTM0LC0xNjA0IDgsLTE2MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNjEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpXzM8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE1NzkgOCwtMTYwNCAxMzQsLTE2MDQgMTM0LC0xNTc5IDgsLTE1NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpXzQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE1NTQgOCwtMTU3OSAxMzQsLTE1NzkgMTM0LC0xNTU0IDgsLTE1NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpXzU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE1MjkgOCwtMTU1NCAxMzQsLTE1NTQgMTM0LC0xNTI5IDgsLTE1MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNTM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpXzY8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE1MDQgOCwtMTUyOSAxMzQsLTE1MjkgMTM0LC0xNTA0IDgsLTE1MDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNTEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpXzc8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE0NzkgOCwtMTUwNCAxMzQsLTE1MDQgMTM0LC0xNDc5IDgsLTE0NzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNDg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+bWFfaGg8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTE0NTQgOCwtMTQ3OSAxMzQsLTE0NzkgMTM0LC0xNDU0IDgsLTE0NTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xNDYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpX2UxPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xNDI5IDgsLTE0NTQgMTM0LC0xNDU0IDEzNCwtMTQyOSA4LC0xNDI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTQzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoaV9lMjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTQwNCA4LC0xNDI5IDEzNCwtMTQyOSAxMzQsLTE0MDQgOCwtMTQwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTE0MTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaGlfZTM8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTEzNzkgOCwtMTQwNCAxMzQsLTE0MDQgMTM0LC0xMzc5IDgsLTEzNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMzg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpX2U0PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xMzU0IDgsLTEzNzkgMTM0LC0xMzc5IDEzNCwtMTM1NCA4LC0xMzU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTM2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoaV9lNTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTMyOSA4LC0xMzU0IDEzNCwtMTM1NCAxMzQsLTEzMjkgOCwtMTMyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTEzMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaGlfZTY8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTEzMDQgOCwtMTMyOSAxMzQsLTEzMjkgMTM0LC0xMzA0IDgsLTEzMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMzEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhpX2U3PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xMjc5IDgsLTEzMDQgMTM0LC0xMzA0IDEzNCwtMTI3OSA4LC0xMjc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTI4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm1hX2Vjb25oaDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTI1NCA4LC0xMjc5IDEzNCwtMTI3OSAxMzQsLTEyNTQgOCwtMTI1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTEyNjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5vcV9wdWI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTEyMjkgOCwtMTI1NCAxMzQsLTEyNTQgMTM0LC0xMjI5IDgsLTEyMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMjM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+b3FfczwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTIwNCA4LC0xMjI5IDEzNCwtMTIyOSAxMzQsLTEyMDQgOCwtMTIwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTEyMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5vcV9wcmk8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTExNzkgOCwtMTIwNCAxMzQsLTEyMDQgMTM0LC0xMTc5IDgsLTExNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+b3Ffbm9uPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xMTU0IDgsLTExNzkgMTM0LC0xMTc5IDEzNCwtMTE1NCA4LC0xMTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTE2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPm9xX3RlbTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTEyOSA4LC0xMTU0IDEzNCwtMTE1NCAxMzQsLTExMjkgOCwtMTEyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTExMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaF9wdWI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTExMDQgOCwtMTEyOSAxMzQsLTExMjkgMTM0LC0xMTA0IDgsLTExMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMTEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfczwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTA3OSA4LC0xMTA0IDEzNCwtMTEwNCAxMzQsLTEwNzkgOCwtMTA3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTEwODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaF9wcmk8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTEwNTQgOCwtMTA3OSAxMzQsLTEwNzkgMTM0LC0xMDU0IDgsLTEwNTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMDYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfbm9uPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xMDI5IDgsLTEwNTQgMTM0LC0xMDU0IDEzNCwtMTAyOSA4LC0xMDI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMTAzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoX3RlbTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTAwNCA4LC0xMDI5IDEzNCwtMTAyOSAxMzQsLTEwMDQgOCwtMTAwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTEwMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wb3BfcHViPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC05NzkgOCwtMTAwNCAxMzQsLTEwMDQgMTM0LC05NzkgOCwtOTc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItOTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+cG9wX3M8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTk1NCA4LC05NzkgMTM0LC05NzkgMTM0LC05NTQgOCwtOTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItOTYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+cG9wX3ByaTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtOTI5IDgsLTk1NCAxMzQsLTk1NCAxMzQsLTkyOSA4LC05MjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii05MzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wb3Bfbm9uPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC05MDQgOCwtOTI5IDEzNCwtOTI5IDEzNCwtOTA0IDgsLTkwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTkxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBvcF90ZW08L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTg3OSA4LC05MDQgMTM0LC05MDQgMTM0LC04NzkgOCwtODc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItODg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcjE8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTg1NCA4LC04NzkgMTM0LC04NzkgMTM0LC04NTQgOCwtODU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItODYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcjI8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTgyOSA4LC04NTQgMTM0LC04NTQgMTM0LC04MjkgOCwtODI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItODM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcjM8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTgwNCA4LC04MjkgMTM0LC04MjkgMTM0LC04MDQgOCwtODA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItODEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcjQ8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTc3OSA4LC04MDQgMTM0LC04MDQgMTM0LC03NzkgOCwtNzc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNzg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcjU8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTc1NCA4LC03NzkgMTM0LC03NzkgMTM0LC03NTQgOCwtNzU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNzYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcjY8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTcyOSA4LC03NTQgMTM0LC03NTQgMTM0LC03MjkgOCwtNzI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNzM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcjA8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTcwNCA4LC03MjkgMTM0LC03MjkgMTM0LC03MDQgOCwtNzA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNzEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfb2NtPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC02NzkgOCwtNzA0IDEzNCwtNzA0IDEzNCwtNjc5IDgsLTY3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTY4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRoX29jd208L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTY1NCA4LC02NzkgMTM0LC02NzkgMTM0LC02NTQgOCwtNjU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNjYyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfc3Q8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTYyOSA4LC02NTQgMTM0LC02NTQgMTM0LC02MjkgOCwtNjI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNjM3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfY288L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTYwNCA4LC02MjkgMTM0LC02MjkgMTM0LC02MDQgOCwtNjA0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNjEyLjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfcmY8L3RleHQ+DQo8cG9seWdvbiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBwb2ludHM9IjgsLTU3OSA4LC02MDQgMTM0LC02MDQgMTM0LC01NzkgOCwtNTc5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNTg3LjgiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2Esc2Fucy1TZXJpZiIgZm9udC1zaXplPSIxNC4wMCIgZmlsbD0iIzQyNWI3NyI+ZGhfZW1wPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC01NTQgOCwtNTc5IDEzNCwtNTc5IDEzNCwtNTU0IDgsLTU1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTU2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV8xPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC01MjkgOCwtNTU0IDEzNCwtNTU0IDEzNCwtNTI5IDgsLTUyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTUzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV8yPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC01MDQgOCwtNTI5IDEzNCwtNTI5IDEzNCwtNTA0IDgsLTUwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTUxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV8zPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00NzkgOCwtNTA0IDEzNCwtNTA0IDEzNCwtNDc5IDgsLTQ3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV80PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00NTQgOCwtNDc5IDEzNCwtNDc5IDEzNCwtNDU0IDgsLTQ1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQ2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV81PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MjkgOCwtNDU0IDEzNCwtNDU0IDEzNCwtNDI5IDgsLTQyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV82PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00MDQgOCwtNDI5IDEzNCwtNDI5IDEzNCwtNDA0IDgsLTQwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTQxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV83PC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zNzkgOCwtNDA0IDEzNCwtNDA0IDEzNCwtMzc5IDgsLTM3OSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM4Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV9sb2FuPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0zNTQgOCwtMzc5IDEzNCwtMzc5IDEzNCwtMzU0IDgsLTM1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTM2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRobV9scjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzI5IDgsLTM1NCAxMzQsLTM1NCAxMzQsLTMyOSA4LC0zMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaHJfMTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMzA0IDgsLTMyOSAxMzQsLTMyOSAxMzQsLTMwNCA4LC0zMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0zMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaHJfMjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjc5IDgsLTMwNCAxMzQsLTMwNCAxMzQsLTI3OSA4LC0yNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaHJfMzwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjU0IDgsLTI3OSAxMzQsLTI3OSAxMzQsLTI1NCA4LC0yNTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yNjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kaHJfNDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjI5IDgsLTI1NCAxMzQsLTI1NCAxMzQsLTIyOSA4LC0yMjkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0yMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5kbV9yPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0yMDQgOCwtMjI5IDEzNCwtMjI5IDEzNCwtMjA0IDgsLTIwNCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTIxMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPmRtcl9pcjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTc5IDgsLTIwNCAxMzQsLTIwNCAxMzQsLTE3OSA4LC0xNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xODcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5mYV9tPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xNTQgOCwtMTc5IDEzNCwtMTc5IDEzNCwtMTU0IDgsLTE1NCIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTE2Mi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBtX2hrPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC0xMjkgOCwtMTU0IDEzNCwtMTU0IDEzNCwtMTI5IDgsLTEyOSIvPg0KPHRleHQgdGV4dC1hbmNob3I9InN0YXJ0IiB4PSIxMyIgeT0iLTEzNy44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBtX2tsbjwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMTA0IDgsLTEyOSAxMzQsLTEyOSAxMzQsLTEwNCA4LC0xMDQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMTIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbV9udDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNzkgOCwtMTA0IDEzNCwtMTA0IDEzNCwtNzkgOCwtNzkiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii04Ny44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBtX290aDwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtNTQgOCwtNzkgMTM0LC03OSAxMzQsLTU0IDgsLTU0Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItNjIuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbV9zYW1lYXJlYTwvdGV4dD4NCjxwb2x5Z29uIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHBvaW50cz0iOCwtMjkgOCwtNTQgMTM0LC01NCAxMzQsLTI5IDgsLTI5Ii8+DQo8dGV4dCB0ZXh0LWFuY2hvcj0ic3RhcnQiIHg9IjEzIiB5PSItMzcuOCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxzYW5zLVNlcmlmIiBmb250LXNpemU9IjE0LjAwIiBmaWxsPSIjNDI1Yjc3Ij5wbV9zYW1lPC90ZXh0Pg0KPHBvbHlnb24gZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgcG9pbnRzPSI4LC00IDgsLTI5IDEzNCwtMjkgMTM0LC00IDgsLTQiLz4NCjx0ZXh0IHRleHQtYW5jaG9yPSJzdGFydCIgeD0iMTMiIHk9Ii0xMi44IiBmb250LWZhbWlseT0iSGVsdmV0aWNhLHNhbnMtU2VyaWYiIGZvbnQtc2l6ZT0iMTQuMDAiIGZpbGw9IiM0MjViNzciPnBtX291dDwvdGV4dD4NCjwvZz4NCjwvZz4NCjwvc3ZnPg0K'>
+            </div>
+        </div>
+    </body>
+</html>
