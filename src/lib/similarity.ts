@@ -3,6 +3,8 @@ import type { BlockDefinition, StpugFeature, StpugProperties } from './types'
 /** A profile is a set of unit-normalised share vectors, one per attribute block. */
 export type Profile = Map<string, number[]>
 export type SimilarityMap = Map<string, number>
+/** Relative weight per attribute block. Missing blocks default to 1. */
+export type BlockWeights = Record<string, number>
 
 export interface ScoreDomain {
   min: number
@@ -47,10 +49,9 @@ export function prepareProfile(properties: StpugProperties, blocks: BlockDefinit
   return profile
 }
 
-/** Mean of the per-block cosine similarities over the blocks both profiles have. */
-export function blockCosine(a: Profile, b: Profile): number | null {
-  let total = 0
-  let common = 0
+/** Per-block cosine similarities over the blocks both profiles have. */
+export function blockScores(a: Profile, b: Profile): Map<string, number> {
+  const scores = new Map<string, number>()
 
   for (const [id, left] of a) {
     const right = b.get(id)
@@ -60,17 +61,36 @@ export function blockCosine(a: Profile, b: Profile): number | null {
     for (let index = 0; index < left.length; index += 1) {
       dot += left[index] * right[index]
     }
-    total += dot
-    common += 1
+    scores.set(id, clamp(dot, 0, 1))
   }
 
-  return common === 0 ? null : clamp(total / common, 0, 1)
+  return scores
+}
+
+/**
+ * Weighted mean of the per-block cosine similarities over the blocks both
+ * profiles have. Blocks without an explicit weight count as 1, which keeps the
+ * unweighted (equal-domain) score unchanged.
+ */
+export function blockCosine(a: Profile, b: Profile, weights?: BlockWeights): number | null {
+  let total = 0
+  let weightSum = 0
+
+  for (const [id, score] of blockScores(a, b)) {
+    const weight = weights?.[id] ?? 1
+    if (weight <= 0) continue
+    total += score * weight
+    weightSum += weight
+  }
+
+  return weightSum === 0 ? null : clamp(total / weightSum, 0, 1)
 }
 
 export function computeSimilarities(
   reference: StpugFeature,
   features: StpugFeature[],
   blocks: BlockDefinition[],
+  weights?: BlockWeights,
 ): SimilarityMap {
   const referenceProfile = prepareProfile(reference.properties, blocks)
   const scores: SimilarityMap = new Map()
@@ -82,7 +102,11 @@ export function computeSimilarities(
       continue
     }
 
-    const score = blockCosine(referenceProfile, prepareProfile(feature.properties, blocks))
+    const score = blockCosine(
+      referenceProfile,
+      prepareProfile(feature.properties, blocks),
+      weights,
+    )
     if (score !== null) scores.set(id, score)
   }
 

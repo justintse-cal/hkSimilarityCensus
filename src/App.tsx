@@ -2,13 +2,14 @@ import { MapIcon, PlayIcon, SlidersHorizontalIcon, SparklesIcon } from 'lucide-r
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
 import { AboutDialog } from '@/components/AboutDialog'
+import { AttributeBreakdown } from '@/components/AttributeBreakdown'
 import { BlockSelector } from '@/components/BlockSelector'
 import { DetailCard } from '@/components/DetailCard'
 import { Histogram } from '@/components/Histogram'
 import { Legend } from '@/components/Legend'
 import { LoadingOverlay } from '@/components/LoadingOverlay'
 import { MapPanel } from '@/components/MapPanel'
-import { ReferencePicker } from '@/components/ReferencePicker'
+import { ProfilePanel } from '@/components/ProfilePanel'
 import { TopList } from '@/components/TopList'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -21,17 +22,20 @@ import {
 } from '@/components/ui/card'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import dictionaryJson from '@/data/fields.json'
-import { loadData, type LoadProgress } from '@/lib/data'
+import { loadData } from '@/lib/data'
 import { formatDate, formatInteger } from '@/lib/format'
 import { computeSimilarities, scoreDomain, topSimilar, type SimilarityMap } from '@/lib/similarity'
 import type { FieldDictionary, Snapshot, StpugCollection } from '@/lib/types'
 
 const dictionary = dictionaryJson as unknown as FieldDictionary
 
+const DEFAULT_WEIGHTS = Object.fromEntries(
+  dictionary.blocks.map((block) => [block.id, 1]),
+) as Record<string, number>
+
 export default function App() {
   const [collection, setCollection] = useState<StpugCollection | null>(null)
   const [snapshot, setSnapshot] = useState<Snapshot | null>(null)
-  const [progress, setProgress] = useState<LoadProgress>({ loaded: 0, total: 0 })
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
   const [reloadToken, setReloadToken] = useState(0)
@@ -39,19 +43,18 @@ export default function App() {
   const [selectedBlocks, setSelectedBlocks] = useState<Set<string>>(
     () => new Set(dictionary.blocks.map((block) => block.id)),
   )
+  const [weights, setWeights] = useState<Record<string, number>>(() => ({ ...DEFAULT_WEIGHTS }))
   const [referenceId, setReferenceId] = useState<string | null>(null)
   const [inspectedId, setInspectedId] = useState<string | null>(null)
   const [scores, setScores] = useState<SimilarityMap | null>(null)
   const [dirty, setDirty] = useState(false)
-  const [stretch, setStretch] = useState(true)
+  const [threshold, setThreshold] = useState<number | null>(null)
   const [tab, setTab] = useState('setup')
 
   useEffect(() => {
     let cancelled = false
 
-    loadData((next) => {
-      if (!cancelled) setProgress(next)
-    })
+    loadData(() => {})
       .then((loaded) => {
         if (cancelled) return
         setCollection(loaded.collection)
@@ -88,58 +91,63 @@ export default function App() {
     (sum, block) => sum + block.fields.length,
     0,
   )
+  const totalWeight = activeBlocks.reduce((sum, block) => sum + (weights[block.id] ?? 1), 0)
 
   const scoreValues = useMemo(() => (scores ? [...scores.values()] : []), [scores])
-  const domain = useMemo(() => scoreDomain(scoreValues, stretch), [scoreValues, stretch])
+  const domain = useMemo(() => scoreDomain(scoreValues, true), [scoreValues])
+  const effectiveThreshold =
+    threshold === null ? domain.min : Math.min(domain.max, Math.max(domain.min, threshold))
+  const visibleCount = useMemo(
+    () => scoreValues.filter((score) => score >= effectiveThreshold).length,
+    [scoreValues, effectiveThreshold],
+  )
   const ranked = useMemo(
     () => (scores && referenceId ? topSimilar(scores, referenceId, 10) : []),
     [scores, referenceId],
   )
   const inspectedScore =
     inspectedId && scores ? (scores.get(inspectedId) ?? null) : null
-  const referenceScore = referenceId ? (scores?.get(referenceId) ?? 1) : null
-
-  const handleSelect = useCallback(
-    (id: string) => {
-      if (!referenceId) {
-        setReferenceId(id)
-        setInspectedId(null)
-        setScores(null)
-        setDirty(false)
-        setTab('setup')
-        return
-      }
-
-      setInspectedId(id)
-      if (scores) setTab('results')
-    },
-    [referenceId, scores],
-  )
 
   const handleSetReference = useCallback((id: string) => {
     setReferenceId(id)
     setInspectedId(null)
     setScores(null)
     setDirty(false)
+    setThreshold(null)
     setTab('setup')
   }, [])
+
+  const handleSelect = useCallback(
+    (id: string) => {
+      // Until a similarity run exists, every map click (re)sets the reference.
+      if (!scores) {
+        handleSetReference(id)
+        return
+      }
+
+      setInspectedId(id)
+      setTab('results')
+    },
+    [scores, handleSetReference],
+  )
 
   const handleClear = useCallback(() => {
     setReferenceId(null)
     setInspectedId(null)
     setScores(null)
     setDirty(false)
+    setThreshold(null)
     setTab('setup')
-    }, [])
+  }, [])
 
   const handleRetry = useCallback(() => {
     setLoading(true)
     setError(null)
-    setProgress({ loaded: 0, total: 0 })
     setReferenceId(null)
     setInspectedId(null)
     setScores(null)
     setDirty(false)
+    setThreshold(null)
     setTab('setup')
     setReloadToken((token) => token + 1)
   }, [])
@@ -161,6 +169,14 @@ export default function App() {
     [markDirty],
   )
 
+  const handleWeightChange = useCallback(
+    (id: string, weight: number) => {
+      setWeights((current) => ({ ...current, [id]: weight }))
+      markDirty()
+    },
+    [markDirty],
+  )
+
   const handleAll = useCallback(() => {
     setSelectedBlocks(new Set(dictionary.blocks.map((block) => block.id)))
     markDirty()
@@ -172,11 +188,12 @@ export default function App() {
   }, [markDirty])
 
   const handleRun = useCallback(() => {
-    if (!reference || activeBlocks.length === 0) return
-    setScores(computeSimilarities(reference, features, activeBlocks))
+    if (!reference || activeBlocks.length === 0 || totalWeight <= 0) return
+    setScores(computeSimilarities(reference, features, activeBlocks, weights))
     setDirty(false)
+    setThreshold(null)
     setTab('results')
-  }, [reference, features, activeBlocks])
+  }, [reference, features, activeBlocks, weights, totalWeight])
 
   const handleClearInspected = useCallback(() => {
     if (inspectedId === referenceId) handleClear()
@@ -190,6 +207,8 @@ export default function App() {
       : !inspected
         ? 'Click any area to inspect its score'
         : null
+
+  const profileFeature = inspected ?? reference
 
   return (
     <div className="min-h-svh bg-background">
@@ -207,11 +226,6 @@ export default function App() {
             </div>
           </div>
           <div className="ml-auto flex items-center gap-1.5">
-            {snapshot && (
-              <Badge variant="outline" className="hidden text-[10px] sm:inline-flex">
-                Snapshot {formatDate(snapshot.retrievedAt)}
-              </Badge>
-            )}
             <AboutDialog snapshot={snapshot} />
           </div>
         </div>
@@ -223,13 +237,20 @@ export default function App() {
             data={collection}
             scores={scores}
             domain={domain}
+            threshold={effectiveThreshold}
             referenceId={referenceId}
             inspectedId={inspectedId}
             onSelect={handleSelect}
           />
 
           {!loading && !error && scores && (
-            <Legend domain={domain} stretch={stretch} onStretchChange={setStretch} />
+            <Legend
+              domain={domain}
+              threshold={effectiveThreshold}
+              visibleCount={visibleCount}
+              totalCount={scoreValues.length}
+              onThresholdChange={setThreshold}
+            />
           )}
 
           {!loading && !error && hint && (
@@ -241,11 +262,7 @@ export default function App() {
           )}
 
           {(loading || error) && (
-            <LoadingOverlay
-              progress={progress}
-              error={error}
-              onRetry={handleRetry}
-            />
+            <LoadingOverlay error={error} onRetry={handleRetry} />
           )}
         </section>
 
@@ -268,21 +285,16 @@ export default function App() {
                   <CardHeader>
                     <CardTitle>Reference area</CardTitle>
                     <CardDescription>
-                      The first map click sets the reference. Later clicks inspect an area.
+                      Click any area on the map to set the reference. After a similarity run,
+                      clicks inspect areas instead.
                     </CardDescription>
                   </CardHeader>
                   <CardContent className="space-y-2">
-                    <ReferencePicker
-                      features={features}
-                      value={referenceId}
-                      onChange={handleSetReference}
-                      disabled={loading}
-                    />
                     {reference ? (
                       <div className="flex items-center justify-between gap-2 rounded-md bg-muted/60 px-2.5 py-2">
                         <div className="min-w-0">
                           <div className="truncate text-xs font-medium">
-                            {reference.properties.stpug} · {reference.properties.stpug_eng}
+                            {reference.properties.stpug}
                           </div>
                           <div className="text-[10px] text-muted-foreground">
                             Population {formatInteger(Number(reference.properties.t_pop))}
@@ -294,7 +306,7 @@ export default function App() {
                       </div>
                     ) : (
                       <p className="text-[10px] leading-relaxed text-muted-foreground">
-                        Search the 211 STPUG codes above, or click a polygon on the map.
+                        No reference yet — click a polygon on the map to set one.
                       </p>
                     )}
                   </CardContent>
@@ -303,7 +315,9 @@ export default function App() {
                 <BlockSelector
                   blocks={dictionary.blocks}
                   selected={selectedBlocks}
+                  weights={weights}
                   onToggle={handleToggleBlock}
+                  onWeightChange={handleWeightChange}
                   onAll={handleAll}
                   onNone={handleNone}
                 />
@@ -314,14 +328,17 @@ export default function App() {
                       size="lg"
                       className="w-full"
                       onClick={handleRun}
-                      disabled={!reference || activeBlocks.length === 0 || loading}
+                      disabled={
+                        !reference || activeBlocks.length === 0 || totalWeight <= 0 || loading
+                      }
                     >
                       <PlayIcon className="size-4" />
                       Run similarity
                     </Button>
                     <div className="flex items-start justify-between gap-2 text-[10px] leading-relaxed text-muted-foreground">
                       <span>
-                        {activeBlocks.length} domains · {selectedVariableCount} variables
+                        {activeBlocks.length} domains · {selectedVariableCount} variables · weight{' '}
+                        {totalWeight.toFixed(1)}
                       </span>
                       {dirty && (
                         <Badge
@@ -334,12 +351,17 @@ export default function App() {
                     </div>
                     {!reference && (
                       <p className="text-[10px] text-muted-foreground">
-                        Select a reference area to run.
+                        Click an area on the map to set the reference.
                       </p>
                     )}
                     {reference && activeBlocks.length === 0 && (
                       <p className="text-[10px] text-muted-foreground">
                         Select at least one attribute domain.
+                      </p>
+                    )}
+                    {reference && activeBlocks.length > 0 && totalWeight <= 0 && (
+                      <p className="text-[10px] text-muted-foreground">
+                        Give at least one selected domain a weight above zero.
                       </p>
                     )}
                   </CardContent>
@@ -356,15 +378,12 @@ export default function App() {
                   </div>
                 )}
 
-                {scores && reference && referenceScore !== null ? (
+                {scores && reference ? (
                   <>
                     <Histogram
                       scores={scoreValues}
-                      referenceLabel={`${reference.properties.stpug} · ${reference.properties.stpug_eng}`}
-                      referenceScore={referenceScore}
-                      inspectedLabel={
-                        inspected ? `${inspected.properties.stpug} · ${inspected.properties.stpug_eng}` : null
-                      }
+                      referenceLabel={reference.properties.stpug}
+                      inspectedLabel={inspected ? inspected.properties.stpug : null}
                       inspectedScore={inspectedScore}
                     />
 
@@ -385,12 +404,29 @@ export default function App() {
                       </Card>
                     )}
 
+                    {inspected && inspected.properties.stpug !== referenceId && (
+                      <AttributeBreakdown
+                        reference={reference}
+                        target={inspected}
+                        blocks={activeBlocks}
+                        weights={weights}
+                      />
+                    )}
+
                     <TopList
                       rows={ranked}
                       featuresById={featuresById}
                       inspectedId={inspectedId}
                       onInspect={handleSelect}
                     />
+
+                    {profileFeature && (
+                      <ProfilePanel
+                        feature={profileFeature}
+                        dictionary={dictionary}
+                        isReference={profileFeature.properties.stpug === referenceId}
+                      />
+                    )}
                   </>
                 ) : (
                   <Card size="sm">
@@ -410,8 +446,8 @@ export default function App() {
                   : ' Snapshot date not recorded.'}
               </p>
               <p className="mt-1">
-                Residential profile similarity — not a market-demand model. Full-resolution
-                boundaries, rounded to 6 decimal places.
+                Demographic profile similarity. Full-resolution boundaries, rounded to 6 decimal
+                places.
               </p>
             </footer>
           </div>

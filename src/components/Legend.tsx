@@ -1,21 +1,28 @@
 import { Card, CardContent } from '@/components/ui/card'
-import { Label } from '@/components/ui/label'
-import { Switch } from '@/components/ui/switch'
+import { Slider } from '@/components/ui/slider'
 import { SCORE_GRADIENT } from '@/lib/constants'
 import { formatScore } from '@/lib/format'
 import type { ScoreDomain } from '@/lib/similarity'
 
 interface LegendProps {
   domain: ScoreDomain
-  stretch: boolean
-  onStretchChange: (value: boolean) => void
+  threshold: number
+  visibleCount: number
+  totalCount: number
+  onThresholdChange: (value: number) => void
 }
 
-export function Legend({ domain, stretch, onStretchChange }: LegendProps) {
+export function Legend({
+  domain,
+  threshold,
+  visibleCount,
+  totalCount,
+  onThresholdChange,
+}: LegendProps) {
   return (
     <Card
       size="sm"
-      className="absolute bottom-4 left-4 z-10 w-56 bg-background/95 shadow-md backdrop-blur"
+      className="absolute bottom-4 left-4 z-10 w-60 bg-background/95 shadow-md backdrop-blur"
     >
       <CardContent className="space-y-2">
         <div className="flex items-baseline justify-between gap-2">
@@ -32,16 +39,25 @@ export function Legend({ domain, stretch, onStretchChange }: LegendProps) {
           <span>less similar</span>
           <span>more similar</span>
         </div>
-        <div className="flex items-center justify-between gap-2 border-t pt-2">
-          <Label htmlFor="stretch-scale" className="text-[11px] font-normal">
-            Stretch to range
-          </Label>
-          <Switch
-            id="stretch-scale"
-            size="sm"
-            checked={stretch}
-            onCheckedChange={onStretchChange}
+        <div className="space-y-1.5 border-t pt-2">
+          <div className="flex items-baseline justify-between gap-2">
+            <span className="text-[11px]">Minimum score</span>
+            <span className="font-mono text-[10px] tabular-nums">
+              ≥ {formatScore(threshold)}
+            </span>
+          </div>
+          <Slider
+            aria-label="Minimum similarity to show on the map"
+            min={domain.min}
+            max={domain.max}
+            step={0.001}
+            value={[Math.min(Math.max(threshold, domain.min), domain.max)]}
+            onValueChange={([value]) => onThresholdChange(value)}
+            disabled={domain.max <= domain.min}
           />
+          <div className="text-[10px] tabular-nums text-muted-foreground">
+            {visibleCount} of {totalCount} areas shown
+          </div>
         </div>
       </CardContent>
     </Card>

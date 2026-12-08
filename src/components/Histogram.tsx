@@ -17,9 +17,17 @@ import { buildHistogram, type HistogramBin } from '@/lib/similarity'
 interface HistogramProps {
   scores: number[]
   referenceLabel: string
-  referenceScore: number
   inspectedLabel: string | null
   inspectedScore: number | null
+}
+
+function median(values: number[]): number {
+  if (values.length === 0) return 0
+  const sorted = [...values].sort((left, right) => left - right)
+  const middle = Math.floor(sorted.length / 2)
+  return sorted.length % 2 === 1
+    ? sorted[middle]
+    : (sorted[middle - 1] + sorted[middle]) / 2
 }
 
 interface HistogramTooltipProps {
@@ -45,11 +53,11 @@ function HistogramTooltip({ active, payload }: HistogramTooltipProps) {
 export function Histogram({
   scores,
   referenceLabel,
-  referenceScore,
   inspectedLabel,
   inspectedScore,
 }: HistogramProps) {
   const bins = buildHistogram(scores, HISTOGRAM_BINS)
+  const medianScore = median(scores)
   const min = bins[0]?.start ?? 0
   const max = bins[bins.length - 1]?.end ?? 1
   const domainMin = max - min < 1e-6 ? min - 0.01 : min
@@ -89,7 +97,7 @@ export function Histogram({
               />
               <Bar dataKey="count" fill="#94a3b8" radius={[2, 2, 0, 0]} maxBarSize={12} />
               <ReferenceLine
-                x={referenceScore}
+                x={medianScore}
                 stroke="#ea580c"
                 strokeDasharray="4 3"
                 strokeWidth={2}
@@ -104,7 +112,7 @@ export function Histogram({
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[10px] text-muted-foreground">
           <span className="inline-flex items-center gap-1.5">
             <span className="h-0 w-4 border-t-2 border-dashed border-orange-600" />
-            Reference {formatScore(referenceScore)}
+            Median {formatScore(medianScore)}
           </span>
           {inspectedScore !== null ? (
             <span className="inline-flex items-center gap-1.5">

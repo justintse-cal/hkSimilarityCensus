@@ -30,7 +30,7 @@ export function AboutDialog({ snapshot }: AboutDialogProps) {
         <DialogHeader>
           <DialogTitle>How similarity is calculated</DialogTitle>
           <DialogDescription>
-            This is a residential area-profile comparison, not a market-demand model.
+            This is a demographic profile comparison across 211 census areas.
           </DialogDescription>
         </DialogHeader>
 
@@ -99,27 +99,6 @@ export function AboutDialog({ snapshot }: AboutDialogProps) {
                 CSDI dataset
               </a>
             </p>
-          </section>
-
-          <section className="space-y-1.5">
-            <h3 className="text-xs font-medium">Limitations</h3>
-            <ul className="list-disc space-y-1 pl-4 text-xs leading-relaxed text-muted-foreground">
-              <li>
-                STPUGs describe residents, not spending, footfall, competitors, daytime
-                population or transport access. Similar profiles do not imply similar demand.
-              </li>
-              <li>
-                Results depend on the 211-unit geography (the modifiable areal unit problem).
-                District or subunit analysis would produce different groupings.
-              </li>
-              <li>
-                Area-level similarity does not describe individuals (the ecological fallacy).
-              </li>
-              <li>
-                The census is a 2021 snapshot. STPUGs are built with at least 1,000 residents, but
-                small subgroup percentages still carry sampling error.
-              </li>
-            </ul>
           </section>
         </div>
       </DialogContent>

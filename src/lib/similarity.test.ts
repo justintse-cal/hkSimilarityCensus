@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import {
   blockCosine,
+  blockScores,
   buildHistogram,
   computeSimilarities,
   normaliseScore,
@@ -87,6 +88,20 @@ describe('blockCosine', () => {
 
     expect(blockCosine(left, right)).toBeNull()
   })
+
+  it('applies per-block weights to the mean', () => {
+    const leftFeature = feature('1', { a1: 1, a2: 1, b1: 1, b2: 1, b3: 1 })
+    const rightFeature = feature('2', { a1: 1, a2: 1, b1: 9, b2: 1, b3: 1 })
+    const left = prepareProfile(leftFeature.properties, blocks)
+    const right = prepareProfile(rightFeature.properties, blocks)
+    const unit = blockScores(left, right)
+
+    expect(blockCosine(left, right, { a: 3, b: 1 })).toBeCloseTo(
+      (unit.get('a')! * 3 + unit.get('b')!) / 4,
+      10,
+    )
+    expect(blockCosine(left, right, { a: 0, b: 0 })).toBeNull()
+  })
 })
 
 describe('computeSimilarities and ranking', () => {
@@ -98,7 +113,7 @@ describe('computeSimilarities and ranking', () => {
   ]
 
   it('includes the reference at exactly 1 and keeps scores in range', () => {
-    const scores = computeSimilarities(reference, features, blocks)
+    const scores = computeSimilarities(reference, features, blocks, { a: 1, b: 1 })
 
     expect(scores.get('1')).toBe(1)
     expect(scores.size).toBe(3)
