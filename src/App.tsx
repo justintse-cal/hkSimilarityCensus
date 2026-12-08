@@ -1,4 +1,4 @@
-import { MapIcon, MapPinIcon, PlayIcon, SlidersHorizontalIcon, SparklesIcon } from 'lucide-react'
+import { MapPinIcon, PlayIcon, SlidersHorizontalIcon, SparklesIcon } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
 import { AboutDialog } from '@/components/AboutDialog'
@@ -212,8 +212,10 @@ export default function App() {
       <header className="sticky top-0 z-30 border-b bg-background/95 backdrop-blur">
         <div className="flex h-14 items-center gap-3 px-4">
           <div className="flex items-center gap-2.5">
-            <div className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-              <MapIcon className="size-4" />
+            <div className="flex size-8 items-center justify-center text-black">
+              <span className="material-symbols-outlined text-2xl" aria-hidden="true">
+                demography
+              </span>
             </div>
             <h1 className="text-lg font-semibold leading-tight">HK Census Similarity</h1>
           </div>
@@ -262,6 +264,10 @@ export default function App() {
           <div className="p-4">
             <Tabs value={tab} onValueChange={setTab}>
               <TabsList className="grid w-full grid-cols-3">
+                <TabsTrigger value="profile">
+                  <MapPinIcon className="size-3.5" />
+                  Profile
+                </TabsTrigger>
                 <TabsTrigger value="setup">
                   <SlidersHorizontalIcon className="size-3.5" />
                   Setup
@@ -270,11 +276,23 @@ export default function App() {
                   <SparklesIcon className="size-3.5" />
                   Results
                 </TabsTrigger>
-                <TabsTrigger value="profile">
-                  <MapPinIcon className="size-3.5" />
-                  Profile
-                </TabsTrigger>
               </TabsList>
+
+              <TabsContent value="profile" className="mt-4 space-y-4">
+                {profileFeature ? (
+                  <ProfilePanel
+                    feature={profileFeature}
+                    dictionary={dictionary}
+                    isReference={profileFeature.properties.stpug === referenceId}
+                  />
+                ) : (
+                  <Card size="sm">
+                    <CardContent className="py-2 text-xs text-muted-foreground">
+                      Click an area on the map to view its full census profile.
+                    </CardContent>
+                  </Card>
+                )}
+              </TabsContent>
 
               <TabsContent value="setup" className="mt-4 space-y-4">
                 <Card size="sm">
@@ -391,21 +409,6 @@ export default function App() {
                   <Card size="sm">
                     <CardContent className="py-2 text-xs text-muted-foreground">
                       Select a reference and run similarity to see the distribution.
-                    </CardContent>
-                  </Card>
-                )}
-              </TabsContent>
-              <TabsContent value="profile" className="mt-4 space-y-4">
-                {profileFeature ? (
-                  <ProfilePanel
-                    feature={profileFeature}
-                    dictionary={dictionary}
-                    isReference={profileFeature.properties.stpug === referenceId}
-                  />
-                ) : (
-                  <Card size="sm">
-                    <CardContent className="py-2 text-xs text-muted-foreground">
-                      Click an area on the map to view its full census profile.
                     </CardContent>
                   </Card>
                 )}

@@ -2,6 +2,7 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
+@import "@fontsource-variable/material-symbols-outlined";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -130,6 +131,22 @@
   #root {
     min-height: 100svh;
   }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined Variable';
+  font-style: normal;
+  font-weight: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: 'wght' 400;
 }
 
 /* Keep MapLibre's popup compact and consistent with the card styling. */

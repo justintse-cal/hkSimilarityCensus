@@ -1,4 +1,5 @@
-import { InfoIcon } from 'lucide-react'
+import { ExternalLinkIcon, InfoIcon } from 'lucide-react'
+import type { ReactNode } from 'react'
 
 import { Button } from '@/components/ui/button'
 import {
@@ -10,14 +11,46 @@ import {
   DialogTrigger,
 } from '@/components/ui/dialog'
 import { Separator } from '@/components/ui/separator'
-import { formatDate } from '@/lib/format'
+import { formatDate, formatInteger } from '@/lib/format'
 import type { Snapshot } from '@/lib/types'
 
 interface AboutDialogProps {
   snapshot: Snapshot | null
 }
 
+const METHOD_STEPS = [
+  'Counts in each domain are converted to within-domain shares.',
+  'Each domain is normalised to unit length, so a two-category domain carries the same weight as an eleven-category domain.',
+  'Similarity is the mean of the per-domain cosine similarities over the domains both areas have.',
+  'The reference area scores exactly 1.',
+]
+
+const DOMAINS =
+  'age, sex, birthplace, ethnicity, marital status, language, education, employment, occupation, industry, place of work, hours, personal income, household size, household composition, housing type, tenure, household income, rooms and internal migration'
+
+function Section({
+  title,
+  children,
+}: {
+  title: string
+  children: ReactNode
+}) {
+  return (
+    <section className="space-y-2">
+      <h3 className="text-sm font-semibold text-foreground">{title}</h3>
+      {children}
+    </section>
+  )
+}
+
 export function AboutDialog({ snapshot }: AboutDialogProps) {
+  const facts = [
+    { label: 'Areas', value: formatInteger(snapshot?.featureCount ?? 211) },
+    { label: 'Residents', value: formatInteger(snapshot?.totalPopulation ?? 7_411_945) },
+    { label: 'Domains', value: formatInteger(snapshot?.blockCount ?? 21) },
+    { label: 'Variables', value: formatInteger(snapshot?.variableCount ?? 133) },
+  ]
+
   return (
     <Dialog>
       <DialogTrigger asChild>
@@ -26,81 +59,88 @@ export function AboutDialog({ snapshot }: AboutDialogProps) {
           About
         </Button>
       </DialogTrigger>
-      <DialogContent className="max-h-[85vh] overflow-y-auto sm:max-w-lg">
-        <DialogHeader>
-          <DialogTitle>How similarity is calculated</DialogTitle>
-          <DialogDescription>
-            This is a demographic profile comparison across 211 census areas.
+      <DialogContent className="max-h-[85vh] gap-5 overflow-y-auto sm:max-w-xl">
+        <DialogHeader className="gap-1.5">
+          <DialogTitle className="text-lg">How similarity is calculated</DialogTitle>
+          <DialogDescription className="text-[13px] leading-relaxed">
+            A demographic profile comparison across 211 census areas in Hong Kong.
           </DialogDescription>
         </DialogHeader>
 
-        <div className="space-y-4 text-sm">
-          <section className="space-y-1.5">
-            <h3 className="text-xs font-medium">21 attribute domains · 133 variables</h3>
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              Each selected domain is a categorical census breakdown: age, sex, birthplace,
-              ethnicity, marital status, language, education, employment, occupation, industry,
-              place of work, hours, personal income, household size, household composition,
-              housing type, tenure, household income, rooms and internal migration.
-            </p>
-          </section>
+        <dl className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {facts.map((fact) => (
+            <div key={fact.label} className="rounded-lg bg-muted/60 px-3 py-2">
+              <dt className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+                {fact.label}
+              </dt>
+              <dd className="text-sm font-semibold tabular-nums text-foreground">{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
 
-          <section className="space-y-1.5">
-            <h3 className="text-xs font-medium">The score</h3>
-            <ol className="list-decimal space-y-1 pl-4 text-xs leading-relaxed text-muted-foreground">
-              <li>Counts in each domain are converted to within-domain shares.</li>
-              <li>
-                Each domain is normalised to unit length, so a two-category domain carries the
-                same weight as an eleven-category domain.
+        <Section title="Attribute domains">
+          <p className="text-[13px] leading-relaxed text-foreground/80">
+            Every selected domain is a categorical census breakdown: {DOMAINS}. Each domain can be
+            weighted, and domains with a weight of zero are left out of the score.
+          </p>
+        </Section>
+
+        <Section title="The score">
+          <ol className="space-y-2">
+            {METHOD_STEPS.map((step, index) => (
+              <li key={step} className="flex gap-2.5">
+                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-[10px] font-semibold text-primary">
+                  {index + 1}
+                </span>
+                <span className="text-[13px] leading-relaxed text-foreground/80">{step}</span>
               </li>
-              <li>
-                Similarity is the mean of the per-domain cosine similarities over the domains both
-                areas have.
-              </li>
-              <li>The reference area scores exactly 1.000.</li>
-            </ol>
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              Totals, medians, percentages, ratios and duplicate representations are excluded from
-              the vector. They are still shown in the area details. Treating a census{' '}
-              <code className="rounded bg-muted px-1">-</code> as zero and a{' '}
-              <code className="rounded bg-muted px-1">**</code> as missing follows the source
-              table.
-            </p>
-          </section>
+            ))}
+          </ol>
+          <p className="rounded-md bg-muted/60 px-3 py-2 text-[12px] leading-relaxed text-foreground/75">
+            Totals, medians, percentages, ratios and duplicate representations are excluded from the
+            vector, but are still shown in the area details. A census{' '}
+            <code className="rounded bg-background px-1 py-0.5 font-mono text-[11px]">-</code> is read
+            as zero and a{' '}
+            <code className="rounded bg-background px-1 py-0.5 font-mono text-[11px]">**</code> as
+            missing, following the source table.
+          </p>
+        </Section>
 
-          <Separator />
+        <Separator />
 
-          <section className="space-y-1.5">
-            <h3 className="text-xs font-medium">Data</h3>
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              2021 Population Census (Statistics and Boundaries of Small Tertiary Planning Unit
-              Groups), Census and Statistics Department, Hong Kong SAR, published through CSDI.
-              211 areas, 7,411,945 residents. Boundaries are full-resolution, rounded to six
-              decimal places (~0.1 m).
-            </p>
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              Snapshot:{' '}
-              {snapshot ? formatDate(snapshot.retrievedAt) : 'not recorded'} ·{' '}
-              <a
-                className="underline underline-offset-2 hover:text-foreground"
-                href="https://www.census2021.gov.hk/en/district_profiles.html"
-                target="_blank"
-                rel="noreferrer"
-              >
-                2021 Census district profiles
-              </a>{' '}
-              ·{' '}
-              <a
-                className="underline underline-offset-2 hover:text-foreground"
-                href="https://portal.csdi.gov.hk/csdi-webpage/dataset/censtatd_rcd_1635933193720_58660"
-                target="_blank"
-                rel="noreferrer"
-              >
-                CSDI dataset
-              </a>
-            </p>
-          </section>
-        </div>
+        <Section title="Data">
+          <p className="text-[13px] leading-relaxed text-foreground/80">
+            2021 Population Census (Statistics and Boundaries of Small Tertiary Planning Unit
+            Groups), Census and Statistics Department, Hong Kong SAR, published through CSDI.
+            Boundaries are full-resolution, rounded to six decimal places (~0.1 m).
+          </p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[12px]">
+            <span className="text-muted-foreground">
+              Retrieved{' '}
+              <span className="font-medium text-foreground">
+                {snapshot ? formatDate(snapshot.retrievedAt) : 'not recorded'}
+              </span>
+            </span>
+            <a
+              className="inline-flex items-center gap-1 font-medium text-foreground underline decoration-muted-foreground/40 underline-offset-2 hover:decoration-foreground"
+              href="https://www.census2021.gov.hk/en/district_profiles.html"
+              target="_blank"
+              rel="noreferrer"
+            >
+              2021 Census district profiles
+              <ExternalLinkIcon className="size-3" />
+            </a>
+            <a
+              className="inline-flex items-center gap-1 font-medium text-foreground underline decoration-muted-foreground/40 underline-offset-2 hover:decoration-foreground"
+              href="https://portal.csdi.gov.hk/csdi-webpage/dataset/censtatd_rcd_1635933193720_58660"
+              target="_blank"
+              rel="noreferrer"
+            >
+              CSDI dataset
+              <ExternalLinkIcon className="size-3" />
+            </a>
+          </div>
+        </Section>
       </DialogContent>
     </Dialog>
   )
