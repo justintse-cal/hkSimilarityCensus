@@ -6,8 +6,6 @@ A proof of concept application for exploring the 2021 Hong Kong Population Censu
 
 The app is a static Vite build hosted on GitHub Pages.
 
-[Watch the demo video](/public/asset/hkSimilarityCensus_demo.mp4)
-
 ## What it does
 
 - **Reference area** — click a polygon or search by STPUG code.
