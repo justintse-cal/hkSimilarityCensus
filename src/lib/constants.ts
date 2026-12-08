@@ -17,33 +17,9 @@ export const INSPECTED_COLOR = '#0f172a'
 export const HK_CENTER: [number, number] = [114.16, 22.33]
 export const HISTOGRAM_BINS = 24
 
-export interface BasemapDefinition {
-  id: string
-  label: string
-  styleUrl: string
-}
-
 /**
- * Keyless vector basemaps served by OpenFreeMap. These are complete MapLibre
- * style documents (tiles, glyphs and sprites included), so the app does not
- * need an API key or a locally assembled raster style.
+ * Keyless vector basemap served by OpenFreeMap. It is a complete MapLibre style
+ * document (tiles, glyphs and sprites included), so the app does not need an API
+ * key or a locally assembled raster style.
  */
-export const BASEMAPS: BasemapDefinition[] = [
-  {
-    id: 'positron',
-    label: 'Positron',
-    styleUrl: 'https://tiles.openfreemap.org/styles/positron',
-  },
-  {
-    id: 'bright',
-    label: 'Bright',
-    styleUrl: 'https://tiles.openfreemap.org/styles/bright',
-  },
-  {
-    id: 'liberty',
-    label: 'Liberty',
-    styleUrl: 'https://tiles.openfreemap.org/styles/liberty',
-  },
-]
-
-export const DEFAULT_BASEMAP = BASEMAPS[0]
+export const BASEMAP_STYLE_URL = 'https://tiles.openfreemap.org/styles/positron'

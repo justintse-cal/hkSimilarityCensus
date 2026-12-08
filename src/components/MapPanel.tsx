@@ -13,8 +13,7 @@ import {
 import { useEffect, useRef, useState } from 'react'
 
 import {
-  BASEMAPS,
-  DEFAULT_BASEMAP,
+  BASEMAP_STYLE_URL,
   HK_CENTER,
   INSPECTED_COLOR,
   NO_SCORE_COLOR,
@@ -24,13 +23,6 @@ import {
 import { formatInteger, formatScore } from '@/lib/format'
 import { normaliseScore, type ScoreDomain, type SimilarityMap } from '@/lib/similarity'
 import type { StpugCollection } from '@/lib/types'
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '@/components/ui/select'
 
 import 'maplibre-gl/dist/maplibre-gl.css'
 
@@ -100,7 +92,9 @@ const OUTLINE_COLOR_EXPRESSION: ExpressionSpecification = [
   REFERENCE_COLOR,
   ['boolean', ['feature-state', 'isInspected'], false],
   INSPECTED_COLOR,
-  'rgba(255,255,255,0.6)',
+  // White borders disappear against the light basemap, so unscored areas get a
+  // soft slate outline to keep the unit boundaries readable.
+  'rgba(100,116,139,0.45)',
 ]
 
 const OUTLINE_WIDTH_EXPRESSION: ExpressionSpecification = [
@@ -133,9 +127,6 @@ export function MapPanel({
   const scoresRef = useRef<SimilarityMap | null>(scores)
   const onSelectRef = useRef(onSelect)
   const [ready, setReady] = useState(false)
-  const [styleVersion, setStyleVersion] = useState(0)
-  const [basemapId, setBasemapId] = useState(DEFAULT_BASEMAP.id)
-  const appliedBasemap = useRef(DEFAULT_BASEMAP.id)
 
   useEffect(() => {
     scoresRef.current = scores
@@ -151,7 +142,7 @@ export function MapPanel({
 
     const map = new MapLibreMap({
       container,
-      style: DEFAULT_BASEMAP.styleUrl,
+      style: BASEMAP_STYLE_URL,
       center: HK_CENTER,
       zoom: 10.4,
       minZoom: 9,
@@ -178,12 +169,7 @@ export function MapPanel({
 
     mapRef.current = map
 
-    // `style.load` also fires after every basemap switch, so the overlay layers
-    // are rebuilt with the new style instead of disappearing with the old one.
-    map.on('style.load', () => {
-      setReady(true)
-      setStyleVersion((version) => version + 1)
-    })
+    map.on('style.load', () => setReady(true))
     map.on('error', (event) => {
       console.warn('Map error', event.error)
     })
@@ -227,17 +213,6 @@ export function MapPanel({
       setReady(false)
     }
   }, [])
-
-  useEffect(() => {
-    const map = mapRef.current
-    if (!map || appliedBasemap.current === basemapId) return
-
-    const basemap = BASEMAPS.find((candidate) => candidate.id === basemapId)
-    if (!basemap) return
-
-    appliedBasemap.current = basemapId
-    map.setStyle(basemap.styleUrl)
-  }, [basemapId])
 
   useEffect(() => {
     const map = mapRef.current
@@ -295,7 +270,7 @@ export function MapPanel({
       ],
       { padding: 24, duration: 0 },
     )
-  }, [data, ready, styleVersion])
+  }, [data, ready])
 
   useEffect(() => {
     const map = mapRef.current
@@ -318,35 +293,13 @@ export function MapPanel({
         },
       )
     }
-  }, [data, scores, domain, threshold, referenceId, inspectedId, ready, styleVersion])
+  }, [data, scores, domain, threshold, referenceId, inspectedId, ready])
 
   return (
-    <div className="relative h-full w-full">
-      {/* MapLibre's own stylesheet sets `position: relative` on this element, so
-          it must get its size from the parent rather than `absolute inset-0`. */}
-      <div
-        ref={containerRef}
-        className="h-full w-full"
-        aria-label="Map of Hong Kong Small Tertiary Planning Unit Groups"
-      />
-      <div className="absolute right-2 top-2 z-10">
-        <Select value={basemapId} onValueChange={setBasemapId}>
-          <SelectTrigger
-            size="sm"
-            aria-label="Basemap"
-            className="h-7 bg-background/95 text-[11px] shadow-sm backdrop-blur"
-          >
-            <SelectValue />
-          </SelectTrigger>
-          <SelectContent align="end">
-            {BASEMAPS.map((basemap) => (
-              <SelectItem key={basemap.id} value={basemap.id} className="text-xs">
-                {basemap.label}
-              </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
-      </div>
-    </div>
+    <div
+      ref={containerRef}
+      className="h-full w-full"
+      aria-label="Map of Hong Kong Small Tertiary Planning Unit Groups"
+    />
   )
 }

@@ -24,7 +24,7 @@ The app is a static Vite build hosted on GitHub Pages. There is no backend, no d
 | --- | --- |
 | Build | Vite + React + TypeScript |
 | UI | Tailwind CSS v4 + shadcn/ui (Radix, Nova preset) |
-| Map | MapLibre GL JS with keyless OpenFreeMap vector basemaps (Positron, Bright, Liberty) |
+| Map | MapLibre GL JS with the keyless OpenFreeMap Positron vector basemap |
 | Chart | Recharts |
 | Tests | Vitest |
 | Hosting | GitHub Pages via GitHub Actions |

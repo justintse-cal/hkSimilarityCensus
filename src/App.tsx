@@ -1,4 +1,4 @@
-import { MapIcon, PlayIcon, SlidersHorizontalIcon, SparklesIcon } from 'lucide-react'
+import { MapIcon, MapPinIcon, PlayIcon, SlidersHorizontalIcon, SparklesIcon } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
 import { AboutDialog } from '@/components/AboutDialog'
@@ -11,7 +11,6 @@ import { LoadingOverlay } from '@/components/LoadingOverlay'
 import { MapPanel } from '@/components/MapPanel'
 import { ProfilePanel } from '@/components/ProfilePanel'
 import { TopList } from '@/components/TopList'
-import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
   Card,
@@ -23,7 +22,7 @@ import {
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import dictionaryJson from '@/data/fields.json'
 import { loadData } from '@/lib/data'
-import { formatDate, formatInteger } from '@/lib/format'
+import { formatInteger } from '@/lib/format'
 import { computeSimilarities, scoreDomain, topSimilar, type SimilarityMap } from '@/lib/similarity'
 import type { FieldDictionary, Snapshot, StpugCollection } from '@/lib/types'
 
@@ -87,10 +86,6 @@ export default function App() {
     [selectedBlocks],
   )
 
-  const selectedVariableCount = activeBlocks.reduce(
-    (sum, block) => sum + block.fields.length,
-    0,
-  )
   const totalWeight = activeBlocks.reduce((sum, block) => sum + (weights[block.id] ?? 1), 0)
 
   const scoreValues = useMemo(() => (scores ? [...scores.values()] : []), [scores])
@@ -119,9 +114,11 @@ export default function App() {
 
   const handleSelect = useCallback(
     (id: string) => {
-      // Until a similarity run exists, every map click (re)sets the reference.
+      // Until a similarity run exists, every map click (re)sets the reference and
+      // opens that area's profile, so the overview is usable without a run.
       if (!scores) {
         handleSetReference(id)
+        setTab('profile')
         return
       }
 
@@ -218,12 +215,7 @@ export default function App() {
             <div className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
               <MapIcon className="size-4" />
             </div>
-            <div>
-              <h1 className="text-sm font-semibold leading-tight">HK Census Similarity</h1>
-              <p className="text-[10px] leading-tight text-muted-foreground">
-                2021 Population Census · 211 Small TPU Groups
-              </p>
-            </div>
+            <h1 className="text-lg font-semibold leading-tight">HK Census Similarity</h1>
           </div>
           <div className="ml-auto flex items-center gap-1.5">
             <AboutDialog snapshot={snapshot} />
@@ -269,7 +261,7 @@ export default function App() {
         <aside className="border-t bg-background lg:h-[calc(100svh-3.5rem)] lg:overflow-y-auto lg:border-l lg:border-t-0">
           <div className="p-4">
             <Tabs value={tab} onValueChange={setTab}>
-              <TabsList className="grid w-full grid-cols-2">
+              <TabsList className="grid w-full grid-cols-3">
                 <TabsTrigger value="setup">
                   <SlidersHorizontalIcon className="size-3.5" />
                   Setup
@@ -277,6 +269,10 @@ export default function App() {
                 <TabsTrigger value="results" disabled={!scores}>
                   <SparklesIcon className="size-3.5" />
                   Results
+                </TabsTrigger>
+                <TabsTrigger value="profile">
+                  <MapPinIcon className="size-3.5" />
+                  Profile
                 </TabsTrigger>
               </TabsList>
 
@@ -335,35 +331,6 @@ export default function App() {
                       <PlayIcon className="size-4" />
                       Run similarity
                     </Button>
-                    <div className="flex items-start justify-between gap-2 text-[10px] leading-relaxed text-muted-foreground">
-                      <span>
-                        {activeBlocks.length} domains · {selectedVariableCount} variables · weight{' '}
-                        {totalWeight.toFixed(1)}
-                      </span>
-                      {dirty && (
-                        <Badge
-                          variant="outline"
-                          className="border-amber-300 bg-amber-50 text-amber-800"
-                        >
-                          Run again
-                        </Badge>
-                      )}
-                    </div>
-                    {!reference && (
-                      <p className="text-[10px] text-muted-foreground">
-                        Click an area on the map to set the reference.
-                      </p>
-                    )}
-                    {reference && activeBlocks.length === 0 && (
-                      <p className="text-[10px] text-muted-foreground">
-                        Select at least one attribute domain.
-                      </p>
-                    )}
-                    {reference && activeBlocks.length > 0 && totalWeight <= 0 && (
-                      <p className="text-[10px] text-muted-foreground">
-                        Give at least one selected domain a weight above zero.
-                      </p>
-                    )}
                   </CardContent>
                 </Card>
               </TabsContent>
@@ -419,14 +386,6 @@ export default function App() {
                       inspectedId={inspectedId}
                       onInspect={handleSelect}
                     />
-
-                    {profileFeature && (
-                      <ProfilePanel
-                        feature={profileFeature}
-                        dictionary={dictionary}
-                        isReference={profileFeature.properties.stpug === referenceId}
-                      />
-                    )}
                   </>
                 ) : (
                   <Card size="sm">
@@ -436,20 +395,22 @@ export default function App() {
                   </Card>
                 )}
               </TabsContent>
+              <TabsContent value="profile" className="mt-4 space-y-4">
+                {profileFeature ? (
+                  <ProfilePanel
+                    feature={profileFeature}
+                    dictionary={dictionary}
+                    isReference={profileFeature.properties.stpug === referenceId}
+                  />
+                ) : (
+                  <Card size="sm">
+                    <CardContent className="py-2 text-xs text-muted-foreground">
+                      Click an area on the map to view its full census profile.
+                    </CardContent>
+                  </Card>
+                )}
+              </TabsContent>
             </Tabs>
-
-            <footer className="mt-6 border-t pt-3 text-[10px] leading-relaxed text-muted-foreground">
-              <p>
-                Data: 2021 Population Census, Census and Statistics Department, via CSDI.
-                {snapshot
-                  ? ` Snapshot ${formatDate(snapshot.retrievedAt)}.`
-                  : ' Snapshot date not recorded.'}
-              </p>
-              <p className="mt-1">
-                Demographic profile similarity. Full-resolution boundaries, rounded to 6 decimal
-                places.
-              </p>
-            </footer>
           </div>
         </aside>
       </main>
