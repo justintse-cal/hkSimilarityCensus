@@ -1,5 +1,8 @@
 # HK Census Similarity
 
+<video controls src="hkSimilarityCensus_demo.mp4" title="
+"></video>
+
 A proof of concept application for exploring the 2021 Hong Kong Population Census by **area-profile similarity**. Pick one of the 211 Small Tertiary Planning Unit Groups (STPUGs) as a reference, run cosine similarity against its census profile, and see the result as a map gradient, a score histogram and a ranked list.
 
 The app is a static Vite build hosted on GitHub Pages.
@@ -74,13 +77,7 @@ The app instead uses **21 domains and 133 variables**:
 
 Excluded from the vector: totals (`t_pop`, `t_lf`, `t_wp`, `t_nwp`, `dh`), medians/averages/percentages/ratios (`adhz`, `sr`, `t_ma`, `lfpr_*`, `ma_hh`, `mmearn_*`, `dm_r`, `dmr_ir`, `fa_m`, literacy percentages, mortgage/rent ratios), and duplicate tables such as `oq_*` vs `dh_*`, `pop_*` by housing type, `dhi_e*`, and the FDH-inclusive income table. These are still available for display.
 
-## Interaction model
-
-- **Before a run**, every map click sets (or replaces) the reference area.
-- **After a run**, map clicks inspect an area and move the solid histogram marker; they do not change the reference.
-- To change the reference after a run, use **Use as reference** in the area card.
-- Changing attribute domains or their weights after a run marks the results stale; the map keeps the old colours until **Run similarity** is pressed again.
-- Population size is **not** part of the similarity vector. Cosine is scale-invariant by design; population is shown in the detail card and the ranked list.
+*Population size is **not** part of the similarity vector and cosine is scale-invariant by design
 
 ## Project structure
 

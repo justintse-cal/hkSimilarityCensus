@@ -323,21 +323,6 @@ export default function App() {
                         No reference yet — click a polygon on the map to set one.
                       </p>
                     )}
-                  </CardContent>
-                </Card>
-
-                <BlockSelector
-                  blocks={dictionary.blocks}
-                  selected={selectedBlocks}
-                  weights={weights}
-                  onToggle={handleToggleBlock}
-                  onWeightChange={handleWeightChange}
-                  onAll={handleAll}
-                  onNone={handleNone}
-                />
-
-                <Card size="sm">
-                  <CardContent className="space-y-2">
                     <Button
                       size="lg"
                       className="w-full"
@@ -351,6 +336,16 @@ export default function App() {
                     </Button>
                   </CardContent>
                 </Card>
+
+                <BlockSelector
+                  blocks={dictionary.blocks}
+                  selected={selectedBlocks}
+                  weights={weights}
+                  onToggle={handleToggleBlock}
+                  onWeightChange={handleWeightChange}
+                  onAll={handleAll}
+                  onNone={handleNone}
+                />
               </TabsContent>
 
               <TabsContent value="results" className="mt-4 space-y-4">
