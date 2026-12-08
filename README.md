@@ -1,11 +1,12 @@
 # HK Census Similarity
 
-<video controls src="hkSimilarityCensus_demo.mp4" title="
-"></video>
+![alt text](public/asset/screenshot.png)
 
 A proof of concept application for exploring the 2021 Hong Kong Population Census by **area-profile similarity**. Pick one of the 211 Small Tertiary Planning Unit Groups (STPUGs) as a reference, run cosine similarity against its census profile, and see the result as a map gradient, a score histogram and a ranked list.
 
 The app is a static Vite build hosted on GitHub Pages.
+
+[Watch the demo video](/public/asset/hkSimilarityCensus_demo.mp4)
 
 ## What it does
 
